@@ -2,6 +2,7 @@
 
 **Property:** Flat No. ____, C Block (3-Series), Shilp Residency, Gota, SG Highway, Ahmedabad — 3 BHK, 2,360 sq ft
 **Prices and ratings verified live:** 14 November 2026, on Amazon.in, Flipkart, crompton.co.in, atomberg.com and Ahmedabad netting vendors
+**Geysers re-verified on both Amazon and Flipkart:** 5 December 2026
 **Purchase status updated:** 20 November 2026
 
 ## 0. Status — bought vs pending (20 Nov 2026)
@@ -71,7 +72,7 @@ So the remaining lighting spend is **₹2,505**: 12 battens at ₹175 plus 3 nig
 1. **Kitchen fan (₹1,832)** — the electrician needs it on site, and the 600 mm point is easy to get wrong once the kitchen is done.
 2. **12 LED battens (₹2,100)** — one order, before the fitting day, so the electrician is not waiting. Buy 4000K if the new 16 W bulbs are 4000K; 6500K if they are 6500K.
 3. **Exhausts (₹5,500)** — but **measure the cut-outs first**. A 150 mm fan in a 200 mm hole is a permanent draught.
-4. **Geysers (₹13,170 fitted)** — only after the 15 A points with MCB are confirmed.
+4. **Geysers (₹13,170 fitted)** — only after the 15 A points with MCB are confirmed. Buy the **Havells Instanio on Flipkart at ₹3,376**, not Amazon at ₹3,600; see §4 for the full Amazon-vs-Flipkart comparison of every 3 L unit.
 5. **Curtain rods, bath sets, mirrors (₹12,000)** — local, last, measured on site.
 6. **Pigeon net (₹3,000)** — measured and fitted on site, after the balcony is clean.
 
@@ -334,26 +335,42 @@ One per toilet: **7A (master), 8A, and the common toilet 6**. Ahmedabad winters 
 
 **Size: 3 L instant, as decided.** You have used these as a tenant and they do the job, so the choice is settled — the numbers below are just picking the best 3 L unit.
 
-| Model | Amazon ★ (n) | Tank / element warranty | Online (₹) | Offline (₹) | Lead |
-|---|---|---|---|---|---|
-| Havells Lyft 3 L, 3 kW | 4.0 (637) | check card | 2,799 | 2,800–3,100 | Same day |
-| Bajaj Prohot 3 L, 3 kW | 4.1 (134) | check card | 2,899 | 2,900–3,200 | Same day |
-| Crompton Arno Neo 3 L, 3 kW | 4.0 (921) | check card | 2,999 | 3,000–3,300 | Same day |
-| Bajaj Splendora 3 L, 3 kW | 4.0 (7,726) | check card | 3,049 | 3,050–3,400 | Same day |
-| Havells Carlo 3 L, 3 kW | **4.2 (2,742)** | SS 304 L tank | 3,079 | 3,100–3,400 | Same day |
-| **Havells Instanio 3 L, 3 kW** | **4.2 (14,390)** | **5 yr tank / 2 yr element / 2 yr product** | **3,690** | 3,700–3,900 | Same day |
-| Havells Instanio Prime 3 L | — | 7 yr tank / 3 yr element | 4,290 (Havells.com) | 4,300–4,600 | 1–2 d |
+| Model | Amazon ₹ · ★ (n) | Flipkart ₹ · ★ (n) | Warranty | What it is |
+|---|---|---|---|---|
+| **Havells Instanio 3 L, 3 kW** | **3,600** · 4.2 (14.4K) | **3,376** · 4.2 (10,945) | 5 yr tank / 2 yr element / 2 yr product | SS 304 L tank, 6.5 bar, ISI, LED heat indicator — the pick |
+| Havells Carlo 3 L, 3 kW | 3,190 · 4.2 (2.8K) | 3,190 · 4.1 (8,035) | 5 yr tank / 2 yr element / 2 yr product | Same internals as Instanio in a plainer shell |
+| Crompton Arno Neo 3 L, 3 kW | 2,799 · 4.0 (994) | 2,799 · 4.1 (8,037) | 5 yr tank, 6 bar | Food-grade SS tank, anti-siphon — the value buy |
+| Bajaj Splendora 3 L, 3 kW | 2,899 · 4.0 (7,754) | 2,899 · 4.1 (31,418) | 5 yr tank / 2 yr element / **1 yr product** | Biggest sample of any 3 L on Flipkart; the 1-year product cover is the catch |
+| Racold Pronto Pro 3 L, 3 kW | 2,941 · 4.0 (1,994) | 2,941 · 4.2 (2,529) | 5 yr tank / 2 yr element / 2 yr product | Italian design, anti-siphon, high-rise rated |
+| V-Guard Zio 3 L, 3 kW | 3,099 · 4.2 (7,800) | 3,099 · 4.1 (19,437) | 2 yr product; tank cover varies by listing — read the card | Enormous volume, good ratings, thin paperwork |
+| **AO Smith EWS Plus 3 L, 3 kW** | 3,629 · 4.0 (1,037) | **3,349** · 3.9 (34) | 5 yr tank | **Glass-lined** Blue Diamond tank + Incoloy element, 8 bar — the hard-water answer |
+| Hindware Immedio 3 L | 2,499 · 5.0 (**1** — ignore) | 2,498 · 4.1 (**66,716**) | 5 yr tank / 2 yr element / 2 yr product | The one model where Flipkart has the evidence, not Amazon |
+| Havells Instanio Prime 3 L | — | — | 7 yr tank / 3 yr element | Sold direct on havells.com, ₹4,290 — the long-warranty upgrade |
 
-**Buy: Havells Instanio 3 L at ₹3,690.** It is the best-evidenced 3 L unit on the market by a wide margin — **4.2 from 14,390 Amazon ratings** and 4.2 from 10,724 on Flipkart — and the spec is right for Gota's hard water:
+**Prices re-verified 5 December 2026** on both sites. Two things moved since November: the Instanio came down (₹3,690 → ₹3,600 on Amazon, ₹3,376 on Flipkart) and the Carlo went up (₹3,079 → ₹3,190).
+
+**Buy: Havells Instanio 3 L — on Flipkart at ₹3,376, not Amazon at ₹3,600.** Same unit, same warranty, ₹224 cheaper each, ₹672 across three. The case for it is unchanged:
 
 - **SS 304 L inner tank**, 5-year tank warranty
 - 3 kW copper element, 2-year warranty (the part that fails first in hard water — keep the bill)
-- 6.5 bar (0.65 MPa) pressure rating, so it works on a loft tank or a pump
+- 6.5 bar pressure rating, so it works on a loft tank or a pump
 - ISI marked, ABS rust- and shock-proof body, colour-changing LED that shows when water is hot
+- **4.2 from 14.4K Amazon ratings plus 4.2 from 10,945 Flipkart ratings** — the only 3 L unit with strong evidence on both sites
 
-**Value alternative:** Havells Carlo 3 L at ₹3,079 — same 4.2 rating, 2,742 ratings, SS 304 L tank. Saves ₹611 a unit, ₹1,833 for three. If you want to trim, trim here, not on the brand.
+**Value alternatives, both ₹2,799 on both sites:**
 
-**Best:** Havells Instanio Prime 3 L at ₹4,290 direct — 7-year tank, 3-year element, 0.8 MPa, and **two flexible pipes included**, which offsets most of the ₹600 difference at fitting time.
+- **Crompton Arno Neo** — 5-year tank, 6 bar, anti-siphon, food-grade SS. Saves **₹577 a unit, ₹1,731 across three** against Instanio-on-Flipkart. Its Flipkart sample (8,037) is far stronger than its Amazon one (994).
+- **Bajaj Splendora** — ₹2,899, and the biggest evidence base in the category (31,418 Flipkart ratings). But the product warranty is **one year**, not two. On a ₹2,899 unit in a rented flat that is a fair trade; on a unit you might inherit, it is not.
+
+**The hard-water upgrade: AO Smith EWS Plus at ₹3,349 on Flipkart** (Amazon wants ₹3,629). It is the only one here with a **glass-lined tank** rather than stainless — glass does not pit in hard water the way SS does, and Gota water is hard. The catch is the evidence: 34 Flipkart ratings, 1,037 on Amazon. You would be buying the engineering, not the crowd.
+
+**What to ignore:**
+
+- **Hindware Immedio** looks tempting at ₹2,498 with 66,716 Flipkart ratings, but its Amazon listing shows 1 rating — the two sites are selling the same product with wildly different evidence. Fine as a cheap unit, not as the pick.
+- **V-Guard Zio** has the volume (19,437 Flipkart ratings) but the warranty paperwork is the weakest of the reputable brands — Amazon states 2 years product, Flipkart's title claims 5 years on the tank. When the two sites disagree about the warranty, believe the warranty card in the box, not the listing.
+- Anything under ₹2,400 (Kenstar, Longway, ZADAP, local brands) — the element is what fails, and the cheap ones use thin coils.
+
+**Effect on your order:** three Instanios on Flipkart is **₹10,128**, which is ₹942 under the ₹11,070 budget line. Three Arno Neos would be ₹8,397, ₹2,673 under. Either way the geyser head now comes in under budget — that is money for the pigeon net and the sixth fan, not for a bigger geyser.
 
 **Installation notes that actually matter for an instant geyser**
 
@@ -514,9 +531,9 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 | | **Fixtures material** | | | **34,210** |
 | | Installation | | | 8,650 |
 | | **Fixtures total** | | | **42,860** |
-| Geysers | Havells Carlo 3 L instant | 3 | 3,079 | 9,237 |
+| Geysers | Havells Carlo 3 L instant | 3 | 3,190 | 9,570 |
 | | Fitting | 3 | 700 | 2,100 |
-| | **Geyser total** | | | **11,337** |
+| | **Geyser total** | | | **11,670** |
 | Pigeon net | Balcony only | 1 | 2,500 | 2,500 |
 
 ### Tier 2 — Recommended
@@ -570,9 +587,9 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 |---|---|---|---|
 | Furniture (kitchen + doors) | 83,835 | 83,835 | 83,835 |
 | Fixtures (fans, lights, bath) | 42,860 | 55,581 | 65,416 |
-| Geysers (3 × 3 L, installed) | 11,337 | 13,170 | 14,970 |
+| Geysers (3 × 3 L, installed) | 11,670 | 13,170 | 14,970 |
 | Pigeon net | 2,500 | 3,000 | 4,500 |
-| **Total** | **1,40,532** | **1,55,586** | **1,68,721** |
+| **Total** | **1,40,865** | **1,55,586** | **1,68,721** |
 
 The ₹1,00,000 furniture budget was for the kitchen and doors only. Everything on this page is the second and third heads — expect roughly **₹1.5 lakh all-in** for a flat that is genuinely ready to let.
 
