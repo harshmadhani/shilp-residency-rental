@@ -22,7 +22,7 @@ Working documents for fitting out the flat for **long-term furnished rental** (t
 
 English documents are kept as markdown for reference. Only the two documents that go to tradesmen — the quotation and the fitting list — are produced in Hindi as PDFs.
 
-## Purchase status — updated 20 November 2026
+## Purchase status — updated 12 December 2026
 
 | Bought | Qty | ₹ |
 |---|---|---|
@@ -30,13 +30,13 @@ English documents are kept as markdown for reference. Only the two documents tha
 | **Crompton 9 W bathroom lights** | **3** | 1,650 (budget price) |
 | **16 W bulb + big-cup holder — foyer, balcony** | **2** | 350 (budget price) |
 
-**Pending:** 1 ceiling fan (Bedroom 5), 1 kitchen fan (Bajaj Maxima 600), **12 LED battens, 3 night lamps**, 4 exhaust fans, 6 curtain rods, 3 bath accessory sets, 3 mirrors, 3 geysers and the pigeon net.
+**Pending:** 1 ceiling fan (Bedroom 5), 1 kitchen fan (Bajaj Maxima 600), **12 LED battens, 3 night lamps**, 4 exhaust fans, 6 curtain rods, **the ₹10,755 bath-accessory set (15 pieces, §11)**, 3 mirrors, 3 geysers and the pigeon net.
 
 | | ₹ |
 |---|---|
-| Whole fit-out (furniture + fixtures + geysers + net) | 1,55,586 |
+| Whole fit-out (furniture + fixtures + geysers + net) | 1,62,741 |
 | Spent | 21,245 |
-| Still to spend | 1,34,341 |
+| Still to spend | 1,41,496 |
 
 **Lights still to buy: 12 battens + 3 night lamps = ₹2,505.** Of the 17 wired light points, 5 are done (3 bathroom, foyer, balcony); 12 battens remain, plus 3 plug-in night lamps that need no wiring. The itemised chart is **§0** and the room-by-room list is **§1** of `docs/lights-fans-fixtures.en.md`.
 

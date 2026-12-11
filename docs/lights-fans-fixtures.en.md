@@ -3,9 +3,9 @@
 **Property:** Flat No. ____, C Block (3-Series), Shilp Residency, Gota, SG Highway, Ahmedabad — 3 BHK, 2,360 sq ft
 **Prices and ratings verified live:** 14 November 2026, on Amazon.in, Flipkart, crompton.co.in, atomberg.com and Ahmedabad netting vendors
 **Geysers re-verified on both Amazon and Flipkart:** 5 December 2026
-**Purchase status updated:** 20 November 2026
+**Purchase status updated:** 12 December 2026
 
-## 0. Status — bought vs pending (20 Nov 2026)
+## 0. Status — bought vs pending (12 Dec 2026)
 
 **Bought so far: 5 ceiling fans, 3 bathroom lights, and the foyer + balcony lamps.** Everything else on this page is still to buy.
 
@@ -20,22 +20,22 @@
 | 6 | Exhaust | Toilet exhaust | Crompton Brisk Air 150 mm | 3 | 0 | 3 | 1,350 | 0 | 4,050 |
 | 7 | Exhaust | Kitchen exhaust | Havells Ventil Air DX 200 mm | 1 | 0 | 1 | 1,450 | 0 | 1,450 |
 | 8 | Soft | Curtain rods | Local SS 1" pipe | 6 | 0 | 6 | 1,000 | 0 | 6,000 |
-| 9 | Bath | Bath accessories | Local SS 304 5-piece | 3 | 0 | 3 | 1,200 | 0 | 3,600 |
+| 9 | Bath | **Bath accessories** (3 soap dish, 3 napkin ring, 3 rack, 6 hooks) | **Acura 708 / 704 / 706 + Hector Met** — quoted 10,755 for the lot | 1 lot | 0 | **1 lot** | — | 0 | **10,755** |
 | 10 | Bath | Mirror | Local 18" × 24", 5 mm | 3 | 0 | 3 | 800 | 0 | 2,400 |
-| | | **Fixtures material** | | | | | | **21,245** | **25,686** |
+| | | **Fixtures material** | | | | | | **21,245** | **32,841** |
 | 11 | Labour | Installation | Electrician (fan, light, exhaust, rod, bath) | — | 0 | 1 | — | 0 | 8,650 |
 | 12 | Geysers | Geyser | Havells Instanio 3 L instant, 3 kW | 3 | 0 | 3 | 3,690 | 0 | 11,070 |
 | 13 | Geysers | Geyser fitting | Plug top, pipes, tap, 15 A point | 3 | 0 | 3 | 700 | 0 | 2,100 |
 | 14 | Net | Pigeon net | Balcony, 1.5 mm UV nylon, installed | 1 | 0 | 1 | — | 0 | 3,000 |
-| | | **TOTAL** | | | | | | **21,245** | **50,506** |
+| | | **TOTAL** | | | | | | **21,245** | **57,661** |
 
 | | Amount |
 |---|---|
 | Furniture (kitchen + doors — contractor) | 83,835 |
-| Fixtures, geysers and net — all-in | 71,751 |
-| **Whole fit-out** | **1,55,586** |
+| Fixtures, geysers and net — all-in | 78,906 |
+| **Whole fit-out** | **1,62,741** |
 | **Already spent** | **21,245** |
-| **Still to spend** | **1,34,341** |
+| **Still to spend** | **1,41,496** |
 
 **Lights bought, and the prices shown for them:** the 3 bathroom lights and the foyer/balcony lamps are carried at the *budget* price (₹550 each and ₹175 each) because the invoices were not to hand. The Crompton 9 W bath light is normally well under ₹550, so the real spend is probably ₹1,000–1,500 lower — adjust the "already spent" line when you have the bills.
 
@@ -138,18 +138,18 @@ That matters for your second point: if you might live in this flat yourself, buy
 | Exhaust — toilets | **Crompton Brisk Air Plus 150 mm** (auto shutters) | 3 | 1,350 | 4,050 |
 | Exhaust — kitchen | **Havells Ventil Air DX 200 mm** | 1 | 1,450 | 1,450 |
 | Curtain rods | **Local SS 1" pipe**, cut and fitted | 6 | 1,000 | 6,000 |
-| Bath accessories | **Local SS 304 5-piece set** | 3 | 1,200 | 3,600 |
+| Bath accessories | **Acura 708 / 704 / 706 + Hector Met hooks** (15 pieces, §11) | 1 lot | — | 10,755 |
 | Mirrors | **Local 18" × 24", 5 mm** | 3 | 800 | 2,400 |
-| | **Material** | | | **46,931** |
+| | **Material** | | | **54,086** |
 | | Installation | | | 8,650 |
-| | **Fixtures subtotal** | | | **55,581** |
+| | **Fixtures subtotal** | | | **62,736** |
 | Geyser | **Havells Instanio 3 L instant, 3 kW** | 3 | 3,690 | 11,070 |
 | | Geyser fitting (plug top, pipes, tap, 15 A point) | 3 | 700 | 2,100 |
 | | **Geyser subtotal** | | | **13,170** |
 | Pigeon net | **Balcony, 1.5 mm UV nylon, installed** | ~80 sq ft | — | 3,000 |
-| | **ALL THREE HEADS** | | | **1,55,586** |
+| | **ALL THREE HEADS** | | | **1,62,741** |
 
-With furniture: **₹1,55,586** all-in (furniture ₹83,835 + fixtures ₹55,581 + geysers ₹13,170 + net ₹3,000). Of that, **₹21,245 is already spent** — 5 fans, 3 bathroom lights and the foyer/balcony lamps. See §0 for the live bought/pending split.
+With furniture: **₹1,62,741** all-in (furniture ₹83,835 + fixtures ₹62,736 + geysers ₹13,170 + net ₹3,000). Of that, **₹21,245 is already spent** — 5 fans, 3 bathroom lights and the foyer/balcony lamps. See §0 for the live bought/pending split.
 
 **Fan note:** the model bought is the **Renesa Prime Remote** (₹3,849, Gloss White, Flipkart). It is mechanically the same fan as the Enzel — same 35 W BLDC motor, same 3-year warranty, same universal IR remote — so nothing on this page changes on price. Only the shell is different.
 
@@ -285,9 +285,9 @@ It is a genuinely fine fan and ₹11,388 cheaper across six. But it is a 47–53
 
 Two different questions, and they have different answers.
 
-**The budget is not.** ₹1,55,586 is about **five months' rent** at ₹31,000. Spread over a 36-month tenancy that is ₹4,322 a month, roughly **14% of the rent** — normal for an Indian rental, not extravagant. The fans are ₹23,094, or 15% of the fit-out and 0.75 months' rent. Furniture, not fans, is 54% of the spend.
+**The budget is not.** ₹1,62,741 is about **five and a quarter months' rent** at ₹31,000. Spread over a 36-month tenancy that is ₹4,521 a month, roughly **15% of the rent** — normal for an Indian rental, not extravagant. The fans are ₹23,094, or 14% of the fit-out and 0.75 months' rent. Furniture, not fans, is 52% of the spend.
 
-**One part of the spec is overkill:** the **Best tier**. Its fans are now identical to the Recommended tier — that is the honest conclusion — so what is left is Jaquar/Cera bath fittings, premium rods, better battens, the ₹4,290 geyser and the ₹4,500 net. All of it buys look, not function. Cutting it saves **₹9,835** and costs nothing a tenant would notice.
+**One part of the spec is overkill:** the **Best tier**. Its fans are now identical to the Recommended tier — that is the honest conclusion — so what is left is Jaquar/Cera bath fittings, premium rods, better battens, the ₹4,290 geyser and the ₹4,500 net. All of it buys look, not function. Cutting it saves **₹11,080** and costs nothing a tenant would notice.
 
 **And one honest correction to my own earlier logic.** The BLDC motor saves roughly ₹2,100 a year across six fans at ₹8 a unit. **The tenant pays that bill, not you.** So BLDC is not a return on your money — it is a listing feature ("low electricity bill, 5-star fans") and a quieter motor. Buy it for the warranty, the look and the noise, not for payback.
 
@@ -481,16 +481,52 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 
 **Rule:** bedroom windows (5–6 ft) can be bought online. Living / dining / balcony (10–12 ft) need a local pipe — long spans sag with a thin online rod.
 
-## 11. Bathroom accessories (3 sets)
+## 11. Bathroom accessories (3 bathrooms, 15 pieces)
+
+**Quoted 12 Dec 2026 — ₹10,755 for the list below, from a Naranpura/SG Highway dealer.** Not bought yet.
+
+| Item | Model | Qty | Notes |
+|---|---|---|---|
+| Double soap dish | Acura 708 | 3 | one per toilet |
+| Napkin (towel) ring | Acura 704 | 3 | one per toilet |
+| Towel rack | Acura 706 | 3 | the expensive line — check the length (18" vs 24") |
+| Coat / robe hook | Hector Met, 4-hook | 6 | **two per bathroom** — one by the shower, one behind the door |
+
+**That is ₹3,585 per bathroom and ₹717 per piece.** Is it good value? It is **fair, not cheap**:
+
+| Piece | What the same thing costs today (Amazon, SS 304) |
+|---|---|
+| Double soap dish | iSTAR ₹319 (4.3, 782) · Plantex ₹549 (4.3, 725) · Kohler ₹910 (4.5, 437) |
+| Napkin / towel ring | iSTAR ₹283 (4.3, 959) · USF Orizon ₹575 (4.2, 2.1K) · Kohler ₹739 (4.2, 265) |
+| 24" towel rack | Hindware Stelo ₹1,055 · Plantex ₹1,249 · Plantex folding ₹1,699 (4.3, 2.6K) |
+| Robe hook | Plantex ₹399 (4.6) · JQK ₹439 (4.7, 1K) · Kohler ₹669 (4.4, 143) |
+
+The same 15 pieces at Amazon mid-brand prices come to **₹9,513**; at Kohler-tier, **₹14,058**. So ₹10,755 sits in the middle of the band — you are paying retail, not a premium.
+
+**The three things that decide whether this is a good buy:**
+
+1. **304 or 202 — get it on the bill.** Rajkot factories sell identical-looking pieces in both grades. 202 spots and rusts within two monsoons in an Ahmedabad bathroom; 304 does not. "Rust-free" or "SS steel" on the invoice means 202.
+2. **Acura and Hector are not sold on Amazon or Flipkart.** I could not find either brand, so there is no online price to hold them to and no review base. That is the weakness of the quote — you are buying unverifiable stock at verified-brand prices.
+3. **Negotiate 10–15%, and get fitting included.** Dealer-brand accessories carry 40–60% margin. ₹9,100–9,700 is a fair settlement, and hanging is already inside the ₹8,650 labour line — do not pay twice.
+
+**Where the money can come out if you want it to:**
+
+- **Drop the 3 napkin rings** where a rack already holds the towel — saves ₹850–1,700.
+- **Check the rack length.** If the ₹10,755 was priced on 18" racks, an 18" rack in a 3' wide toilet is fine; but if you are paying 24" money for 18" steel, that is the one place the quote can hide money.
+- **Buy the same 15 pieces online for ~₹9,500** (Plantex/iSTAR, thousands of ratings, provable 304) and have the same fitter hang them. Saves ₹1,200 and buys you a grade guarantee and returns — at the cost of 3–5 days and no single shop to hold responsible.
+
+**Buy SS 304, not SS 202** — that rule is unchanged and matters more here than any brand on the list.
+
+### The original budget line, for reference
 
 | Brand / model | Amazon (₹) | Delivery | Offline (₹) | Lead |
 |---|---|---|---|---|
-| **Local SS 304 5-piece set** (towel rod, ring, soap dish, shelf, TP holder) | ₹150–200/piece wholesale | 3–7 d | ₹800–1,500/set | Same day |
+| Local SS 304 5-piece set (towel rod, ring, soap dish, shelf, TP holder) | ₹150–200/piece wholesale | 3–7 d | ₹800–1,500/set | Same day |
 | Essco by Jaquar towel rod | 597–1,130 | 2–4 d | 700–1,200 | 1–2 d |
 | Cera soap dish | 847 | 2–4 d | 850–1,000 | 1–2 d |
 | Jaquar soap dish | 1,610 | 2–4 d | 1,600–1,900 | 1–2 d |
 
-**Buy SS 304, not SS 202** — 202 spots and rusts in a wet bathroom.
+The ₹3,600 line in the old budget was **three cheap 5-piece sets — no towel rack and no hooks**. That is why the quote looks three times over: you are buying a fuller set, not an overpriced one.
 
 ## 12. Mirrors (3)
 
@@ -549,11 +585,11 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 | Exhaust — toilets | Crompton Brisk Air 150 mm | 3 | 1,350 | 4,050 |
 | Exhaust — kitchen | Havells Ventil Air DX 200 mm | 1 | 1,450 | 1,450 |
 | Curtain rods | Local SS pipe 1" | 6 | 1,000 | 6,000 |
-| Bath accessories | Local SS 304 5-piece | 3 | 1,200 | 3,600 |
+| Bath accessories | Acura / Hector set (15 pieces, §11) | 1 lot | — | 10,755 |
 | Mirrors | Local 18" × 24" | 3 | 800 | 2,400 |
-| | **Fixtures material** | | | **46,931** |
+| | **Fixtures material** | | | **54,086** |
 | | Installation | | | 8,650 |
-| | **Fixtures total** | | | **55,581** |
+| | **Fixtures total** | | | **62,736** |
 | Geysers | **Havells Instanio 3 L instant** | 3 | 3,690 | 11,070 |
 | | Fitting | 3 | 700 | 2,100 |
 | | **Geyser total** | | | **13,170** |
@@ -571,11 +607,11 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 | Night lamps | Philips SereneShine | 3 | 150 | 450 |
 | Exhaust | Havells Ventil Air DX 150/200 mm | 4 | 1,600 | 6,400 |
 | Curtain rods | Local SS pipe, premium brackets | 6 | 1,200 | 7,200 |
-| Bath accessories | Jaquar / Cera | 3 | 2,800 | 8,400 |
+| Bath accessories | Jaquar / Cera, same 15-piece scope as Recommended | 1 lot | — | 13,500 |
 | Mirrors | Local 18" × 24" | 3 | 1,000 | 3,000 |
-| | **Fixtures material** | | | **55,766** |
+| | **Fixtures material** | | | **60,866** |
 | | Installation | | | 9,650 |
-| | **Fixtures total** | | | **65,416** |
+| | **Fixtures total** | | | **70,516** |
 | Geysers | Havells Instanio Prime 3 L (7-yr tank) | 3 | 4,290 | 12,870 |
 | | Fitting | 3 | 700 | 2,100 |
 | | **Geyser total** | | | **14,970** |
@@ -586,12 +622,12 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 | Head | Value | Recommended | Best |
 |---|---|---|---|
 | Furniture (kitchen + doors) | 83,835 | 83,835 | 83,835 |
-| Fixtures (fans, lights, bath) | 42,860 | 55,581 | 65,416 |
+| Fixtures (fans, lights, bath) | 42,860 | 62,736 | 70,516 |
 | Geysers (3 × 3 L, installed) | 11,670 | 13,170 | 14,970 |
 | Pigeon net | 2,500 | 3,000 | 4,500 |
-| **Total** | **1,40,865** | **1,55,586** | **1,68,721** |
+| **Total** | **1,40,865** | **1,62,741** | **1,73,821** |
 
-The ₹1,00,000 furniture budget was for the kitchen and doors only. Everything on this page is the second and third heads — expect roughly **₹1.5 lakh all-in** for a flat that is genuinely ready to let.
+The ₹1,00,000 furniture budget was for the kitchen and doors only. Everything on this page is the second and third heads — expect roughly **₹1.6 lakh all-in** for a flat that is genuinely ready to let.
 
 ## 15a. Buy best now, or buy cheap and upgrade later?
 
@@ -607,7 +643,7 @@ The test is not "is it nice?" but **"would I rip this out when I move in?"** Any
 | Night lamps | Yes, as-is | Cheap | ₹135 commodity |
 | Exhaust fans | Yes, as-is | Mid | Crompton Brisk Air ₹1,350 already has auto shutters; premium adds nothing but ₹250 |
 | Curtain rods | Yes, as-is | Cheap | Local SS pipe is permanent. Nobody upgrades a curtain rod |
-| Bath accessories | **Yes, as-is** | Cheap | SS 304 local is what you would fit if you lived there. Jaquar buys a logo, not a better shower |
+| Bath accessories | **Yes, as-is** | **Mid** — the ₹10,755 Acura/Hector set, not Jaquar | The pieces are permanent and drilled into tile, so buy once. But the badge is irrelevant: 304 grade in 15 pieces at ₹10,755 is the sensible ceiling, and Jaquar's ₹13,500 version buys a logo |
 | Mirrors | Yes, as-is | Cheap | 5 mm polished edge is the whole spec |
 | Modular kitchen | Yes | **Already best** | IS 710 ply, 1 mm laminate, 2 mm PVC edge, Ebco — this is the keep-forever spec you already negotiated |
 | Main doors | Yes | **Already best** | Solid core, ₹5,000 laminate |
