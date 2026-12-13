@@ -75,32 +75,47 @@ Labour-only painting runs ₹5–7/sq ft in Ahmedabad, so **₹22,000–31,000**
 
 **Distemper is the one false economy to think about twice.** It is half the price, but a tenant's hand on the wall leaves a mark, and you will repaint two years sooner. Use it on ceilings, not walls.
 
-## 3. Is the builder's putty sound? Six tests, 20 minutes
+## 3. Is the builder's putty sound? Nine checks, 20 minutes
 
-Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). All you need is a coin, a blade, cello tape, a spray bottle and a piece of clear polythene.
+Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). What you need: a coin, a blade, cello tape, a spray bottle with water, a 30 × 30 cm piece of clear polythene, a dry cloth and a torch.
 
-| # | Test | How | Pass | If it fails | **Extra cost to fix (₹)** |
-|---|---|---|---|---|---|
-| 1 | **Rub** | Palm firmly across 1 sq ft | No more than a light dust | Heavy white powder = chalky surface. Sand hard and use a **wall sealer** instead of ordinary primer | **6,000–10,000** (sealer 4,000–6,000 + extra sanding 2,000–4,000) |
-| 2 | **Scratch** | 2-rupee coin, moderate pressure | Scratches, does not flake off | Flakes to grey plaster = poor adhesion. Scrape and re-putty the bad walls | **12,000–16,000** if patchy · **+39,600** if the whole flat (option B instead of A+) |
-| 3 | **Tape** | Score a 2 × 2 cm grid, press cello tape, pull | Few or no flakes lift | Grid lifts = it will peel under paint. Same treatment as #2 | **12,000–16,000** patchy · **+39,600** widespread |
-| 4 | **Tap** | Knuckle on the wall | Solid thud | Hollow = debonded patch. Cut out and patch | **3,000–6,000** |
-| 5 | **Water spray** | Spray ½ sq ft, wait 10 minutes | Surface stays hard | Softens or bubbles = weak putty or never primed. Sealer + re-putty | **6,000–16,000** |
-| 6 | **Damp** | Tape 30 × 30 cm polythene, leave 24 h | Dry inside | Condensation or musty smell = moisture. Fix the source before any painting | **10,000–25,000** (waterproofing / seepage repair), and a delay |
+| # | Test | Copy-paste instruction | Pass | Reply with | If it fails → do this | **Extra ₹** |
+|---|---|---|---|---|---|---|
+| 0 | **Wipe pre-check** (do first) | Wipe a 1 × 1 ft patch with a dry cloth 4 times, then rub firmly with your palm for 10 seconds. Repeat on a bedroom, bathroom and balcony wall. | Powder stops after wiping | Stops / keeps coming, per wall | If it keeps coming, treat it as #1. If it stops, #1 passes and you save ₹6–10 k | 0 |
+| 1 | **Rub** | Rub your palm firmly across 1 sq ft. Describe the powder: none, light dust, or a thick white layer on your whole palm. | No more than light dust | None / light / thick | Sand hard and use a **wall sealer** instead of ordinary primer | **6,000–10,000** (sealer 4,000–6,000 + extra sanding 2,000–4,000) |
+| 2 | **Scratch** | Press a 2-rupee coin and drag it 5 cm across the wall. What shows underneath: white putty, or grey plaster? | Scratches, does not flake off | Scratches only / flakes to grey plaster | Scrape and re-putty the bad walls | **12,000–16,000** patchy · **+39,600** whole flat (B instead of A+) |
+| 3 | **Tape** | With a sharp blade, cut a 2 × 2 cm grid through the putty (6 cuts each way). Press cello tape over it, rub, pull sharply. Count the squares that lift. | 0–2 squares lift | 0–2 / 3–6 / most | Same treatment as #2 | **12,000–16,000** · **+39,600** if most |
+| 4 | **Tap** | Knock 10 spots in each room with your knuckles. Note any spot that sounds hollow or loose. | All solid | All solid / hollow at __ spots | Cut out the hollow patch and re-plaster/putty it | **3,000–6,000** |
+| 5 | **Water spray** | Spray water on ½ sq ft until damp, wait 10 minutes, then rub with a finger. | Surface stays hard | Hard / soft / bubbling | Sealer + re-putty | **6,000–16,000** |
+| 6 | **Damp** | Tape 30 × 30 cm clear polythene flat to the wall on all four edges. Leave 24 h (48 is better). | Dry inside | Dry / droplets / musty smell | Fix the source before any painting | **10,000–25,000** (waterproofing / seepage repair) + delay |
+| 7 | **Efflorescence** | Look for white, fluffy salt patches, especially near the floor, the bathroom and the balcony. | None | Yes / no | Same as #6 | cost as #6 |
+| 8 | **Corners** | Look at door frames and room corners: is the putty white right to the corner, or is grey plaster showing? | White to the corner | White / grey showing | Spot putty | **1,500–3,000** |
 
 Tests 2, 3 and 5 usually point at the same problem, so **do not add their costs together** — if two of them fail, budget for the re-putty once.
 
-Two more visual checks:
+**Reply template (paste it back filled in):**
 
-- **Efflorescence:** white fluffy salt deposits = water coming through the masonry. Cost it as #6.
-- **Corners vs field:** grey plaster showing at door frames means thin putty at the corners. **1,500–3,000** for spot putty.
+```
+Flat: ____   Date: ____
+Wipe pre-check: bedroom ___  bathroom ___  balcony ___
+1 Rub: ___
+2 Scratch: ___
+3 Tape: ___ squares lifted
+4 Tap: ___ hollow spots
+5 Water spray: ___
+6 Damp (24h): ___
+7 Efflorescence: yes/no
+8 Corners: white/grey
+```
 
 **What the results mean:**
 
-- **All six pass** → sand lightly, dust off, spot-putty, primer, 2 coats. **A+ (₹66,000)** or the cheapest Tractor path (₹48,400).
+- **Everything passes** → sand lightly, dust off, spot-putty, primer, 2 coats. **A+ (₹66,000)** or the cheapest Tractor path (₹48,400).
 - **Only #1 fails** → paint, but with a sealer first coat. Add ₹6,000–10,000.
 - **#2, #3 or #5 fails** → do not paint over it. Patchy: add ₹12,000–16,000. Widespread: go to **option B (₹1,05,600)**.
-- **#6 fails** → stop. Fix the damp first, or the paint peels in one monsoon whatever you spend on it.
+- **#6 or #7 fails** → stop. Fix the damp first, or the paint peels in one monsoon whatever you spend on it.
+
+**Cost formula:** all-in = **1,88,241** (fit-out 1,62,741 + readiness 25,500) **+ painting base + fixes**.
 
 ## 4. Where the money actually goes (option B, material only)
 
