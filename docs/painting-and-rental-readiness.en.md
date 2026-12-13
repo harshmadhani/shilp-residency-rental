@@ -75,31 +75,34 @@ Labour-only painting runs ₹5–7/sq ft in Ahmedabad, so **₹22,000–31,000**
 
 **Distemper is the one false economy to think about twice.** It is half the price, but a tenant's hand on the wall leaves a mark, and you will repaint two years sooner. Use it on ceilings, not walls.
 
-## 3a. Is the builder's putty sound? Six tests, 20 minutes
+## 3. Is the builder's putty sound? Six tests, 20 minutes
 
 Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). All you need is a coin, a blade, cello tape, a spray bottle and a piece of clear polythene.
 
-| # | Test | How | Pass | Fail → what to do |
-|---|---|---|---|---|
-| 1 | **Rub** | Palm firmly across 1 sq ft | No more than a light dust | Heavy white powder on your hand = chalky putty. Sand it and use a sealer primer, or re-putty |
-| 2 | **Scratch** | 2-rupee coin, moderate pressure | Scratches, does not flake off | Comes away in flakes down to grey plaster = poor adhesion. Remove and re-putty |
-| 3 | **Tape** | Score a 2 × 2 cm grid with a blade, press cello tape, pull | Few or no flakes lift | Most of the grid lifts = the putty will peel under paint |
-| 4 | **Tap** | Knuckle on the wall | Solid thud | Hollow sound = debonded patch. Cut it out before painting |
-| 5 | **Water spray** | Spray ½ sq ft, wait 10 minutes | Surface stays hard | Softens, bubbles or turns to paste = weak putty or no primer was ever applied |
-| 6 | **Damp** | Tape 30 × 30 cm clear polythene flat to the wall, leave 24 h | Dry inside | Condensation or a musty smell = moisture. Fix the source first, or paint peels in one monsoon |
+| # | Test | How | Pass | If it fails | **Extra cost to fix (₹)** |
+|---|---|---|---|---|---|
+| 1 | **Rub** | Palm firmly across 1 sq ft | No more than a light dust | Heavy white powder = chalky surface. Sand hard and use a **wall sealer** instead of ordinary primer | **6,000–10,000** (sealer 4,000–6,000 + extra sanding 2,000–4,000) |
+| 2 | **Scratch** | 2-rupee coin, moderate pressure | Scratches, does not flake off | Flakes to grey plaster = poor adhesion. Scrape and re-putty the bad walls | **12,000–16,000** if patchy · **+39,600** if the whole flat (option B instead of A+) |
+| 3 | **Tape** | Score a 2 × 2 cm grid, press cello tape, pull | Few or no flakes lift | Grid lifts = it will peel under paint. Same treatment as #2 | **12,000–16,000** patchy · **+39,600** widespread |
+| 4 | **Tap** | Knuckle on the wall | Solid thud | Hollow = debonded patch. Cut out and patch | **3,000–6,000** |
+| 5 | **Water spray** | Spray ½ sq ft, wait 10 minutes | Surface stays hard | Softens or bubbles = weak putty or never primed. Sealer + re-putty | **6,000–16,000** |
+| 6 | **Damp** | Tape 30 × 30 cm polythene, leave 24 h | Dry inside | Condensation or musty smell = moisture. Fix the source before any painting | **10,000–25,000** (waterproofing / seepage repair), and a delay |
 
-Two more visual checks while you are there:
+Tests 2, 3 and 5 usually point at the same problem, so **do not add their costs together** — if two of them fail, budget for the re-putty once.
 
-- **Efflorescence:** white fluffy salt deposits mean water is coming through the masonry. Paint over it and it comes back within months.
-- **Corners vs field:** builders often put putty thin at corners and edges. Grey plaster showing through at door frames means the corners need spot putty.
+Two more visual checks:
+
+- **Efflorescence:** white fluffy salt deposits = water coming through the masonry. Cost it as #6.
+- **Corners vs field:** grey plaster showing at door frames means thin putty at the corners. **1,500–3,000** for spot putty.
 
 **What the results mean:**
 
-- **All six pass** → sand lightly, dust off, spot-putty the dents, primer, 2 coats. **Option A+ (₹66,000)** or the cheapest Tractor path (₹40–48 k).
-- **Test 1 or 2 fails** → you can still paint, but sand hard and use a **wall sealer** (not ordinary primer) as the first coat. Add ₹6,000–10,000.
-- **Test 3, 5 or 6 fails** → do not paint over it. Either scrape and re-putty (**option B, ₹1,05,600**) or you repaint within a year. This is the only place where the cheap option is the expensive one.
+- **All six pass** → sand lightly, dust off, spot-putty, primer, 2 coats. **A+ (₹66,000)** or the cheapest Tractor path (₹48,400).
+- **Only #1 fails** → paint, but with a sealer first coat. Add ₹6,000–10,000.
+- **#2, #3 or #5 fails** → do not paint over it. Patchy: add ₹12,000–16,000. Widespread: go to **option B (₹1,05,600)**.
+- **#6 fails** → stop. Fix the damp first, or the paint peels in one monsoon whatever you spend on it.
 
-## 3. Where the money actually goes (option B, material only)
+## 4. Where the money actually goes (option B, material only)
 
 | Material | Quantity for 4,400 sq ft | Cost |
 |---|---|---|
@@ -111,7 +114,7 @@ Two more visual checks while you are there:
 
 A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding, masking, scaffolding, transport, supervision and warranty. That is a normal margin — but it is why you should get **the sanding and masking in writing**, because they are the first things cut.
 
-## 4. The paint spec that matters for a rental
+## 5. The paint spec that matters for a rental
 
 - **Washable, mid-grade emulsion.** Tenants wipe walls. Tractor chalks; Royale's extra cost buys nothing a tenant notices.
 - **One shade in the whole flat.** Touch-ups match, and you keep one 1 L can instead of six.
@@ -121,7 +124,7 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 - **Fix damp before painting.** Any seepage on a wall or ceiling must be treated, or the paint peels within one monsoon and you repaint at your own cost.
 - **Written 12-month guarantee** against peeling and flaking from the painter, and keep the paint bills.
 
-## 5. What else to do before letting
+## 6. What else to do before letting
 
 | Item | Why | Cost |
 |---|---|---|
@@ -135,7 +138,7 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 | Balcony pigeon net | Already budgeted in the fixtures doc | ₹3,000 |
 | **Readiness subtotal** | | **≈ ₹25,000–26,000** |
 
-## 6. What NOT to do
+## 7. What NOT to do
 
 - **No texture, wallpaper or accent walls.** They date fast and cost the most per sq ft.
 - **No lapi over the whole flat** unless the walls are genuinely rough. It is cosmetic, not durability.
@@ -143,15 +146,45 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 - **Do not buy the premium emulsion** for a rental. The difference is gloss retention after 5 years; your tenant will not be there.
 - **Do not skip cleaning** and spend the same money on a premium paint grade.
 
-## 7. The all-in number
+## 8. The final cost breakdown
+
+**Fixed base:**
 
 | Head | ₹ |
 |---|---|
 | Furniture + fixtures + geysers + net (existing fit-out) | 1,62,741 |
-| Painting (option B, recommended) | 1,05,600 |
-| Rental readiness (§5) | 25,500 |
-| **All-in, ready to let** | **2,93,841** |
+| Rental readiness (§6) | 25,500 |
 
-At ₹31,000 rent that is about **9.5 months' rent** before the first cheque. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
+**Painting base, pick one:**
 
-**Phasing if cash-flow matters:** paint + clean + locks + electrical now (₹1.39 L), curtains and pest control before the first visit (₹11 k), and nothing else until the tenant asks.
+| Path | ₹ | When |
+|---|---|---|
+| Cheapest viable (Tractor + primer) | 48,400 | Putty sound, no fix needed |
+| Standard (A+) | 66,000 | Putty sound, or minor fixes |
+| Full re-putty (B) | 1,05,600 | Scratch / tape / water tests fail widely |
+
+**Contingency, added to whichever base you land in:**
+
+| Finding | Extra ₹ |
+|---|---|
+| #1 Rub fails (chalky surface) → sealer + extra sanding | 6,000–10,000 |
+| #2 / #3 / #5 fail, patchy → scrape + re-putty those walls | 12,000–16,000 |
+| #2 / #3 / #5 fail, widespread → the base becomes option B | (use 1,05,600) |
+| #4 Tap fails → cut out and patch hollow spots | 3,000–6,000 |
+| #6 Damp fails → waterproofing / seepage repair | 10,000–25,000 |
+| Corners thin → spot putty | 1,500–3,000 |
+
+**Scenario totals, fit-out included:**
+
+| Scenario | Painting + fixes + readiness | + fit-out | **All-in** |
+|---|---|---|---|
+| Best: all tests pass, cheapest paint | 48,400 + 0 + 25,500 | +1,62,741 | **2,36,641** |
+| Likely: only #1 fails, A+ | 66,000 + 8,000 + 25,500 | +1,62,741 | **2,62,241** |
+| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 25,500 | +1,62,741 | **2,68,241** |
+| Widespread: full re-putty (B) | 1,05,600 + 0 + 25,500 | +1,62,741 | **2,93,841** |
+| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 25,500 | +1,62,741 | **3,11,341** |
+| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 25,500 | +1,62,741 | **3,27,841** |
+
+At ₹31,000 rent the likely case is about **8.5 months' rent** before the first cheque; the worst case is about **10–10.5**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
+
+**Phasing if cash-flow matters:** paint + clean + locks + electrical now, curtains and pest control before the first visit, and nothing else until the tenant asks.
