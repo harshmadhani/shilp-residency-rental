@@ -12,7 +12,7 @@
 | Colour | One shade everywhere: **ivory or off-white**. Never pure white, never a dark accent wall |
 | Grade | Mid emulsion (Apcolite class), not Tractor, not Royale. Washable matters in a rental |
 | When | **Before any furniture, curtains or mattresses go in**, with the fans and lights masked |
-| Budget | **≈ ₹1.06 L painting + ≈ ₹26 k readiness = ₹1.32 L** on top of the ₹1,62,741 fit-out |
+| Budget | **Recommended ≈ ₹1.06 L painting** (fresh putty) · **cheapest viable ≈ ₹48 k** (Tractor over sound putty) · **+ ≈ ₹26 k readiness** |
 
 ## 1. How much wall is there to paint
 
@@ -50,6 +50,54 @@ Ahmedabad market ranges (per sq ft, material and labour included): repaint ₹12
 | **D. Add lapi only in main rooms** | Lapi on ~2,000 sq ft of wall in living/dining/bedrooms | 8 | **+₹16,000** | Worth it only where the wall catches side light |
 
 **Recommended: A+ at ₹66,000 if the flat already has sound putty; B at ₹1,05,600 if it does not.** Add D only in the living room if the walls look wavy under the tube light.
+
+### The cheapest paint that still makes sense
+
+Live prices, 13 Dec 2026: **Tractor Emulsion 20 L ₹2,150–3,870** (MRP ₹4,180–4,700) · **TruCare Economy primer 20 L ₹1,591** · **distemper 20 L ₹1,500–1,900**.
+
+| Cheapest path | ₹/sq ft | **Total (4,400 sq ft)** | Honest verdict |
+|---|---|---|---|
+| Distemper (2 coats, no primer needed on old distemper) | 6–8 | **26,400–35,200** | Cheapest possible. Rubs off on hands and clothes, not washable, needs repainting in 2–3 years |
+| **Tractor + primer** | **9–11** | **39,600–48,400** | **The floor I'd accept for a rental** |
+| Tractor + primer, material bought yourself, labour-only painter | ~9 | **≈ 38,000–43,000** | Same result, ~₹6–10 k cheaper, you carry the warranty hassle |
+| Tractor walls + distemper ceilings | ~10 | **≈ 44,000** | Saves ₹2–4 k; the ceiling is the one place distemper survives |
+
+**Buy the cheapest material yourself and pay for labour only.** For 4,400 sq ft you need:
+
+- **Primer:** 44 L → 2 × 20 L TruCare Economy at ₹1,591 ≈ **₹3,600**
+- **Tractor:** 68 L → 3.5 × 20 L at ₹2,600 ≈ **₹9,100** (₹14,200 at MRP)
+- **Putty:** only for patches, 2–3 bags ≈ **₹2,500**
+- **Material total ≈ ₹15,200**, plus consumables (sandpaper, masking tape, drop sheets, rollers) ₹1,500–2,000
+
+Labour-only painting runs ₹5–7/sq ft in Ahmedabad, so **₹22,000–31,000**. All-in **₹38,700–48,200**.
+
+**Where not to save:** primer (it is the adhesion), sanding and masking (the two things contractors cut first), and the damp treatment. **Where to save:** the paint grade, the ceiling finish, and the number of coats on ceilings (one good coat on a white ceiling is usually enough).
+
+**Distemper is the one false economy to think about twice.** It is half the price, but a tenant's hand on the wall leaves a mark, and you will repaint two years sooner. Use it on ceilings, not walls.
+
+## 3a. Is the builder's putty sound? Six tests, 20 minutes
+
+Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). All you need is a coin, a blade, cello tape, a spray bottle and a piece of clear polythene.
+
+| # | Test | How | Pass | Fail → what to do |
+|---|---|---|---|---|
+| 1 | **Rub** | Palm firmly across 1 sq ft | No more than a light dust | Heavy white powder on your hand = chalky putty. Sand it and use a sealer primer, or re-putty |
+| 2 | **Scratch** | 2-rupee coin, moderate pressure | Scratches, does not flake off | Comes away in flakes down to grey plaster = poor adhesion. Remove and re-putty |
+| 3 | **Tape** | Score a 2 × 2 cm grid with a blade, press cello tape, pull | Few or no flakes lift | Most of the grid lifts = the putty will peel under paint |
+| 4 | **Tap** | Knuckle on the wall | Solid thud | Hollow sound = debonded patch. Cut it out before painting |
+| 5 | **Water spray** | Spray ½ sq ft, wait 10 minutes | Surface stays hard | Softens, bubbles or turns to paste = weak putty or no primer was ever applied |
+| 6 | **Damp** | Tape 30 × 30 cm clear polythene flat to the wall, leave 24 h | Dry inside | Condensation or a musty smell = moisture. Fix the source first, or paint peels in one monsoon |
+
+Two more visual checks while you are there:
+
+- **Efflorescence:** white fluffy salt deposits mean water is coming through the masonry. Paint over it and it comes back within months.
+- **Corners vs field:** builders often put putty thin at corners and edges. Grey plaster showing through at door frames means the corners need spot putty.
+
+**What the results mean:**
+
+- **All six pass** → sand lightly, dust off, spot-putty the dents, primer, 2 coats. **Option A+ (₹66,000)** or the cheapest Tractor path (₹40–48 k).
+- **Test 1 or 2 fails** → you can still paint, but sand hard and use a **wall sealer** (not ordinary primer) as the first coat. Add ₹6,000–10,000.
+- **Test 3, 5 or 6 fails** → do not paint over it. Either scrape and re-putty (**option B, ₹1,05,600**) or you repaint within a year. This is the only place where the cheap option is the expensive one.
 
 ## 3. Where the money actually goes (option B, material only)
 
