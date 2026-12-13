@@ -11,6 +11,7 @@ Working documents for fitting out the flat for **long-term furnished rental** (t
 | `docs/spec-and-quotation.en.md` | Materials explained, what was negotiated, and the suggested quotation (English) |
 | `docs/wardrobe-buying-guide.en.md` | What wardrobe to buy for each bedroom, sized from the unit plan |
 | `docs/lights-fans-fixtures.en.md` | Fans, lights, geysers, pigeon net and bathroom fittings — live prices, Amazon/Flipkart ratings, costed buy list, and the bought-vs-pending status chart (§0) |
+| `docs/painting-and-rental-readiness.en.md` | Painting (putty, lapi, primer, emulsion) costs and the pre-letting checklist — Ahmedabad rates, four costed options, all-in number |
 | `docs/vendor-confirmation.en.md` | Work confirmation / specification sheet, English reference version |
 | `docs/quotation.hi.md` | Hindi quotation — source of the PDF handed to the contractor |
 | `pdf/quotation.hi.pdf` | **Hindi quotation — the file to give the furniture contractor** |
