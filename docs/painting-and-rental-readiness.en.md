@@ -10,9 +10,9 @@
 | Paint spec | **Putty where needed + primer + 2 coats of washable emulsion**, all one ivory/off-white shade |
 | Lapi (skim coat) | **Only if the walls are visibly wavy.** Not worth it as a whole-flat default for a rental |
 | Colour | One shade everywhere: **ivory or off-white**. Never pure white, never a dark accent wall |
-| Grade | Mid emulsion (Apcolite class), not Tractor, not Royale. Washable matters in a rental |
+| Grade | **Tractor-class economy emulsion** is enough for a rental. Apcolite only if the ~₹16 k jump is affordable; never Royale |
 | When | **Before any furniture, curtains or mattresses go in**, with the fans and lights masked |
-| Budget | **Recommended ≈ ₹1.06 L painting** (fresh putty) · **cheapest viable ≈ ₹48 k** (Tractor over sound putty) · **+ ≈ ₹26 k readiness** |
+| Budget | **Painter's live quote ₹40,000** (see §2a for what it really covers) · cheapest viable ≈ ₹48 k · full re-putty ≈ ₹1.06 L · **+ ≈ ₹26 k readiness** |
 
 ## 1. How much wall is there to paint
 
@@ -74,6 +74,80 @@ Labour-only painting runs ₹5–7/sq ft in Ahmedabad, so **₹22,000–31,000**
 **Where not to save:** primer (it is the adhesion), sanding and masking (the two things contractors cut first), and the damp treatment. **Where to save:** the paint grade, the ceiling finish, and the number of coats on ceilings (one good coat on a white ceiling is usually enough).
 
 **Distemper is the one false economy to think about twice.** It is half the price, but a tenant's hand on the wall leaves a mark, and you will repaint two years sooner. Use it on ceilings, not walls.
+
+## 2a. The ₹40,000 painter quote — assessed
+
+**Quote received 14 Dec 2026:** ₹40,000 for **2 coats lapi + 1 coat primer/putty + 2–3 coats Tractor emulsion**.
+
+**Short verdict: the number is too low for the scope as described, but not absurd. It is only coherent if one of four things is true — and three of them cost you money later.** Get the itemisation below before you say yes.
+
+### What ₹40,000 means on each area basis
+
+| Area basis | sq ft | Implied rate | What that rate buys in Ahmedabad (2026) |
+|---|---|---|---|
+| Super built-up — probably what he measured | 2,360 | **₹16.95** | Economy emulsion all-in is ₹16–24/sq ft. Add lapi and the honest rate is ₹25+ |
+| Carpet | 1,250 | **₹32** | He would be charging carpet area as if it were paintable area — the reverse of the usual trick, and overpriced |
+| **Paintable — the only correct basis** | **4,400** | **₹9.09** | Below the ₹16–24 economy band, and below lapi's own ₹10–15/sq ft |
+
+That last line is the whole problem. At the area you actually have to paint, ₹40,000 does not buy the three stages he named.
+
+### What the stated scope actually costs at 4,400 sq ft
+
+Material + direct labour, no contractor margin:
+
+| Stage | Quantity | ₹ |
+|---|---|---|
+| Lapi, 2 coats | ~760 kg putty @ ₹20–25/kg, plus labour | 26,000–34,000 |
+| Primer, 1 coat | ~44 L @ ~₹90/L, plus labour | 6,000–8,000 |
+| Tractor, 2 coats | ~68 L @ ₹150–190/L, plus labour | 16,000–20,000 |
+| Sanding, masking, drop sheets, consumables | | 3,000–5,000 |
+| **Cost of the scope he described** | | **51,000–67,000** |
+
+₹40,000 is **22–40% below the cost of his own description**. A direct painter with his own crew can be cheaper than a platform (no office margin, no GST), so it is reachable — but only by cutting something. These are the four candidates:
+
+| What may really be happening | How to detect it | Money it moves |
+|---|---|---|
+| He measured **2,360 built-up**, not 4,400 paintable | Ask: "kitne square feet ka charge hai?" | Total is the same, but you cannot compare this quote with anyone else's |
+| **Material is extra**, or cheaper local brands | Ask who buys, and for brand + litres | +₹15,000–20,000 |
+| **"2 coat lapi" is one thin skim**, or walls only and ceilings skipped | Ask for coats per surface and the area lapi covers | ₹15,000–25,000 of work missing |
+| **"2–3 coats" means 2 on walls, 1 on ceilings**, no sanding or masking | Get coats per surface in writing | ₹8,000–12,000 of work missing |
+
+**The internal contradiction to point at:** two full coats of lapi over 4,400 sq ft cost **₹44,000–66,000 on their own** in Ahmedabad (putty is ₹10–15/sq ft all-in). A quote that includes lapi *and* primer *and* 2–3 coats of paint for less than the lapi alone means one of the three is not what the words say.
+
+**And "1 coat primer/putty" is not a stage.** Primer and putty are different products doing different jobs — primer is ₹5–12/sq ft, one putty coat ₹5–10. One coat of *one* of them is normal. The slash hides which, and it matters: no primer means the paint loses adhesion; no putty means the lapi is doing all the levelling.
+
+### The cheapest play — which is not this quote
+
+If your palm test's powder **stops after wiping** (§3, check #0), you do not need lapi at all. Ask him for **primer + 2 coats Tractor, no lapi**:
+
+| Spec at 4,400 sq ft | Rate | ₹ |
+|---|---|---|
+| Primer + 2 coats Tractor, labour + material | ₹7–8 | **30,000–36,000** |
+
+That is the real saving — ₹4,000–10,000 below his quote for a spec that suits sound putty. Lapi is only worth paying for if the tape and scratch tests fail, and in that case ₹40,000 is too cheap to be doing it properly.
+
+### Ask these eight questions before agreeing
+
+1. **Kitne square feet ka quote hai — 2,360 ya 4,400?** Wall + ceiling dono?
+2. Material kaun dega — aap ya main? Putty, primer aur paint ke **brand aur litre** likh ke do.
+3. Lapi **2 coat walls par aur ceiling par** — dono par, ya sirf walls par?
+4. Paint **2 coat ya 3 coat** — walls par kitne, ceiling par kitne?
+5. **Sanding, masking, furniture cover aur safai** included hai?
+6. Damp ya patch repair **extra** hai?
+7. **12 mahine peeling/flaking ki guarantee likhit me** doge?
+8. Payment: advance kitna, aur **10% retention 3 mahine** rakhega?
+
+### Decision rule
+
+| If he confirms | Then |
+|---|---|
+| 4,400 sq ft, material included, 2 full lapi coats on walls **and** ceilings, 1 primer, 2 full Tractor coats, sanding + masking, written 12-month guarantee | **Take it at ₹40,000.** It is ₹11,000–27,000 below every costed path in this doc, and the best number you have |
+| 2,360 sq ft | Rate is ₹17/sq ft — fair for economy all-in. Ask him to drop lapi and re-quote: **₹28,000–33,000** |
+| Material extra | True cost ₹55,000–60,000. Still inside the ₹48,400–66,000 band, but no longer a bargain |
+| Lapi is one thin coat, or ceilings skipped | It is a ₹40,000 repaint, not a ₹40,000 refresh. Compare with option A+ (₹66,000) knowing you get less |
+| He will not put coats, brands or the guarantee in writing | Walk. A painter who will not write the scope will not honour it |
+
+**If you do take it:** pay in three stages (30% start, 40% after primer, 30% after final coat), hold **10% for three months**, and buy the paint yourself if he will let you — then you know it is Tractor and not a local bucket with a Tractor lid.
 
 ## 3. Is the builder's putty sound? Nine checks, 20 minutes
 
@@ -174,6 +248,7 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 
 | Path | ₹ | When |
 |---|---|---|
+| **Painter's quote, if it holds** | **40,000** | §2a: only if he confirms 4,400 sq ft, material included, 2 full lapi coats, 2 full paint coats, in writing |
 | Cheapest viable (Tractor + primer) | 48,400 | Putty sound, no fix needed |
 | Standard (A+) | 66,000 | Putty sound, or minor fixes |
 | Full re-putty (B) | 1,05,600 | Scratch / tape / water tests fail widely |
@@ -193,6 +268,8 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 
 | Scenario | Painting + fixes + readiness | + fit-out | **All-in** |
 |---|---|---|---|
+| **Painter's quote as stated, if it holds** | 40,000 + 0 + 25,500 | +1,62,741 | **2,28,241** |
+| Painter's quote + material extra (+18 k) | 58,000 + 0 + 25,500 | +1,62,741 | **2,46,241** |
 | Best: all tests pass, cheapest paint | 48,400 + 0 + 25,500 | +1,62,741 | **2,36,641** |
 | Likely: only #1 fails, A+ | 66,000 + 8,000 + 25,500 | +1,62,741 | **2,62,241** |
 | Patchy putty: #2/#3 fail | 66,000 + 14,000 + 25,500 | +1,62,741 | **2,68,241** |
