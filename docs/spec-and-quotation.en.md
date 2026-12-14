@@ -108,3 +108,67 @@ Granite counter (already installed), sink, hob, chimney, wardrobes, fans, lights
 - Rates are subject to confirmation of **GST inclusive / exclusive**.
 - Insist on the **ISI stamp and plywood purchase invoice** before material is cut.
 - Approval of layout and material to be given **in writing before cutting begins**.
+
+## 10. The ₹71,000 quote — it is the same quote without GST
+
+The quotation totals **₹83,835**. At 18% GST that is **₹98,925** — the "₹1 lakh" figure you remember.
+
+Reverse it: **83,835 ÷ 1.18 = 71,047.**
+
+So ₹71,000 is not a discount. It is the same scope, the same ₹1,650 kitchen rate, the same six doors at ₹5,000, with the tax moved out of the headline. The ₹47 difference is rounding.
+
+| Basis | ₹ |
+|---|---|
+| Quoted total, GST extra | 83,835 |
+| GST @ 18% | 15,090 |
+| **GST-inclusive** | **98,925** |
+| **Quoted total ÷ 1.18** | **71,047** |
+
+**Ask one question: "₹71,000 GST ke saath hai ya alag?"**
+
+- **GST inclusive** → it is a genuine 15% cut. Use the cut list below.
+- **GST extra** → the real number is ₹83,780. Nothing has changed, and the "saving" is the tax.
+
+### If ₹71,000 really is GST-inclusive
+
+Then ₹12,835 has to come out of the scope. The honest ways to find it:
+
+| Cut | From | To | Saving |
+|---|---|---|---|
+| Kitchen rate | 1,650 × 30.5 | 1,500 × 30.5 | 4,575 |
+| Door laminate | 5,000 × 6 | 4,500 × 6 | 3,000 |
+| Misc unit | 3,510 | 2,500 | 1,010 |
+| Inner-face laminate | 1 mm | 0.8 mm | 4,000–5,000 |
+| **Total cut** | | | **12,585–13,585** |
+
+Watch the first line: **₹1,500 is the rate the contractor gave for MR ply, not BWP.** If the kitchen rate drops to ₹1,500 while "IS 710" stays on the paper, the ply is what quietly changes. Demand the ply invoice with the ISI mark and the sheet count.
+
+### The material floor (Ahmedabad, Sept 2026)
+
+Samta Plywood, Lati Bazar — retail board and laminate only, before hardware, edge banding and labour:
+
+| Line | 18 RFT | 30.5 RFT |
+|---|---|---|
+| Ply, BWP base + MR wall + 12 + 9 mm | 58,700 | 99,400 |
+| Laminate, 1 mm both faces | 13,600 | 23,000 |
+| Hardware, Ebco, all drawers | 9,000 | 14,000 |
+| Edge banding, 2 mm | 5,500 | 9,000 |
+| Labour and fabrication | 16,000 | 25,000 |
+| **Floor at retail** | **1,02,800** | **1,70,400** |
+| **At a 20% trade discount** | **82,200** | **1,36,300** |
+
+So ₹83,835 is consistent with a kitchen of **about 18 running feet bought at trade prices** — and not with 30.5 RFT at the written spec. Measure the run (base length + wall-unit length, along the walls) before agreeing anything.
+
+### If you must choose two of three
+
+BWP ply, 1 mm laminate, Ebco hardware — ₹71,000 GST-inclusive buys two.
+
+| Priority | Keep | Give up |
+|---|---|---|
+| 1 | BWP (IS 710) under the sink and hob only; MR elsewhere | — |
+| 2 | 18 mm carcass, 2 mm edge band on exposed edges | — |
+| 3 | Ebco soft-close hinges | Local telescopic channels |
+| 4 | — | 1 mm → 0.8 mm laminate on inner faces |
+| 5 | — | Door laminate ₹5,000 → ₹4,500 |
+
+For a rental, 1–3 are what stop the kitchen failing. 4–5 are what a tenant cannot see in year one.
