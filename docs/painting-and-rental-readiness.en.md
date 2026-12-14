@@ -141,13 +141,97 @@ That is the real saving — ₹4,000–10,000 below his quote for a spec that su
 
 | If he confirms | Then |
 |---|---|
-| 4,400 sq ft, material included, 2 full lapi coats on walls **and** ceilings, 1 primer, 2 full Tractor coats, sanding + masking, written 12-month guarantee | **Take it at ₹40,000.** It is ₹11,000–27,000 below every costed path in this doc, and the best number you have |
+| 4,400 sq ft, material included, 2 full lapi coats on walls **and** ceilings, 1 primer, 2 full Tractor coats, sanding + masking, written 12-month guarantee | **Take it — but counter at ₹46,000** for branded putty and a dealer invoice in your name (§2b). At ₹40,000 the putty will be local and the margin is 6% |
 | 2,360 sq ft | Rate is ₹17/sq ft — fair for economy all-in. Ask him to drop lapi and re-quote: **₹28,000–33,000** |
 | Material extra | True cost ₹55,000–60,000. Still inside the ₹48,400–66,000 band, but no longer a bargain |
 | Lapi is one thin coat, or ceilings skipped | It is a ₹40,000 repaint, not a ₹40,000 refresh. Compare with option A+ (₹66,000) knowing you get less |
 | He will not put coats, brands or the guarantee in writing | Walk. A painter who will not write the scope will not honour it |
 
-**If you do take it:** pay in three stages (30% start, 40% after primer, 30% after final coat), hold **10% for three months**, and buy the paint yourself if he will let you — then you know it is Tractor and not a local bucket with a Tractor lid.
+**If you do take it:** pay in three stages (30% start, 40% after primer, 30% after final coat), hold **10% for three months**, and get the dealer invoice in your name. §2b has the exact payment ladder and the Hindi scope sheet.
+
+## 2b. He confirmed all five points — is ₹40,000 a scam?
+
+**No. There is no Ahmedabad-specific painting racket, and ₹40,000 is deliverable. But it is a 6%-margin price, and a 6%-margin price is exactly where the two things you care about — branded putty and unthinned coats — get quietly dropped.**
+
+### Why ₹40,000 is possible at all
+
+The ₹51,000–67,000 build-up in §2a uses retail-ish material and market labour. A painter who buys at trade rate and runs a low-wage crew is cheaper:
+
+| His likely cost at 4,400 sq ft | ₹ |
+|---|---|
+| Putty, 13 bags, **local brand** @ ₹750 | 9,750 |
+| Tractor 3.5 × 20 L + primer at trade rate | 10,300 |
+| Sandpaper, tape, drop sheets, rollers | 1,500 |
+| Labour, 2 people × 16 days at ~₹1,000/day combined | 16,000 |
+| **His cost** | **37,550** |
+| **His price** | **40,000** |
+| **Margin** | **2,450 (6%)** |
+
+That is the whole story. **At ₹40,000 the job only closes with local putty and a below-market crew.** Swap in Birla/JK/Asian putty (+₹5,850) and his cost becomes ₹43,400 — he cannot do it for ₹40,000 without losing money.
+
+So the quote is not a trap. It is a real price for a slightly thinner version of what you discussed, and he was probably not going to volunteer which part is thinner.
+
+### The three things that actually go wrong
+
+| Risk | What it looks like | Likelihood here |
+|---|---|---|
+| **Material substitution** | Branded lid, unbranded paint. Counterfeit Asian Paints is current, not historical: a Bawana factory with 1,000+ fake buckets was raided in **Dec 2026**, a fake wall-primer unit was busted in Tirunelveli in **Nov 2026**, and sellers were arrested in Chennai in 2025. A Tractor lid proves nothing | **High** — cheapest way for him to recover ₹5,000–8,000 |
+| **Advance and vanish** | 50% up front, two days of work, phone off. Gujarat has the pattern on record: a Gandhinagar advance complaint (2022), a ₹11 L Rajkot renovation fraud, and a **Gota-based** interior firm booked in 2025 for ₹14.45 L | **Low–medium** — he is local and you can visit his site |
+| **Mid-job extras** | "Sir, damp hai, sealer lagega — ₹12,000 extra." Or door/grill enamel quoted after the walls are done | **High** — your walls are chalky, which is the perfect excuse |
+
+**What ₹40,000 almost certainly does not include** unless he says so: **enamel on 5 doors, frames, windows, grills and the balcony railing (₹8,000–15,000)**, and possibly the three bathroom ceilings. Get that in writing now, not after the walls are painted.
+
+### The counter-offer that keeps the price honest
+
+| Offer | Scope | ₹ |
+|---|---|---|
+| **Accept as-is** | Local putty, his paint, 2 coats, your inspection | 40,000 |
+| **Counter (recommended)** | Birla/JK/Asian putty, Asian Tractor + TruCare primer, **dealer invoice in your name**, 2 full coats walls and ceilings, 12-month written guarantee | **46,000** |
+| If he refuses 46 k | Keep ₹40,000, but make him write the putty brand and photograph every bag | 40,000 |
+| If he refuses to name the putty | Buy the paint and primer yourself (₹12,700) and pay him ₹37,000 for putty, labour and consumables | 49,700 |
+
+₹46,000 is still **₹2,400 below** the doc's cheapest viable path and **₹20,000 below** A+. It is the fair number for the scope he agreed to, and the invoice in your name is what makes the paint brand real.
+
+### Payment schedule
+
+| Stage | Pay | Cumulative |
+|---|---|---|
+| Mobilisation, material on site | 5,000 | 5,000 |
+| Lapi finished and inspected, before primer | 10,000 | 15,000 |
+| Primer + first coat done | 12,000 | 27,000 |
+| Final coat done, cleaned, snag list closed | 9,000 | 36,000 |
+| Retention, released after 3 months | 4,000 | 40,000 |
+
+Never pay more than 25% before the lapi is on the wall. A painter who demands 50% up front is telling you he has no float — and at this price he does not.
+
+### Inspect at three points, not at the end
+
+1. **Before he starts** — have the damp test (§3 #6) result in hand. If he claims damp later, you already know whether it is real.
+2. **After lapi, before primer** — run your palm over three walls. If it powders like the old surface did, the lapi is thin or the putty is local. Do not release the second payment.
+3. **After the first coat, before the second** — look at a wall in raking light from a torch. Shadows and roller marks mean the coat is thinned. Two thinned coats is one coat.
+
+### Walk-away signals
+
+- Wants 50% advance before any material arrives.
+- Will not name the putty brand, or says "company ka putty" with no bag to show.
+- Refuses to let you see or keep the dealer invoice.
+- Quotes the area as 2,360 and will not talk in paintable sq ft.
+- No local address, no site to visit, no reference whose phone is answered.
+
+### What to send him (Hindi one-pager)
+
+```
+KAAM KI SHART — FLAT PAINTING, ₹__________
+
+1. Area: 4,400 sq ft (wall + ceiling dono). 2,360 built-up nahi.
+2. Lapi: 2 coat, wall aur ceiling dono par. Putty: Birla / JK / Asian.
+3. Primer: 1 coat Asian TruCare ya Berger. Paint: Asian Tractor, 2 coat wall par, 2 coat ceiling par.
+4. Paint ka dealer bill mere naam par. Khaali bucket aur bag site par rakhe rahenge.
+5. Sanding, masking, furniture cover aur safai included. Fans, lights, switches, rods, bathroom fittings, floor — sab dhakna hai.
+6. Damp / sealer / door-grill enamel is quote me nahi. Alag likhit quote.
+7. 12 mahine peeling / flaking guarantee, likhit me, signature aur mobile number ke saath.
+8. Payment: 5,000 shuru me, 10,000 lapi ke baad, 12,000 primer + 1 coat ke baad, 9,000 final ke baad, 4,000 3 mahine baad.
+```
 
 ## 3. Is the builder's putty sound? Nine checks, 20 minutes
 
@@ -269,6 +353,7 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 | Scenario | Painting + fixes + readiness | + fit-out | **All-in** |
 |---|---|---|---|
 | **Painter's quote as stated, if it holds** | 40,000 + 0 + 25,500 | +1,62,741 | **2,28,241** |
+| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 25,500 | +1,62,741 | **2,34,241** |
 | Painter's quote + material extra (+18 k) | 58,000 + 0 + 25,500 | +1,62,741 | **2,46,241** |
 | Best: all tests pass, cheapest paint | 48,400 + 0 + 25,500 | +1,62,741 | **2,36,641** |
 | Likely: only #1 fails, A+ | 66,000 + 8,000 + 25,500 | +1,62,741 | **2,62,241** |
