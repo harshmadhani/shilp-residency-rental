@@ -37,6 +37,21 @@ Painting is quoted per **paintable sq ft** = walls + ceilings. The working rule 
 
 > Check with one tape measure before signing: wall length × 10 ft height + ceiling area, per room. If a painter quotes on built-up area (2,360) rather than paintable area, his per-sq-ft rate will look cheap and the bill will not be.
 
+### What is actually painted, and what is not
+
+| Surface | Painted? | Notes |
+|---|---|---|
+| Walls, all rooms | Yes | Counted in the 4,400 |
+| Ceilings, all rooms | Yes | Counted in the 4,400 |
+| **Kitchen walls above the dado** | Yes, but little | Backsplash tiles to ~4 ft and the granite platform cover much of the wall. Roughly **120–160 sq ft** paintable in a 98 sq ft kitchen |
+| **Kitchen cabinet back wall** | **No** | Hidden behind the 18 mm ply carcass of the ₹71,000 kitchen |
+| **Toilet walls** | Partly | Tiles to the dado line; the remainder is painted |
+| **Toilet ceilings** | Yes | 3 × ~30 sq ft = ~90 sq ft, the first place a cheap paint blisters |
+| Doors, frames, windows, grills, railing | Only if you pay for enamel | The ₹8,000–15,000 line, not in the painter's ₹40,000 |
+| Granite platform, tiles, window sills, skirting | **No** | Stone and tile, never painted |
+
+So 4,400 is a fair estimate of what a painter actually coats. The kitchen looks like a large exemption but is small in sq ft: tiles and platform remove ~150 sq ft out of 4,400, about **3.5%**.
+
 ## 2. The four ways to do it
 
 Ahmedabad market ranges (per sq ft, material and labour included): repaint ₹12–28 · fresh with putty ₹28–50 · putty alone ₹10–20 · primer per coat ₹5–12.
