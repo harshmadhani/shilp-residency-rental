@@ -149,6 +149,41 @@ That is the real saving — ₹4,000–10,000 below his quote for a spec that su
 
 **If you do take it:** pay in three stages (30% start, 40% after primer, 30% after final coat), hold **10% for three months**, and get the dealer invoice in your name. §2b has the exact payment ladder and the Hindi scope sheet.
 
+## 2c. Applying the kitchen logic to painting
+
+The kitchen went from ₹83,835 to ₹71,000. Here is the same reasoning, one stage at a time, on the painter's ₹40,000.
+
+| Step | Kitchen | Painting | Allowed? |
+|---|---|---|---|
+| **1. Remove GST** | 83,835 ÷ 1.18 = 71,047 | 40,000 ÷ 1.18 = **33,898** | Yes, but backwards. The kitchen number was quoted *without* GST; the painter's ₹40,000 is a cash price with no GST in it at all. Dividing it by 1.18 invents a discount that does not exist |
+| **2. Trade discount on material** | Ply and laminate at trade rate | Paint at dealer rate, ~20% off MRP. Already in the ₹40,000 | Yes, already applied |
+| **3. Cheaper components of the same spec** | 0.8 mm inner laminate, local channels | Local putty, thinned coats | Yes, and this is what 40,000 already buys (§2b) |
+| **4. Fewer units of work** | Fewer cabinets | No lapi, ceilings one coat | Yes. This is the real saving: **primer + 2 coats Tractor, no lapi = ₹30,000–36,000** |
+| **5. Drop the premium tier** | Granite counter excluded | Tractor already the cheapest emulsion; distemper is one step lower (₹26,400–35,200) | Yes, but distemper rubs off on walls |
+| **6. Scope reduction** | No loft, no tall unit | Doors, grills and windows not painted | Yes — that is the ₹8,000–15,000 enamel line |
+
+**Verdict: the logic applies, and it has already been applied.** ₹40,000 is what the kitchen's ₹71,000 is: a real job at the bottom spec, priced with a thin margin. The only step that does not transfer is GST removal.
+
+### The fully-trimmed painting job
+
+| Trim | Scope | ₹ |
+|---|---|---|
+| Painter's current quote | 2 lapi + primer + 2–3 Tractor | 40,000 |
+| **No lapi** (putty sound) | Primer + 2 Tractor | **30,000–36,000** |
+| Cheapest acceptable | Distemper ceilings, Tractor walls | 33,000–39,000 |
+| Distemper everywhere | Not advised | 26,400–35,200 |
+| Add enamel on doors and grills | 5 doors, frames, windows, railing | +8,000–15,000 |
+
+**This is different from the kitchen in one way that matters.** The kitchen is a fixed thing you buy once; paint is judged in 2–3 years. The kitchen's cheap option (0.8 mm inner laminate) is invisible to a tenant. The painting equivalent (thinned coats) is the one thing a tenant sees when they wipe a wall.
+
+**So trim the area, not the coats.**
+- Drop lapi if the putty is sound: saves ₹10,000.
+- Paint the ceilings one coat: saves ₹3,000.
+- Leave doors and grills for later: saves ₹8,000–15,000.
+- Do not thin the wall paint: it saves ₹6,000 and costs a repaint in 2 years.
+
+That lands at **₹30,000–36,000 for the walls and ceilings**, which is the true floor of this job, and it is ₹4,000–10,000 below the quote you already have.
+
 ## 2b. He confirmed all five points — is ₹40,000 a scam?
 
 **No. There is no Ahmedabad-specific painting racket, and ₹40,000 is deliverable. But it is a 6%-margin price, and a 6%-margin price is exactly where the two things you care about — branded putty and unthinned coats — get quietly dropped.**
