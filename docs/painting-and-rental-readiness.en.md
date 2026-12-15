@@ -33,7 +33,7 @@
 
 Painting is quoted per **paintable sq ft** = walls + ceilings. The working rule for a residential interior is **3.5 × carpet** (ceiling = carpet, walls ≈ 2.5 × carpet after doors and windows):
 
-**1,250 × 3.5 ≈ 4,400 sq ft**, and everything below is costed at **4,400 sq ft** (range 4,200–4,700).
+**1,250 × 3.5 ≈ 4,400 sq ft** on paper, but the three toilets are fully tiled (walls and ceilings), so **subtract ~290 sq ft**: **4,100 sq ft** is the figure to negotiate on (range 3,950–4,300). Everything below is still shown at 4,400 for comparability, and the last column shows the same option at 4,100.
 
 > Check with one tape measure before signing: wall length × 10 ft height + ceiling area, per room. If a painter quotes on built-up area (2,360) rather than paintable area, his per-sq-ft rate will look cheap and the bill will not be.
 
@@ -41,27 +41,27 @@ Painting is quoted per **paintable sq ft** = walls + ceilings. The working rule 
 
 | Surface | Painted? | Notes |
 |---|---|---|
-| Walls, all rooms | Yes | Counted in the 4,400 |
-| Ceilings, all rooms | Yes | Counted in the 4,400 |
+| Walls, all rooms | Yes | Counted in the area |
+| Ceilings, all rooms | Yes | Counted in the area |
 | **Kitchen walls above the dado** | Yes, but little | Backsplash tiles to ~4 ft and the granite platform cover much of the wall. Roughly **120–160 sq ft** paintable in a 98 sq ft kitchen |
 | **Kitchen cabinet back wall** | **No** | Hidden behind the 18 mm ply carcass of the ₹71,000 kitchen |
-| **Toilet walls** | Partly | Tiles to the dado line; the remainder is painted |
-| **Toilet ceilings** | Yes | 3 × ~30 sq ft = ~90 sq ft, the first place a cheap paint blisters |
+| **Toilet walls** | **No** | Tiled floor to ceiling |
+| **Toilet ceilings** | **No** | Tiled. No paint required |
 | Doors, frames, windows, grills, railing | **No — decided: leave as is** | Already painted by the builder; enamel is out of scope |
 | Granite platform, tiles, window sills, skirting | **No** | Stone and tile, never painted |
 
-So 4,400 is a fair estimate of what a painter actually coats. The kitchen looks like a large exemption but is small in sq ft: tiles and platform remove ~150 sq ft out of 4,400, about **3.5%**.
+So the toilets come out entirely: 3 toilets × ~97 sq ft of walls + ceiling ≈ **290 sq ft**, about **6.5%** of the 4,400. The kitchen removes a further ~150 sq ft.
 
 ## 2. The four ways to do it
 
 Ahmedabad market ranges (per sq ft, material and labour included): repaint ₹12–28 · fresh with putty ₹28–50 · putty alone ₹10–20 · primer per coat ₹5–12.
 
-| Option | What it includes | Rate (₹/sq ft) | **Total at 4,400 sq ft** | Verdict |
-|---|---|---|---|---|
-| **A. Economy repaint** | Patch, primer, 2 coats Tractor-class | 11 | **₹48,400** | Only if the walls are perfect. Chalky paint that marks when wiped |
-| **A+. Standard repaint** | Patch, sand, primer, 2 coats Apcolite-class | 15 | **₹66,000** | **The pick if the builder's putty is sound** |
-| **B. Rental-standard fresh** | Putty 2 coats, primer, 2 coats Apcolite | 22–28 | **₹96,800–1,23,200** (use 24 → **₹1,05,600**) | **The pick if walls are bare or patchy** |
-| **C. Premium fresh** | Putty + lapi, primer, 2 coats Royale | 30–42 | **₹1,32,000–1,84,800** (use 34 → **₹1,49,600**) | Overkill for a rental |
+| Option | What it includes | Rate (₹/sq ft) | **Total at 4,400 sq ft** | **At 4,100 sq ft** | Verdict |
+|---|---|---|---|---|---|
+| **A. Economy repaint** | Patch, primer, 2 coats Tractor-class | 11 | **₹48,400** | **₹45,100** | Only if the walls are perfect. Chalky paint that marks when wiped |
+| **A+. Standard repaint** | Patch, sand, primer, 2 coats Apcolite-class | 15 | **₹66,000** | **₹61,500** | **The pick if the builder's putty is sound** |
+| **B. Rental-standard fresh** | Putty 2 coats, primer, 2 coats Apcolite | 22–28 | **₹96,800–1,23,200** (use 24 → **₹1,05,600**) | **₹90,200–1,14,800** (use 24 → **₹98,400**) | **The pick if walls are bare or patchy** |
+| **C. Premium fresh** | Putty + lapi, primer, 2 coats Royale | 30–42 | **₹1,32,000–1,84,800** (use 34 → **₹1,49,600**) | **₹1,23,000–1,72,200** (use 34 → **₹1,39,400**) | Overkill for a rental |
 | **D. Add lapi only in main rooms** | Lapi on ~2,000 sq ft of wall in living/dining/bedrooms | 8 | **+₹16,000** | Worth it only where the wall catches side light |
 
 **Recommended: A+ at ₹66,000 if the flat already has sound putty; B at ₹1,05,600 if it does not.** Add D only in the living room if the walls look wavy under the tube light.
@@ -102,7 +102,8 @@ Labour-only painting runs ₹5–7/sq ft in Ahmedabad, so **₹22,000–31,000**
 |---|---|---|---|
 | Super built-up — probably what he measured | 2,360 | **₹16.95** | Economy emulsion all-in is ₹16–24/sq ft. Add lapi and the honest rate is ₹25+ |
 | Carpet | 1,250 | **₹32** | He would be charging carpet area as if it were paintable area — the reverse of the usual trick, and overpriced |
-| **Paintable — the only correct basis** | **4,400** | **₹9.09** | Below the ₹16–24 economy band, and below lapi's own ₹10–15/sq ft |
+| **Paintable, toilets tiled and excluded** | **4,100** | **₹9.76** | Below the ₹16–24 economy band, and below lapi's own ₹10–15/sq ft |
+| Paintable, before the toilet deduction | 4,400 | ₹9.09 | Same conclusion |
 
 That last line is the whole problem. At the area you actually have to paint, ₹40,000 does not buy the three stages he named.
 
