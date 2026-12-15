@@ -47,7 +47,7 @@ Painting is quoted per **paintable sq ft** = walls + ceilings. The working rule 
 | **Kitchen cabinet back wall** | **No** | Hidden behind the 18 mm ply carcass of the ₹71,000 kitchen |
 | **Toilet walls** | Partly | Tiles to the dado line; the remainder is painted |
 | **Toilet ceilings** | Yes | 3 × ~30 sq ft = ~90 sq ft, the first place a cheap paint blisters |
-| Doors, frames, windows, grills, railing | Only if you pay for enamel | The ₹8,000–15,000 line, not in the painter's ₹40,000 |
+| Doors, frames, windows, grills, railing | **No — decided: leave as is** | Already painted by the builder; enamel is out of scope |
 | Granite platform, tiles, window sills, skirting | **No** | Stone and tile, never painted |
 
 So 4,400 is a fair estimate of what a painter actually coats. The kitchen looks like a large exemption but is small in sq ft: tiles and platform remove ~150 sq ft out of 4,400, about **3.5%**.
@@ -175,7 +175,7 @@ The kitchen went from ₹83,835 to ₹71,000. Here is the same reasoning, one st
 | **3. Cheaper components of the same spec** | 0.8 mm inner laminate, local channels | Local putty, thinned coats | Yes, and this is what 40,000 already buys (§2b) |
 | **4. Fewer units of work** | Fewer cabinets | No lapi, ceilings one coat | Yes. This is the real saving: **primer + 2 coats Tractor, no lapi = ₹30,000–36,000** |
 | **5. Drop the premium tier** | Granite counter excluded | Tractor already the cheapest emulsion; distemper is one step lower (₹26,400–35,200) | Yes, but distemper rubs off on walls |
-| **6. Scope reduction** | No loft, no tall unit | Doors, grills and windows not painted | Yes — that is the ₹8,000–15,000 enamel line |
+| **6. Scope reduction** | No loft, no tall unit | Doors and grills left as is (decided) | Already done — walls and ceilings only |
 
 **Verdict: the logic applies, and it has already been applied.** ₹40,000 is what the kitchen's ₹71,000 is: a real job at the bottom spec, priced with a thin margin. The only step that does not transfer is GST removal.
 
@@ -187,17 +187,17 @@ The kitchen went from ₹83,835 to ₹71,000. Here is the same reasoning, one st
 | **No lapi** (putty sound) | Primer + 2 Tractor | **30,000–36,000** |
 | Cheapest acceptable | Distemper ceilings, Tractor walls | 33,000–39,000 |
 | Distemper everywhere | Not advised | 26,400–35,200 |
-| Add enamel on doors and grills | 5 doors, frames, windows, railing | +8,000–15,000 |
+| Enamel on doors and grills | **Not doing — left as is** | 0 |
 
 **This is different from the kitchen in one way that matters.** The kitchen is a fixed thing you buy once; paint is judged in 2–3 years. The kitchen's cheap option (0.8 mm inner laminate) is invisible to a tenant. The painting equivalent (thinned coats) is the one thing a tenant sees when they wipe a wall.
 
-**So trim the area, not the coats.**
+**So trim the stages, not the coats.**
 - Drop lapi if the putty is sound: saves ₹10,000.
-- Paint the ceilings one coat: saves ₹3,000.
-- Leave doors and grills for later: saves ₹8,000–15,000.
+- Paint the ceilings one coat where they are already white: saves ₹3,000.
+- Doors and grills are already out: no enamel line.
 - Do not thin the wall paint: it saves ₹6,000 and costs a repaint in 2 years.
 
-That lands at **₹30,000–36,000 for the walls and ceilings**, which is the true floor of this job, and it is ₹4,000–10,000 below the quote you already have.
+That lands at **₹30,000–36,000 for walls and ceilings**, which is the true floor of this job, and it is ₹4,000–10,000 below the quote you already have.
 
 ## 2b. He confirmed all five points — is ₹40,000 a scam?
 
@@ -227,9 +227,9 @@ So the quote is not a trap. It is a real price for a slightly thinner version of
 |---|---|---|
 | **Material substitution** | Branded lid, unbranded paint. Counterfeit Asian Paints is current, not historical: a Bawana factory with 1,000+ fake buckets was raided in **Dec 2026**, a fake wall-primer unit was busted in Tirunelveli in **Nov 2026**, and sellers were arrested in Chennai in 2025. A Tractor lid proves nothing | **High** — cheapest way for him to recover ₹5,000–8,000 |
 | **Advance and vanish** | 50% up front, two days of work, phone off. Gujarat has the pattern on record: a Gandhinagar advance complaint (2022), a ₹11 L Rajkot renovation fraud, and a **Gota-based** interior firm booked in 2025 for ₹14.45 L | **Low–medium** — he is local and you can visit his site |
-| **Mid-job extras** | "Sir, damp hai, sealer lagega — ₹12,000 extra." Or door/grill enamel quoted after the walls are done | **High** — your walls are chalky, which is the perfect excuse |
+| **Mid-job extras** | "Sir, damp hai, sealer lagega — ₹12,000 extra." Or bathroom ceilings quoted after the walls are done | **High** — your walls are chalky, which is the perfect excuse |
 
-**What ₹40,000 almost certainly does not include** unless he says so: **enamel on 5 doors, frames, windows, grills and the balcony railing (₹8,000–15,000)**, and possibly the three bathroom ceilings. Get that in writing now, not after the walls are painted.
+**Decision (15 Dec 2026): doors and grills stay as they are.** The enamel line is out of scope, so the painter's job is **walls and ceilings only**.
 
 ### The counter-offer that keeps the price honest
 
@@ -278,7 +278,7 @@ KAAM KI SHART — FLAT PAINTING, ₹__________
 3. Primer: 1 coat Asian TruCare ya Berger. Paint: Asian Tractor, 2 coat wall par, 2 coat ceiling par.
 4. Paint ka dealer bill mere naam par. Khaali bucket aur bag site par rakhe rahenge.
 5. Sanding, masking, furniture cover aur safai included. Fans, lights, switches, rods, bathroom fittings, floor — sab dhakna hai.
-6. Damp / sealer / door-grill enamel is quote me nahi. Alag likhit quote.
+6. Damp / sealer / bathroom ceiling is quote me nahi. Door-grill enamel nahi chahiye.
 7. 12 mahine peeling / flaking guarantee, likhit me, signature aur mobile number ke saath.
 8. Payment: 5,000 shuru me, 10,000 lapi ke baad, 12,000 primer + 1 coat ke baad, 9,000 final ke baad, 4,000 3 mahine baad.
 ```
