@@ -7,7 +7,9 @@
 
 ## 0. Status — bought vs pending (12 Dec 2026)
 
-**Bought so far: 5 ceiling fans, 3 bathroom lights, and the foyer + balcony lamps.** Everything else on this page is still to buy.
+**Bought so far: 5 ceiling fans, 3 bathroom lights, the foyer + balcony lamps, the kitchen, 3 geysers, the 15-piece bath set and the pigeon net.** Everything else on this page is still to buy.
+
+> Actually bought: **AO Smith Minibot 3 L at ₹3,500 each**, the bath set at **₹9,000** and the net at **₹5,500 for balcony + all windows, extended**. The Havells geyser comparison in §4 stays as reference.
 
 | # | Head | Item | Model | Need | Bought | Pending | Unit (₹) | Spent (₹) | Still to spend (₹) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -20,22 +22,22 @@
 | 6 | Exhaust | Toilet exhaust | Crompton Brisk Air 150 mm | 3 | 0 | 3 | 1,350 | 0 | 4,050 |
 | 7 | Exhaust | Kitchen exhaust | Havells Ventil Air DX 200 mm | 1 | 0 | 1 | 1,450 | 0 | 1,450 |
 | 8 | Soft | Curtain rods | Local SS 1" pipe | 6 | 0 | 6 | 1,000 | 0 | 6,000 |
-| 9 | Bath | **Bath accessories** (3 soap dish, 3 napkin ring, 3 rack, 6 hooks) | **Acura 708 / 704 / 706 + Hector Met** — quoted 10,755 for the lot | 1 lot | 0 | **1 lot** | — | 0 | **10,755** |
+| 9 | Bath | **Bath accessories** (3 soap dish, 3 napkin ring, 3 rack, 6 hooks) | **Acura 708 / 704 / 706 + Hector Met** | 1 lot | **1 lot** | 0 | 9,000 | **9,000** | 0 |
 | 10 | Bath | Mirror | Local 18" × 24", 5 mm | 3 | 0 | 3 | 800 | 0 | 2,400 |
-| | | **Fixtures material** | | | | | | **21,245** | **32,841** |
+| | | **Fixtures material** | | | | | | **30,245** | **22,086** |
 | 11 | Labour | Installation | Electrician (fan, light, exhaust, rod, bath) | — | 0 | 1 | — | 0 | 8,650 |
-| 12 | Geysers | Geyser | Havells Instanio 3 L instant, 3 kW | 3 | 0 | 3 | 3,690 | 0 | 11,070 |
+| 12 | Geysers | Geyser | **AO Smith Minibot 3 L instant** | 3 | **3** | 0 | 3,500 | **10,500** | 0 |
 | 13 | Geysers | Geyser fitting | Plug top, pipes, tap, 15 A point | 3 | 0 | 3 | 700 | 0 | 2,100 |
-| 14 | Net | Pigeon net | Balcony, 1.5 mm UV nylon, installed | 1 | 0 | 1 | — | 0 | 3,000 |
-| | | **TOTAL** | | | | | | **21,245** | **57,661** |
+| 14 | Net | Pigeon net | Balcony + all windows, extended, installed | 1 | **1** | 0 | — | **5,500** | 0 |
+| | | **TOTAL** | | | | | | **46,245** | **32,836** |
 
 | | Amount |
 |---|---|
-| Furniture (kitchen + doors — contractor) | 83,835 |
-| Fixtures, geysers and net — all-in | 78,906 |
-| **Whole fit-out** | **1,62,741** |
-| **Already spent** | **21,245** |
-| **Still to spend** | **1,41,496** |
+| Furniture (kitchen + doors — contractor) | 71,000 |
+| Fixtures, geysers and net — all-in | 79,081 |
+| **Whole fit-out** | **1,50,081** |
+| **Already spent** | **1,17,245** |
+| **Still to spend** | **32,836** |
 
 **Lights bought, and the prices shown for them:** the 3 bathroom lights and the foyer/balcony lamps are carried at the *budget* price (₹550 each and ₹175 each) because the invoices were not to hand. The Crompton 9 W bath light is normally well under ₹550, so the real spend is probably ₹1,000–1,500 lower — adjust the "already spent" line when you have the bills.
 

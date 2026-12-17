@@ -555,7 +555,7 @@ The ₹9,000 curtain line was the top end (₹1,500 per window, tailored). Ready
 
 | Head | ₹ |
 |---|---|
-| Furniture + fixtures + geysers + net (existing fit-out) | 1,62,741 |
+| Furniture + fixtures + geysers + net (existing fit-out) | 1,50,081 |
 | Rental readiness (§6, budget picks) | 12,700 |
 
 **Painting base, pick one:**
@@ -582,19 +582,17 @@ The ₹9,000 curtain line was the top end (₹1,500 per window, tailored). Ready
 
 | Scenario | Painting + fixes + readiness | + fit-out | **All-in** |
 |---|---|---|---|
-| **Painter's 40,000 as stated** | 40,000 + 0 + 12,700 | +1,62,741 | **2,15,441** |
-| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 12,700 | +1,62,741 | **2,21,441** |
-| Painter's quote + material extra (+18 k) | 58,000 + 0 + 12,700 | +1,62,741 | **2,33,441** |
-| Best: all tests pass, cheapest paint | 48,400 + 0 + 12,700 | +1,62,741 | **2,23,841** |
-| Likely: only #1 fails, A+ | 66,000 + 8,000 + 12,700 | +1,62,741 | **2,49,441** |
-| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 12,700 | +1,62,741 | **2,55,441** |
-| Widespread: full re-putty (B) | 1,05,600 + 0 + 12,700 | +1,62,741 | **2,81,041** |
-| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 12,700 | +1,62,741 | **2,98,541** |
-| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 12,700 | +1,62,741 | **3,15,041** |
+| **Painter's 40,000 as stated** | 40,000 + 0 + 12,700 | +1,50,081 | **2,02,781** |
+| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 12,700 | +1,50,081 | **2,08,781** |
+| Painter's quote + material extra (+18 k) | 58,000 + 0 + 12,700 | +1,50,081 | **2,20,781** |
+| Best: all tests pass, cheapest paint | 48,400 + 0 + 12,700 | +1,50,081 | **2,11,181** |
+| Likely: only #1 fails, A+ | 66,000 + 8,000 + 12,700 | +1,50,081 | **2,36,781** |
+| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 12,700 | +1,50,081 | **2,42,781** |
+| Widespread: full re-putty (B) | 1,05,600 + 0 + 12,700 | +1,50,081 | **2,68,381** |
+| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 12,700 | +1,50,081 | **2,85,881** |
+| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 12,700 | +1,50,081 | **3,02,381** |
 
-At ₹31,000 rent the likely case is about **8 months' rent** before the first cheque; the worst case is about **10**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
-
-> The fit-out figure still contains the kitchen at its old ₹83,835. It was done for ₹71,000, so these rows are about ₹12,800 higher than reality until the purchase tracker is updated.
+At ₹31,000 rent the likely case is about **7.6 months' rent** before the first cheque; the worst case is about **9.8**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
 
 **Phasing if cash-flow matters:** paint + clean + locks + electrical now, curtains and pest control before the first visit, and nothing else until the tenant asks.
 
