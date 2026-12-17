@@ -108,7 +108,20 @@ Putty is the masala, lapi is the cooking. You buy putty to do lapi.
 
 **The one-line rule: putty is for adhesion, lapi is for looks, primer is never optional.**
 
-Order, always: **fix damp → scrape loose → putty → sand → primer → paint.** Never lapi over a chalky wall without a sealer: the lapi sticks to the powder, not the wall, and comes off in sheets.
+**The order depends on what is under the paint:**
+
+| Situation | Sequence |
+|---|---|
+| **Sound existing putty** (your case) | fix damp → sand + spot putty → primer → 2 coats paint |
+| **Bare plaster, or scraped back** (option B) | **primer 1 coat → putty/lapi 2 coats → sand → primer 1 coat → 2 coats paint** |
+
+That second row is Asian Paints' own sequence on the Tractor page: 1 coat primer, 2 coats putty, 1 coat primer, 2 coats Tractor. The first primer seals the bare plaster so the putty is not sucked dry, and it is the one stage people skip when they re-putty. Budget **+7,000–9,000** for it if you go the full-putty route (the 98,400 range assumes one primer).
+
+**Lapi always sits in the putty slot** — after the first primer if there is one, and before the final primer. Never over the primer that goes under the paint.
+
+The same page says new masonry should cure **28 days** before painting, which is why a new flat waits a month.
+
+Never lapi over a chalky wall without a sealer: the lapi sticks to the powder, not the wall, and comes off in sheets.
 
 ## 5. The painter quotes you have
 
@@ -189,10 +202,12 @@ At ₹31,000 rent, the likely case is about **7.4 months** of rent before the fi
 1. Fix damp and plumbing.
 2. Sand, mask, spot putty.
 3. Sealer if chalky.
-4. Primer.
-5. 2 coats Tractor, walls and ceilings.
-6. Inspect in raking torch light between coats.
-7. Snag list, then clean.
+4. Primer (and, if the walls are scraped bare, primer again under the putty).
+5. Lapi/putty if the tests failed, then sand.
+6. Primer.
+7. 2 coats Tractor, walls and ceilings.
+8. Inspect in raking torch light between coats.
+9. Snag list, then clean.
 
 ## 12. What to ask the painter
 
