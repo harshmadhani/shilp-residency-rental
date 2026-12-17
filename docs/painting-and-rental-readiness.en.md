@@ -372,6 +372,44 @@ Read it as a ladder: each extra stage is a *material* line you can see, and the 
 
 Plus labour ₹25,000–35,000 → **₹51,000–61,000** for a properly primed, selectively levelled job.
 
+### Wholesale prices, and can the painter buy cheaper
+
+Dealer / wholesale rates are 20–35% below MRP. Live references, Dec 2026:
+
+| Material | Street price (used in this doc) | Wholesale / dealer | Evidence |
+|---|---|---|---|
+| Tractor Emulsion 20 L | 2,600–3,870 | **2,300–2,600** | MRP ₹4,700. Online ₹2,619–3,560. IndiaMART wholesale bucket ₹2,600 |
+| Primer 20 L | 1,591 | **1,300–1,450** | TruCare Economy, dealer discount |
+| Putty 40 kg | 1,200 | **750–950** | Ahmedabad dealer price list, wall putty ₹750–950 / 40 kg |
+| Wall sealer 20 L | 2,000–2,500 | **1,700–2,100** | Same discount band |
+
+So the material for the full job at wholesale:
+
+| Job | Material ₹ |
+|---|---|
+| Spot putty + 1 lapi + primer + Tractor | ≈ 16,700 |
+| 2 lapi + primer + Tractor | ≈ 21,500 |
+| + sealer | +3,400–4,300 |
+| Apcolite instead of Tractor | +5,000–7,000 |
+
+**Can the painter buy cheaper? Yes.** Authorized dealers sell to contractors at 20–35% off MRP, and brands run contractor loyalty schemes on top. That discount is exactly how he can quote ₹40,000. Two conditions if you want the discount to reach you: **the invoice must be in your name**, and **the sealed buckets must sit on site until you open them**. Otherwise the discount goes into his pocket and you get the local bucket.
+
+### Which quote: 32k, 40k or 50k
+
+| Quote | ₹/sq ft | Material if it is 2 lapi + primer + 2 coats | Left for labour | What it can really be |
+|---|---|---|---|---|
+| **32,000** | 7.80 | 21,500 | 10,500 | Spot putty + **one** lapi coat + 2 coats. Not a two-coat lapi job |
+| **40,000** | 9.76 | 21,500 | 18,500 | Two lapi coats only with a 2-man crew at low daily wages. The lapi will be the thin thing |
+| **50,000** | 12.20 | 21,500 | 28,500 | Two full lapi coats, primer, 2–3 coats, and a normal margin. **The honest price for the full job** |
+
+**Recommendation: choose by the test result, not the price.**
+
+- **Wipe test says the powder stops** (surface dust) → take the **32,000**, with primer written in, and a sealer only if the palm test still powders.
+- **Powder keeps coming, or the tape/water test fails** → take the **50,000**. A chalky wall is exactly where the cheap lapi fails, and the 32k and 40k are the two quotes that cannot afford real lapi.
+- **The 40,000 is the one I would skip** unless he writes "2 full lapi coats on walls and ceilings, branded putty". Its arithmetic only closes with a thin lapi.
+
+**Ask the ₹50,000 painter: "40,000 wale se 10,000 zyada me kya extra doge?"** If the answer is "3 coats instead of 2" and nothing else, the 50k is not worth it. If it is "2 full lapi coats, Birla putty, primer, and a written guarantee", it is the best buy of the three.
+
 ## 3. Is the builder's putty sound? Nine checks, 20 minutes
 
 Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). What you need: a coin, a blade, cello tape, a spray bottle with water, a 30 × 30 cm piece of clear polythene, a dry cloth and a torch.
@@ -588,4 +626,4 @@ Applies whether you keep it or rent it. The order matters more than the products
 - **Get the 12-month guarantee in writing** before the final payment.
 - **Do not paint over damp.** It peels within one monsoon and the repaint is yours.
 
-**For this flat specifically, the practical sequence:** kitchen carpentry (₹71,000) → wardrobe assembly → geysers → painting (walls and ceilings only) → deep clean → curtains. The fans and lights are already installed, so they get masked, not removed.
+**For this flat specifically (status 17 Dec 2026):** kitchen done → wardrobe deferred → geyser installed → **painting (walls and ceilings only) is next** → deep clean → curtains. The fans and lights are already installed, so they get masked, not removed.
