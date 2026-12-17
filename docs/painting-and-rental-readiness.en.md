@@ -63,7 +63,7 @@ So the toilets come out entirely: 3 toilets × ~97 sq ft of walls + ceiling ≈ 
 | Balcony | 58 | ~200 | ~1,950 | **Optional.** See below |
 | Toilets ×3 | 112 | 0 | 0 | **No** — fully tiled |
 
-If you also drop the balcony and the wash: **4,100 − 365 ≈ 3,735 sq ft**, and the painter's ₹40,000 becomes about **₹36,450**.
+If you also drop the balcony and the wash: **4,100 − 365 ≈ 3,735 sq ft**, and the painter's ₹40,000, scaled by area, becomes about **₹36,450**. That is the *same quote* on a smaller area, not a market estimate. The independent estimate for primer + 2 coats Tractor at 3,735 sq ft is **₹33,600–41,100** (₹9–11/sq ft) — the two overlap, which is expected.
 
 **Why the balcony was in the number:** nobody chose it. The 3.5 × carpet formula was applied to the whole carpet, and the balcony has walls and a ceiling like any other room, so it came along. Two caveats if you do paint it:
 

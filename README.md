@@ -14,6 +14,7 @@ Working documents for fitting out the flat for **long-term furnished rental** (t
 | `docs/painting-and-rental-readiness.en.md` | Painting (putty, lapi, primer, emulsion) costs and the pre-letting checklist — Ahmedabad rates, four costed options, all-in number |
 | `docs/budget-picks.en.md` | Every head in one place: my tier scale (budget / value / slightly expensive / overkill), the pick and price per item, and the cheaper and upgrade alternatives by brand |
 | `docs/visual-guide.en.md` | Mermaid diagrams: money flow, painting decision tree, order of work, tier scale, and the source links |
+| `docs/painting-local-words.md` | Painting explained with the words a Gujarati painter uses (lapi, astar, putty, ghisai), with mermaid diagrams |
 | `dashboard/index.html` | Offline dashboard: spend cards, a painting calculator, the stage costs and the tier scale. Open it in a browser |
 | `docs/vendor-confirmation.en.md` | Work confirmation / specification sheet, English reference version |
 | `docs/quotation.hi.md` | Hindi quotation — source of the PDF handed to the contractor |
@@ -39,13 +40,13 @@ English documents are kept as markdown for reference. Only the two documents tha
 | **Pigeon net, balcony + all windows, extended** | **1** | **5,500** |
 | **Kitchen fan, atomberg 900 mm** | **1** | **3,400** |
 
-**Pending:** 6 curtain rods, 3 mirrors, geyser fitting and the electrician's installation. Dropped as not required: LED battens, night lamps, toilet and kitchen exhausts.
+**Pending:** 6 curtain rods, 3 mirrors. Dropped as not required: LED battens, night lamps, toilet and kitchen exhausts.
 
 | | ₹ |
 |---|---|
 | Whole fit-out (furniture + fixtures + geysers + net) | 1,43,644 |
-| Spent | 1,24,494 |
-| Still to spend | 19,150 |
+| Spent | 1,35,244 |
+| Still to spend | 8,400 |
 
 **Lights: nothing left to buy** — the 12 LED battens and 3 night lamps were dropped on 18 Dec. Fitted: 3 bathroom lights, foyer, balcony. The itemised chart is **§0** and the room-by-room list is **§1** of `docs/lights-fans-fixtures.en.md`.
 

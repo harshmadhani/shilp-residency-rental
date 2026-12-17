@@ -25,21 +25,21 @@
 | 9 | Bath | **Bath accessories** (3 soap dish, 3 napkin ring, 3 rack, 6 hooks) | **Acura 708 / 704 / 706 + Hector Met** | 1 lot | **1 lot** | 0 | 9,000 | **9,000** | 0 |
 | 10 | Bath | Mirror | Local 18" × 24", 5 mm | 3 | 0 | 3 | 800 | 0 | 2,400 |
 | | | **Fixtures material** | | | | | | **37,494** | **8,400** |
-| 11 | Labour | Installation | Electrician (fan, light, exhaust, rod, bath) | — | 0 | 1 | — | 0 | 8,650 |
+| 11 | Labour | Installation | Electrician (fan, light, rod, bath) | — | **1** | 0 | — | **8,650** | 0 |
 | 12 | Geysers | Geyser | **AO Smith Minibot 3 L instant** | 3 | **3** | 0 | 3,500 | **10,500** | 0 |
-| 13 | Geysers | Geyser fitting | Plug top, pipes, tap, 15 A point | 3 | 0 | 3 | 700 | 0 | 2,100 |
+| 13 | Geysers | Geyser fitting | Plug top, pipes, tap, 15 A point | 3 | **3** | 0 | 700 | **2,100** | 0 |
 | 14 | Net | Pigeon net | Balcony + all windows, extended, installed | 1 | **1** | 0 | — | **5,500** | 0 |
-| | | **TOTAL** | | | | | | **53,494** | **19,150** |
+| | | **TOTAL** | | | | | | **64,244** | **8,400** |
 
 | | Amount |
 |---|---|
 | Furniture (kitchen + doors — contractor) | 71,000 |
 | Fixtures, geysers and net — all-in | 72,644 |
 | **Whole fit-out** | **1,43,644** |
-| **Already spent** | **1,24,494** |
-| **Still to spend** | **19,150** |
+| **Already spent** | **1,35,244** |
+| **Still to spend** | **8,400** |
 
-Remaining: curtain rods 6,000 + mirrors 2,400 + electrician installation 8,650 + geyser fitting 2,100 = **19,150**.
+Remaining: curtain rods 6,000 + mirrors 2,400 = **8,400**.
 
 **Lights bought, and the prices shown for them:** the 3 bathroom lights and the foyer/balcony lamps are carried at the *budget* price (₹550 each and ₹175 each) because the invoices were not to hand. The Crompton 9 W bath light is normally well under ₹550, so the real spend is probably ₹1,000–1,500 lower — adjust the "already spent" line when you have the bills.
 
