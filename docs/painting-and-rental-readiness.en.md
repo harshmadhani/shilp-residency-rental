@@ -52,6 +52,26 @@ Painting is quoted per **paintable sq ft** = walls + ceilings. The working rule 
 
 So the toilets come out entirely: 3 toilets × ~97 sq ft of walls + ceiling ≈ **290 sq ft**, about **6.5%** of the 4,400. The kitchen removes a further ~150 sq ft.
 
+### Which spaces are in the 4,100, and which are worth it
+
+| Space | Floor (sq ft) | Paintable (~3.5×) | ₹ at 9.76 | Include? |
+|---|---|---|---|---|
+| Living, dining, kitchen, 3 bedrooms | 902 | ~3,160 | ~30,800 | **Yes** |
+| Passage, store | part of the carpet remainder | | | **Yes** |
+| Foyer | 25 | ~90 | ~880 | **Yes** — the first thing a tenant sees |
+| Wash | 47 | ~165 | ~1,600 | **Only if its walls are painted.** Skip if tiled |
+| Balcony | 58 | ~200 | ~1,950 | **Optional.** See below |
+| Toilets ×3 | 112 | 0 | 0 | **No** — fully tiled |
+
+If you also drop the balcony and the wash: **4,100 − 365 ≈ 3,735 sq ft**, and the painter's ₹40,000 becomes about **₹36,450**.
+
+**Why the balcony was in the number:** nobody chose it. The 3.5 × carpet formula was applied to the whole carpet, and the balcony has walls and a ceiling like any other room, so it came along. Two caveats if you do paint it:
+
+- **Tractor is an interior paint.** On a balcony it will chalk and fade within one or two monsoons. If the balcony is painted at all, use the leftover exterior or a small can of exterior emulsion.
+- If it is already in decent shape, skipping it is fine. It costs you ₹1,950 of the quote to skip, and a tenant notices a peeling balcony ceiling more than a freshly painted one.
+
+**Why the toilets were not in the number:** they are tiled floor to ceiling, so there is nothing to coat. That is also why I did not list them in the ₹22,000/₹32,000 questions.
+
 ## 2. The four ways to do it
 
 Ahmedabad market ranges (per sq ft, material and labour included): repaint ₹12–28 · fresh with putty ₹28–50 · putty alone ₹10–20 · primer per coat ₹5–12.
@@ -555,7 +575,7 @@ The ₹9,000 curtain line was the top end (₹1,500 per window, tailored). Ready
 
 | Head | ₹ |
 |---|---|
-| Furniture + fixtures + geysers + net (existing fit-out) | 1,50,081 |
+| Furniture + fixtures + geysers + net (existing fit-out) | 1,43,644 |
 | Rental readiness (§6, budget picks) | 12,700 |
 
 **Painting base, pick one:**
@@ -582,17 +602,17 @@ The ₹9,000 curtain line was the top end (₹1,500 per window, tailored). Ready
 
 | Scenario | Painting + fixes + readiness | + fit-out | **All-in** |
 |---|---|---|---|
-| **Painter's 40,000 as stated** | 40,000 + 0 + 12,700 | +1,50,081 | **2,02,781** |
-| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 12,700 | +1,50,081 | **2,08,781** |
-| Painter's quote + material extra (+18 k) | 58,000 + 0 + 12,700 | +1,50,081 | **2,20,781** |
-| Best: all tests pass, cheapest paint | 48,400 + 0 + 12,700 | +1,50,081 | **2,11,181** |
-| Likely: only #1 fails, A+ | 66,000 + 8,000 + 12,700 | +1,50,081 | **2,36,781** |
-| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 12,700 | +1,50,081 | **2,42,781** |
-| Widespread: full re-putty (B) | 1,05,600 + 0 + 12,700 | +1,50,081 | **2,68,381** |
-| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 12,700 | +1,50,081 | **2,85,881** |
-| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 12,700 | +1,50,081 | **3,02,381** |
+| **Painter's 40,000 as stated** | 40,000 + 0 + 12,700 | +1,43,644 | **1,96,344** |
+| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 12,700 | +1,43,644 | **2,02,344** |
+| Painter's quote + material extra (+18 k) | 58,000 + 0 + 12,700 | +1,43,644 | **2,14,344** |
+| Best: all tests pass, cheapest paint | 48,400 + 0 + 12,700 | +1,43,644 | **2,04,744** |
+| Likely: only #1 fails, A+ | 66,000 + 8,000 + 12,700 | +1,43,644 | **2,30,344** |
+| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 12,700 | +1,43,644 | **2,36,344** |
+| Widespread: full re-putty (B) | 1,05,600 + 0 + 12,700 | +1,43,644 | **2,61,944** |
+| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 12,700 | +1,43,644 | **2,79,444** |
+| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 12,700 | +1,43,644 | **2,95,944** |
 
-At ₹31,000 rent the likely case is about **7.6 months' rent** before the first cheque; the worst case is about **9.8**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
+At ₹31,000 rent the likely case is about **7.4 months' rent** before the first cheque; the worst case is about **9.5**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
 
 **Phasing if cash-flow matters:** paint + clean + locks + electrical now, curtains and pest control before the first visit, and nothing else until the tenant asks.
 

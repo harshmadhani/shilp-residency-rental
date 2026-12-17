@@ -7,37 +7,37 @@
 
 ## 0. Status — bought vs pending (12 Dec 2026)
 
-**Bought so far: 5 ceiling fans, 3 bathroom lights, the foyer + balcony lamps, the kitchen, 3 geysers, the 15-piece bath set and the pigeon net.** Everything else on this page is still to buy.
+**Bought so far: 6 fans (5 ceiling + the kitchen fan), 3 bathroom lights, the foyer + balcony lamps, the kitchen, 3 geysers, the 15-piece bath set and the pigeon net.** Everything else on this page is still to buy.
 
-> Actually bought: **AO Smith Minibot 3 L at ₹3,500 each**, the bath set at **₹9,000** and the net at **₹5,500 for balcony + all windows, extended**. The Havells geyser comparison in §4 stays as reference.
+> Actually bought: **kitchen fan atomberg 900 mm at ₹3,400**, **AO Smith Minibot 3 L at ₹3,500 each**, the bath set at **₹9,000** and the net at **₹5,500 for balcony + all windows, extended**. Dropped as not required: LED battens, night lamps, toilet and kitchen exhausts. The comparison sections below stay as reference.
 
 | # | Head | Item | Model | Need | Bought | Pending | Unit (₹) | Spent (₹) | Still to spend (₹) |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Fans | **Ceiling fan** | **atomberg Renesa Prime Remote 1200, Gloss White** | 6 | **5** | **1** | 3,849 | **19,245** | 3,849 |
-| 2 | Fans | **Kitchen fan** | **Bajaj Maxima 600 mm** | 1 | 0 | **1** | 1,832 | 0 | 1,832 |
-| 3 | Lights | **LED batten** (living 2, dining 1, kitchen 2, store 1, wash 1, passage 2, bedrooms 3) | Philips Slimline Ultra 20 W, 4 ft | 12 | 0 | **12** | 175 | 0 | 2,100 |
+| 2 | Fans | **Kitchen fan** | **atomberg 900 mm** | 1 | **1** | 0 | 3,400 | **3,400** | 0 |
+| 3 | Lights | **LED batten** | *not required* | 0 | 0 | 0 | — | 0 | 0 |
 | 3a | Lights | **Foyer + balcony lamp** | 16 W LED bulb in a big-cup holder | 2 | **2** | 0 | 175 | **350** | 0 |
 | 4 | Lights | **Bathroom light** | Crompton 9 W | 3 | **3** | 0 | 550 | **1,650** | 0 |
-| 5 | Lights | Night lamp | Philips SereneShine | 3 | 0 | 3 | 135 | 0 | 405 |
-| 6 | Exhaust | Toilet exhaust | Crompton Brisk Air 150 mm | 3 | 0 | 3 | 1,350 | 0 | 4,050 |
-| 7 | Exhaust | Kitchen exhaust | Havells Ventil Air DX 200 mm | 1 | 0 | 1 | 1,450 | 0 | 1,450 |
+| 5 | Lights | Night lamp | *not required* | 0 | 0 | 0 | — | 0 | 0 |
+| 6 | Exhaust | Toilet exhaust | *not required* | 0 | 0 | 0 | — | 0 | 0 |
+| 7 | Exhaust | Kitchen exhaust | *not required* | 0 | 0 | 0 | — | 0 | 0 |
 | 8 | Soft | Curtain rods | Local SS 1" pipe | 6 | 0 | 6 | 1,000 | 0 | 6,000 |
 | 9 | Bath | **Bath accessories** (3 soap dish, 3 napkin ring, 3 rack, 6 hooks) | **Acura 708 / 704 / 706 + Hector Met** | 1 lot | **1 lot** | 0 | 9,000 | **9,000** | 0 |
 | 10 | Bath | Mirror | Local 18" × 24", 5 mm | 3 | 0 | 3 | 800 | 0 | 2,400 |
-| | | **Fixtures material** | | | | | | **30,245** | **22,086** |
+| | | **Fixtures material** | | | | | | **33,645** | **12,249** |
 | 11 | Labour | Installation | Electrician (fan, light, exhaust, rod, bath) | — | 0 | 1 | — | 0 | 8,650 |
 | 12 | Geysers | Geyser | **AO Smith Minibot 3 L instant** | 3 | **3** | 0 | 3,500 | **10,500** | 0 |
 | 13 | Geysers | Geyser fitting | Plug top, pipes, tap, 15 A point | 3 | 0 | 3 | 700 | 0 | 2,100 |
 | 14 | Net | Pigeon net | Balcony + all windows, extended, installed | 1 | **1** | 0 | — | **5,500** | 0 |
-| | | **TOTAL** | | | | | | **46,245** | **32,836** |
+| | | **TOTAL** | | | | | | **49,645** | **22,999** |
 
 | | Amount |
 |---|---|
 | Furniture (kitchen + doors — contractor) | 71,000 |
-| Fixtures, geysers and net — all-in | 79,081 |
-| **Whole fit-out** | **1,50,081** |
-| **Already spent** | **1,17,245** |
-| **Still to spend** | **32,836** |
+| Fixtures, geysers and net — all-in | 72,644 |
+| **Whole fit-out** | **1,43,644** |
+| **Already spent** | **1,20,645** |
+| **Still to spend** | **22,999** |
 
 **Lights bought, and the prices shown for them:** the 3 bathroom lights and the foyer/balcony lamps are carried at the *budget* price (₹550 each and ₹175 each) because the invoices were not to hand. The Crompton 9 W bath light is normally well under ₹550, so the real spend is probably ₹1,000–1,500 lower — adjust the "already spent" line when you have the bills.
 

@@ -20,6 +20,7 @@ Judged **relative to each category**, because a night lamp at ₹135 and a kitch
 |---|---|---|
 | Kitchen + doors, IS 710 ply, Ebco | 71,000 | **Value** |
 | 5 × atomberg Renesa Prime Remote 1200 | 3,849 ea | **Value** |
+| Kitchen fan, atomberg 900 mm | 3,400 | **Value** |
 | 3 × AO Smith Minibot 3 L geyser | 3,500 ea | **Value** |
 | 15-piece SS 304 bath set | 9,000 | **Slightly expensive** |
 | Pigeon net, all windows + balcony | 5,500 | **Value** |
@@ -49,17 +50,17 @@ No overkill in the flat. The only deliberate splurge is the bath set.
 |---|---|---|---|
 | Crompton Hill Briz Neo 1200 ₹1,951 | **atomberg Renesa Prime Remote ₹3,849 ←** | Havells Stealth Air / atomberg Efficio ~₹6,000–7,500 | Designer or imported fan ~₹12,000+ |
 
-### Kitchen fan (planned: Bajaj Maxima 1,832)
+### Kitchen fan (yours: atomberg 900 mm, 3,400)
 
-| Budget | Value | Slightly expensive | Overkill |
+| Budget | Value ← | Slightly expensive | Overkill |
 |---|---|---|---|
-| ACTIVA Ornet 600 ₹1,249 | **Bajaj Maxima 600 ₹1,832** | Havells 600 mm cabin fan ~₹2,800 | 600 mm fan with remote ~₹4,000 |
+| ACTIVA Ornet 600 ₹1,249 | **atomberg 900 mm ₹3,400 ←** | Havells 600 mm cabin fan ~₹2,800 | 600 mm fan with remote ~₹4,000 |
 
-### LED batten (12 to buy)
+900 mm (36") is one size below the standard 1200 mm (48"). For a 98 sq ft kitchen it is the right size: a 1200 mm would have been oversized.
 
-| Budget | Value | Slightly expensive | Overkill |
-|---|---|---|---|
-| Local 20 W ₹120 | **Philips Slimline Ultra 20 W ₹175** | Havells Pride Ultra NXT ₹235 | Wi-Fi smart batten ~₹1,200 |
+### LED batten, night lamp, exhausts
+
+**Dropped as not required (18 Dec 2026).** The earlier picks stay on record for reference: Philips Slimline Ultra 20 W ₹175 (batten) · Philips SereneShine ₹135 (night lamp) · Crompton Brisk Air 150 ₹1,350 (toilet exhaust) · Havells Ventil Air DX 200 ₹1,450 (kitchen exhaust).
 
 ### Bathroom light (yours: Crompton 9 W, 550)
 
@@ -67,23 +68,13 @@ No overkill in the flat. The only deliberate splurge is the bath set.
 |---|---|---|---|
 | Generic 9 W ₹300 | **Crompton 9 W ₹550 ←** | Philips IP44 ₹700 | LED mirror light ~₹2,500 |
 
-### Night lamp (3 to buy)
+### Night lamp
 
-| Budget | Value | Slightly expensive | Overkill |
-|---|---|---|---|
-| Local plug-in ₹80 | **Philips SereneShine ₹135** | Philips motion sensor ~₹400 | Smart lamp ~₹2,000 |
+Dropped as not required. Reference: Budget local ₹80 · Value Philips SereneShine ₹135 · Slightly expensive sensor ₹400 · Overkill smart lamp ₹2,000.
 
-### Toilet exhaust (3 to buy)
+### Toilet and kitchen exhausts
 
-| Budget | Value | Slightly expensive | Overkill |
-|---|---|---|---|
-| Basic 150 mm ₹850 | **Crompton Brisk Air 150 ₹1,350** | Havells Ventil Air DX ₹1,600 | Exhaust with heater/light ~₹3,500 |
-
-### Kitchen exhaust (1 to buy)
-
-| Budget | Value | Slightly expensive | Overkill |
-|---|---|---|---|
-| Crompton 200 mm ₹1,100 | **Havells Ventil Air DX 200 ₹1,450** | Auto-shutter branded ~₹1,900 | 300 mm heavy-duty ~₹3,000 |
+Dropped as not required. Reference: toilet Budget ₹850 · Value Crompton Brisk Air ₹1,350 · Slightly expensive Havells Ventil Air DX ₹1,600 · Overkill heater-exhaust ₹3,500. Kitchen: ₹1,100 / ₹1,450 / ₹1,900 / ₹3,000.
 
 ## 4. Bathroom
 
@@ -123,7 +114,7 @@ No overkill in the flat. The only deliberate splurge is the bath set.
 
 | Budget | Value ← | Slightly expensive | Overkill |
 |---|---|---|---|
-| Balcony only ₹2,500–3,000 | **Nylon UV, all windows + balcony ₹5,500 ←** | SS frame windows ₹8,000–10,000 | Branded net + spikes + grills ~₹15,000 |
+| Balcony only ₹2,500–3,000 | **Plastic mesh, near-invisible, all windows + balcony ₹5,500 ←** | SS frame windows ₹8,000–10,000 | Branded net + spikes + grills ~₹15,000 |
 
 ## 6. Painting (walls and ceilings, 4,100 sq ft)
 
