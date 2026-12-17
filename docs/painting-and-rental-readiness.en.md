@@ -138,7 +138,7 @@ If your palm test's powder **stops after wiping** (§3, check #0), you do not ne
 
 | Spec at 4,400 sq ft | Rate | ₹ |
 |---|---|---|
-| Primer + 2 coats Tractor, labour + material | ₹7–8 | **30,000–36,000** |
+| Primer + 2 coats Tractor, labour + material | ₹9–11 | **37,000–45,000** |
 
 That is the real saving — ₹4,000–10,000 below his quote for a spec that suits sound putty. Lapi is only worth paying for if the tape and scratch tests fail, and in that case ₹40,000 is too cheap to be doing it properly.
 
@@ -174,7 +174,7 @@ The kitchen went from ₹83,835 to ₹71,000. Here is the same reasoning, one st
 | **1. Remove GST** | 83,835 ÷ 1.18 = 71,047 | 40,000 ÷ 1.18 = **33,898** | Yes, but backwards. The kitchen number was quoted *without* GST; the painter's ₹40,000 is a cash price with no GST in it at all. Dividing it by 1.18 invents a discount that does not exist |
 | **2. Trade discount on material** | Ply and laminate at trade rate | Paint at dealer rate, ~20% off MRP. Already in the ₹40,000 | Yes, already applied |
 | **3. Cheaper components of the same spec** | 0.8 mm inner laminate, local channels | Local putty, thinned coats | Yes, and this is what 40,000 already buys (§2b) |
-| **4. Fewer units of work** | Fewer cabinets | No lapi, ceilings one coat | Yes. This is the real saving: **primer + 2 coats Tractor, no lapi = ₹30,000–36,000** |
+| **4. Fewer units of work** | Fewer cabinets | No lapi, ceilings one coat | Yes. This is the real saving: **primer + 2 coats Tractor, no lapi = ₹37,000–45,000** |
 | **5. Drop the premium tier** | Granite counter excluded | Tractor already the cheapest emulsion; distemper is one step lower (₹26,400–35,200) | Yes, but distemper rubs off on walls |
 | **6. Scope reduction** | No loft, no tall unit | Doors and grills left as is (decided) | Already done — walls and ceilings only |
 
@@ -185,7 +185,7 @@ The kitchen went from ₹83,835 to ₹71,000. Here is the same reasoning, one st
 | Trim | Scope | ₹ |
 |---|---|---|
 | Painter's current quote | 2 lapi + primer + 2–3 Tractor | 40,000 |
-| **No lapi** (putty sound) | Primer + 2 Tractor | **30,000–36,000** |
+| **No lapi** (putty sound) | Primer + 2 Tractor | **37,000–45,000** |
 | Cheapest acceptable | Distemper ceilings, Tractor walls | 33,000–39,000 |
 | Distemper everywhere | Not advised | 26,400–35,200 |
 | Enamel on doors and grills | **Not doing — left as is** | 0 |
@@ -198,7 +198,7 @@ The kitchen went from ₹83,835 to ₹71,000. Here is the same reasoning, one st
 - Doors and grills are already out: no enamel line.
 - Do not thin the wall paint: it saves ₹6,000 and costs a repaint in 2 years.
 
-That lands at **₹30,000–36,000 for walls and ceilings**, which is the true floor of this job, and it is ₹4,000–10,000 below the quote you already have.
+That lands at **₹37,000–45,000 for walls and ceilings** at market rates, or nearer ₹33,000 if a direct crew does one coat on the ceilings. The painter's ₹40,000 is already inside that band.
 
 ## 2b. He confirmed all five points — is ₹40,000 a scam?
 
@@ -284,6 +284,51 @@ KAAM KI SHART — FLAT PAINTING, ₹__________
 8. Payment: 5,000 shuru me, 10,000 lapi ke baad, 12,000 primer + 1 coat ke baad, 9,000 final ke baad, 4,000 3 mahine baad.
 ```
 
+## 2d. Tractor-only, prep-only and selective lapi
+
+### Tractor emulsion only (no putty, no lapi)
+
+| Line | 4,100 sq ft | ₹ |
+|---|---|---|
+| Primer, 1 coat | ~41 L → 2 × 20 L TruCare Economy | 3,200 |
+| Tractor, 2 coats | ~63 L → 3.5 × 20 L @ 2,600–3,870 | 9,100–13,500 |
+| Patch putty | 2–3 bags | 2,400–3,600 |
+| Consumables | sandpaper, tape, sheets, rollers | 1,500–2,000 |
+| **Material** | | **16,200–22,300** |
+| Labour | ₹4–6/sq ft | 16,400–24,600 |
+| **Total** | | **₹33,000–47,000** (market band **₹37,000–45,000**) |
+
+If you buy the material yourself you do not pay less, you pay *known*: the same total, but the paint on the wall is the paint on the bill.
+
+### Putty and lapi only where required
+
+| Piece | Where | ₹ |
+|---|---|---|
+| Spot putty | Cracks, dents, corners, hollow patches | 5,000–9,000 |
+| 1 lapi coat | Only failing walls, ~35% (1,400 sq ft) | 7,000–9,000 |
+| **Added over Tractor-only** | | **8,000–13,000** (after overlap) |
+| **Total** | | **45,000–58,000** |
+
+Two cautions:
+
+- **Selective lapi saves putty, not labour.** Setup, sanding and masking are per-room. If more than ~30% of a room's wall needs it, full-room lapi costs about the same and looks better.
+- **Patches show under raking light** even when flat. In the living room, do the whole wall.
+
+### The two new quotes
+
+| Quote | Scope | ₹/sq ft at 4,100 | Market cost of that scope | Verdict |
+|---|---|---|---|---|
+| **22,000** | "till primer, no paint" | 5.37 | Spot putty + primer 10–14 k · 1 lapi + primer 20–25 k · 2 lapi + primer 32–38 k | Fair **only if it is one full lapi coat + primer**. Paint then adds 17–25 k, so the total is 39–47 k — the same as the ₹40 k all-in quote |
+| **32,000** | Putty where required + lapi + Tractor | 7.80 | 45–58 k if 1 lapi + 2 paint coats · 61–73 k if 2 lapi | 13–41 k below market, so something is single: one paint coat, no primer, ceilings skipped, or thin lapi |
+| **40,000** | 2 lapi + primer + 2–3 Tractor | 9.76 | 61–73 k | Priced like a Tractor-only job, with the lapi thrown in |
+
+**The trap in the 22,000:** it is the only one of the three that is priced honestly stage by stage. But you still have to buy the paint, and the total lands back at the ₹40,000 you already had. Splitting prep and paint between two painters also means the guarantee belongs to nobody.
+
+**Ask:**
+
+- The ₹22,000 painter: "22,000 me lapi kitne coat? walls aur ceiling dono par? primer kaun sa? paint alag hai to 2 coat Tractor kitne me doge?"
+- The ₹32,000 painter: "lapi kitne coat? Tractor kitne coat walls par, kitne ceiling par? primer included hai? material included hai? sanding aur masking?"
+
 ## 3. Is the builder's putty sound? Nine checks, 20 minutes
 
 Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). What you need: a coin, a blade, cello tape, a spray bottle with water, a 30 × 30 cm piece of clear polythene, a dry cloth and a torch.
@@ -367,10 +412,10 @@ And do not lapi over a chalky surface without a sealer first: the lapi adheres t
 
 | Level | Scope | ₹ |
 |---|---|---|
-| No lapi | Primer + 2 coats Tractor | 30,000–36,000 |
-| Spot putty + no lapi | Patch, sand, primer, 2 Tractor | 33,000–38,000 |
-| 1 coat lapi | Level, primer, 2 Tractor | 38,000–44,000 |
-| 2 coats lapi | The painter's quote | 40,000 |
+| No lapi | Primer + 2 coats Tractor | 37,000–45,000 |
+| Spot putty + no lapi | Patch, sand, primer, 2 Tractor | 40,000–50,000 |
+| 1 coat lapi | Level, primer, 2 Tractor | 49,000–60,000 |
+| 2 coats lapi | Level ×2, primer, 2 Tractor | 61,000–73,000 (the painter is quoting 40,000) |
 | Full re-putty (2 coats) | Primer + 2 coats Apcolite | 98,400 |
 
 Order of work, always: **fix damp → scrape loose → putty → sand → primer → paint**. Skipping a step is what makes a wall bubble six months later.
