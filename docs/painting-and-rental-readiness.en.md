@@ -329,6 +329,49 @@ Two cautions:
 - The ₹22,000 painter: "22,000 me lapi kitne coat? walls aur ceiling dono par? primer kaun sa? paint alag hai to 2 coat Tractor kitne me doge?"
 - The ₹32,000 painter: "lapi kitne coat? Tractor kitne coat walls par, kitne ceiling par? primer included hai? material included hai? sanding aur masking?"
 
+### Material bifurcation, by what you decide to do
+
+All quantities for 4,100 sq ft, street prices (Dec 2026). Labour is separate.
+
+| Material | Quantity | Rate | ₹ |
+|---|---|---|---|
+| Primer (TruCare Economy) | 40 L (2 × 20 L) | 1,591 / 20 L | 3,182 |
+| Tractor Emulsion | 70 L (3.5 × 20 L) | 2,600–3,870 / 20 L | 9,100–13,545 |
+| Putty, one lapi coat | 200 kg (5 bags) | 1,200 / 40 kg | 6,000 |
+| Putty, two lapi coats | 400 kg (10 bags) | 1,200 / 40 kg | 12,000 |
+| Putty, full levelling (option B) | 520 kg (13 bags) | 1,200 / 40 kg | 15,600 |
+| Spot putty (patches only) | 100 kg (2.5 bags) | 1,200 / 40 kg | 3,000 |
+| Wall sealer (only if #1 fails) | 40 L (2 × 20 L) | 2,000–2,500 / 20 L | 4,000–5,000 |
+| Apcolite instead of Tractor (option B) | 70 L | 300–420 / L | 21,000–29,400 |
+| Consumables | sandpaper, tape, sheets, rollers | | 1,500–2,000 |
+
+**What each decision adds or removes:**
+
+| Decision | Material line | Material ₹ | Labour ₹ | Total |
+|---|---|---|---|---|
+| **Tractor only** (baseline) | primer + Tractor + patch putty + consumables | 16,200–22,300 | 20,500–28,700 | **37,000–45,000** |
+| \+ spot putty | + 3,000 | 19,200–25,300 | 22,000–30,000 | 41,000–55,000 |
+| \+ one lapi coat | + 6,000 | 20,300–24,700 | 28,700–41,000 | 49,000–60,000 |
+| \+ two lapi coats | + 12,000 | 26,300–30,700 | 36,900–53,300 | 61,000–73,000 |
+| \+ sealer (chalky) | + 4,000–5,000 | added to any of the above | | +4,000–5,000 |
+| Full re-putty + Apcolite | 13 bags + Apcolite | 39,700–47,250 | 45,000–55,000 | **98,400** |
+
+Read it as a ladder: each extra stage is a *material* line you can see, and the labour that comes with it. The paint grade (Tractor → Apcolite) adds ₹12,000–16,000 of material and buys nothing a tenant notices; the putty under it buys years.
+
+**The cheapest material list that still makes sense for this flat:**
+
+| Buy | ₹ |
+|---|---|
+| Primer 40 L | 3,182 |
+| Tractor 70 L | 9,100 |
+| Putty, 5 bags (one lapi only on failing walls) | 6,000 |
+| Spot putty, 2 bags | 2,400 |
+| Sealer 40 L, if the wipe test keeps powdering | 4,000 |
+| Consumables | 1,500 |
+| **Material total** | **₹26,200** |
+
+Plus labour ₹25,000–35,000 → **₹51,000–61,000** for a properly primed, selectively levelled job.
+
 ## 3. Is the builder's putty sound? Nine checks, 20 minutes
 
 Do these in three places: a bedroom wall, one bathroom wall, and one wall near the balcony (the most likely to be damp). What you need: a coin, a blade, cello tape, a spray bottle with water, a 30 × 30 cm piece of clear polythene, a dry cloth and a torch.
@@ -510,3 +553,39 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 At ₹31,000 rent the likely case is about **8.5 months' rent** before the first cheque; the worst case is about **10–10.5**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
 
 **Phasing if cash-flow matters:** paint + clean + locks + electrical now, curtains and pest control before the first visit, and nothing else until the tenant asks.
+
+## 9. New home: what to do, in order
+
+Applies whether you keep it or rent it. The order matters more than the products.
+
+| # | Step | Why | When |
+|---|---|---|---|
+| 1 | **Snag everything with the builder** | Tiles, fittings, cracks, door alignment, seepage. After you take possession it is your problem | Before painting, in writing |
+| 2 | **Wait one month, or one rain** | Fresh plaster and putty still hold moisture. Painting early traps it and it blisters from inside | 1 month minimum; after the first monsoon if you can |
+| 3 | **Fix water first** | Bathroom waterproofing, plumbing pressure test, geyser inlet/outlet, balcony slope and drain, terrace seepage if top floor | Before any putty |
+| 4 | **Run electrical changes** | New points, MCB, earthing. Chases are cut and filled before paint, never after | Before putty |
+| 5 | **Install the geysers and bath fittings** | The drill holes and pipe work come first; the painter will work around them | Before paint |
+| 6 | **Do the nine putty checks** (§3) | Decides putty vs sealer vs re-putty, and it is the biggest cost swing | 20 minutes |
+| 7 | **Finish the dusty carpentry** | Kitchen, wardrobes, any on-site drilling. Carpenters ruin wet paint | Before paint |
+| 8 | **Paint** | Walls and ceilings, masking the installed fixtures | Last of the dust-producing trades |
+| 9 | **Deep clean** | Paint drops, putty dust, sanding residue | 2–3 days after |
+| 10 | **Curtains, mattresses, decor** | Wait 7 days for the paint to cure and harden | After the clean |
+
+**The three decisions that actually change the cost:**
+
+| Decision | For living in it | For renting it out |
+|---|---|---|
+| Putty | Full 2 coats, lapi everywhere, then paint | Only where the tests fail |
+| Paint grade | Apcolite/Royale, 2 coats | Tractor, 2 coats, one ivory shade |
+| Primer | Sealer if chalky, then primer | Same — never skip |
+
+**Rules that save money in a new home:**
+
+- **One shade everywhere.** Ivory or off-white. Touch-ups match, and you keep one 1 L can. Pure white shows every handprint.
+- **White ceilings, two coats.** They are the largest single surface and the cheapest to make look new.
+- **Mask the fixtures.** A scratched fan or switch is worth more than the masking tape.
+- **Keep the paint bill.** It is the warranty evidence and the shade/batch record.
+- **Get the 12-month guarantee in writing** before the final payment.
+- **Do not paint over damp.** It peels within one monsoon and the repaint is yours.
+
+**For this flat specifically, the practical sequence:** kitchen carpentry (₹71,000) → wardrobe assembly → geysers → painting (walls and ceilings only) → deep clean → curtains. The fans and lights are already installed, so they get masked, not removed.
