@@ -521,6 +521,39 @@ And do not lapi over a chalky surface without a sealer first: the lapi adheres t
 
 Order of work, always: **fix damp → scrape loose → putty → sand → primer → paint**. Skipping a step is what makes a wall bubble six months later.
 
+### Every stage, costed, with when to use it and why
+
+At 4,100 sq ft. Stage ₹ = material + labour for that stage alone.
+
+| Stage | Material ₹ | Labour ₹ | **Stage ₹** | Used in | Use when | Why |
+|---|---|---|---|---|---|---|
+| Sand, mask, spot putty | 3,000 | 4,000–6,000 | **7,000–9,000** | Every path | Always — cracks, dents, corners, hollow spots | Fills defects and protects the fans and switches you already fitted |
+| Primer, 1 coat | 3,200 | 4,000–6,000 | **7,200–9,200** | Every path | Always | Adhesion, and it stops the emulsion soaking into the wall |
+| Wall sealer | 4,000–5,000 | 2,000–3,000 | **6,000–8,000** | Add-on | Only if #1 still powders after wiping | Binds chalky putty so the paint sticks to the wall, not to powder |
+| Lapi, 1 coat | 6,000 | 6,000–9,000 | **12,000–15,000** | 1-lapi path | #2, #3 or #5 fails on some walls | Levels and seals the weak areas |
+| Lapi, 2nd coat | 6,000 | 6,000–9,000 | **12,000–15,000** | 2-lapi path | Only if the first coat still shows texture | Full levelling |
+| Full putty, 2 coats | 15,600 | 10,000–12,000 | **25,600–27,600** | Option B | Bare or patchy plaster, no builder putty | Rebuilds the surface instead of patching it |
+| Tractor, 2 coats | 9,100–13,500 | 12,000–18,000 | **21,100–31,500** | Every path | Always | Colour and washability |
+| Apcolite instead | +12,000–16,000 | same labour | **+12,000–16,000** | A+ / B | Only if you want better scrub resistance | A tenant wipes walls rarely; Royale is overkill |
+
+**Totals for the four paths (these are the doc's headline numbers):**
+
+| Path | Stages | ₹ |
+|---|---|---|
+| Cheapest viable | sand + primer + Tractor | **37,000–45,000** |
+| 1 lapi | + one lapi coat | **49,000–60,000** |
+| 2 lapi | + two lapi coats | **61,000–73,000** |
+| Full re-putty (B) | full putty + primer + Apcolite | **98,400** |
+| Sealer, if chalky | added to any of the above | **+6,000–8,000** |
+
+**Decision, one line each:**
+
+- All tests pass → **cheapest viable**. Lapi buys nothing you can see.
+- Only #1 fails → **cheapest viable + sealer**.
+- #2/#3/#5 fail on a few walls → **1 lapi**, not 2.
+- They fail on most walls → **full re-putty (B)**, or the paint peels in a year.
+- #6 or #7 fails → **stop and fix the damp**. Every rupee above is wasted until then.
+
 ## 4. Where the money actually goes (option B, material only)
 
 | Material | Quantity for 4,400 sq ft | Cost |

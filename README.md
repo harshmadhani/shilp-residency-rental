@@ -13,6 +13,8 @@ Working documents for fitting out the flat for **long-term furnished rental** (t
 | `docs/lights-fans-fixtures.en.md` | Fans, lights, geysers, pigeon net and bathroom fittings — live prices, Amazon/Flipkart ratings, costed buy list, and the bought-vs-pending status chart (§0) |
 | `docs/painting-and-rental-readiness.en.md` | Painting (putty, lapi, primer, emulsion) costs and the pre-letting checklist — Ahmedabad rates, four costed options, all-in number |
 | `docs/budget-picks.en.md` | Every head in one place: my tier scale (budget / value / slightly expensive / overkill), the pick and price per item, and the cheaper and upgrade alternatives by brand |
+| `docs/visual-guide.en.md` | Mermaid diagrams: money flow, painting decision tree, order of work, tier scale, and the source links |
+| `dashboard/index.html` | Offline dashboard: spend cards, a painting calculator, the stage costs and the tier scale. Open it in a browser |
 | `docs/vendor-confirmation.en.md` | Work confirmation / specification sheet, English reference version |
 | `docs/quotation.hi.md` | Hindi quotation — source of the PDF handed to the contractor |
 | `pdf/quotation.hi.pdf` | **Hindi quotation — the file to give the furniture contractor** |
@@ -28,7 +30,7 @@ English documents are kept as markdown for reference. Only the two documents tha
 
 | Bought | Qty | ₹ |
 |---|---|---|
-| **atomberg Renesa Prime Remote 1200 mm, Gloss White** | **5** | **19,245** |
+| **atomberg Renesa Prime Remote 1200 mm, Gloss White** | **6** | **23,094** |
 | **Crompton 9 W bathroom lights** | **3** | 1,650 (budget price) |
 | **16 W bulb + big-cup holder — foyer, balcony** | **2** | 350 (budget price) |
 | **Kitchen + door laminate (contractor, negotiated from 83,835)** | **1** | **71,000** |
@@ -37,13 +39,13 @@ English documents are kept as markdown for reference. Only the two documents tha
 | **Pigeon net, balcony + all windows, extended** | **1** | **5,500** |
 | **Kitchen fan, atomberg 900 mm** | **1** | **3,400** |
 
-**Pending:** 1 ceiling fan (Bedroom 5), 6 curtain rods, 3 mirrors, geyser fitting and the electrician's installation. Dropped as not required: LED battens, night lamps, toilet and kitchen exhausts.
+**Pending:** 6 curtain rods, 3 mirrors, geyser fitting and the electrician's installation. Dropped as not required: LED battens, night lamps, toilet and kitchen exhausts.
 
 | | ₹ |
 |---|---|
 | Whole fit-out (furniture + fixtures + geysers + net) | 1,43,644 |
-| Spent | 1,20,645 |
-| Still to spend | 22,999 |
+| Spent | 1,24,494 |
+| Still to spend | 19,150 |
 
 **Lights: nothing left to buy** — the 12 LED battens and 3 night lamps were dropped on 18 Dec. Fitted: 3 bathroom lights, foyer, balcony. The itemised chart is **§0** and the room-by-room list is **§1** of `docs/lights-fans-fixtures.en.md`.
 

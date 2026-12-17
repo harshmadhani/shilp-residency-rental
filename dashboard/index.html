@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shilp Residency — Fit-out Dashboard</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea;
+    --accent:#0f6b5c; --accent2:#e8f3f0; --warn:#a2560a; --warnbg:#fdf3e5;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#12151a;--card:#1a1f26;--ink:#e8eaed;--muted:#9aa4b0;--line:#2a313a;--accent:#4fd1b8;--accent2:#14302b;--warn:#f0b269;--warnbg:#33270f;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:24px;margin:0 0 4px}
+  h2{font-size:17px;margin:36px 0 10px}
+  .sub{color:var(--muted);margin:0 0 20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card .k{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .card .v{font-size:22px;font-weight:650;margin-top:4px}
+  .card .n{color:var(--muted);font-size:12px;margin-top:2px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+  th{background:var(--accent2);font-weight:600}
+  tr:last-child td{border-bottom:none}
+  td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+  .calc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media (max-width:720px){.calc{grid-template-columns:1fr}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .opt{display:flex;justify-content:space-between;gap:10px;padding:7px 8px;border-radius:8px;cursor:pointer}
+  .opt:hover{background:var(--accent2)}
+  .opt input{accent-color:var(--accent)}
+  .opt span.p{font-variant-numeric:tabular-nums;color:var(--muted)}
+  .big{font-size:30px;font-weight:700;margin:6px 0}
+  .hint{color:var(--muted);font-size:13px}
+  .tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;background:var(--accent2);color:var(--accent);margin-left:6px}
+  .warn{background:var(--warnbg);color:var(--warn);border:1px solid var(--warn);border-radius:10px;padding:10px 14px;margin-top:12px;font-size:14px}
+  ul{padding-left:20px}
+  a{color:var(--accent)}
+  .muted{color:var(--muted)}
+  footer{margin-top:40px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Shilp Residency — fit-out dashboard</h1>
+  <p class="sub">3 BHK · Gota, Ahmedabad · updated 18 December 2026 · figures in ₹</p>
+
+  <div class="cards">
+    <div class="card"><div class="k">Fit-out</div><div class="v">1,43,644</div><div class="n">kitchen, fixtures, geysers, net</div></div>
+    <div class="card"><div class="k">Spent</div><div class="v">1,24,494</div><div class="n">87% of the fit-out</div></div>
+    <div class="card"><div class="k">Still to spend</div><div class="v">19,150</div><div class="n">rods, mirrors, fitting</div></div>
+    <div class="card"><div class="k">Readiness</div><div class="v">12,700</div><div class="n">clean, pest, plumbing, electrical</div></div>
+  </div>
+
+  <h2>Painting calculator</h2>
+  <div class="calc">
+    <div class="panel">
+      <strong>Painting base</strong>
+      <label class="opt"><span><input type="radio" name="base" value="40000" checked> Painter ₹40,000 as stated</span><span class="p">40,000</span></label>
+      <label class="opt"><span><input type="radio" name="base" value="46000"> Counter at ₹46,000, branded putty</span><span class="p">46,000</span></label>
+      <label class="opt"><span><input type="radio" name="base" value="32000"> ₹32,000, putty where required + lapi</span><span class="p">32,000</span></label>
+      <label class="opt"><span><input type="radio" name="base" value="50000"> ₹50,000, full job</span><span class="p">50,000</span></label>
+      <label class="opt"><span><input type="radio" name="base" value="41000"> Tractor + primer, no lapi</span><span class="p">41,000</span></label>
+      <label class="opt"><span><input type="radio" name="base" value="61500"> A+ standard repaint</span><span class="p">61,500</span></label>
+      <label class="opt"><span><input type="radio" name="base" value="105600"> Full re-putty, option B</span><span class="p">1,05,600</span></label>
+      <hr style="border:none;border-top:1px solid var(--line);margin:10px 0">
+      <label class="opt"><span><input type="checkbox" id="sealer"> Wall sealer, if chalky</span><span class="p">+8,000</span></label>
+      <label class="opt"><span><input type="checkbox" id="damp"> Damp repair, if the test fails</span><span class="p">+17,500</span></label>
+    </div>
+    <div class="panel">
+      <div class="hint">Painting</div>
+      <div class="big" id="paint">₹40,000</div>
+      <div class="hint">All-in, with fit-out 1,43,644 + readiness 12,700</div>
+      <div class="big" id="total">₹1,96,344</div>
+      <div class="hint" id="months">6.3 months of rent at ₹31,000</div>
+      <div class="warn">Remember: no quote is real until it says the sq ft, the coats per surface, the brands and the litres.</div>
+    </div>
+  </div>
+
+  <h2>Fit-out breakdown</h2>
+  <table>
+    <tr><th>Head</th><th class="r">₹</th><th>Status</th></tr>
+    <tr><td>Kitchen + doors, IS 710 ply, Ebco</td><td class="r">71,000</td><td>done</td></tr>
+    <tr><td>7 fans: 6 × atomberg Renesa Prime 1200 + 1 × 900 mm</td><td class="r">26,494</td><td>done</td></tr>
+    <tr><td>Lights: 3 bath + foyer + balcony</td><td class="r">2,000</td><td>done</td></tr>
+    <tr><td>Bath set, 15 pcs SS 304</td><td class="r">9,000</td><td>done</td></tr>
+    <tr><td>3 × AO Smith Minibot 3 L geysers</td><td class="r">10,500</td><td>done</td></tr>
+    <tr><td>Pigeon net, all windows + balcony</td><td class="r">5,500</td><td>done</td></tr>
+    <tr><td>3 mirrors</td><td class="r">2,400</td><td>pending</td></tr>
+    <tr><td>6 curtain rods</td><td class="r">6,000</td><td>pending</td></tr>
+    <tr><td>Electrician installation</td><td class="r">8,650</td><td>pending</td></tr>
+    <tr><td>Geyser fitting</td><td class="r">2,100</td><td>pending</td></tr>
+    <tr><th>Total</th><th class="r">1,43,644</th><th>1,24,494 spent</th></tr>
+  </table>
+
+  <h2>Painting: every stage</h2>
+  <table>
+    <tr><th>Stage</th><th class="r">Material</th><th class="r">Labour</th><th class="r">Stage ₹</th><th>Use when</th></tr>
+    <tr><td>Sand, mask, spot putty</td><td class="r">3,000</td><td class="r">4,000–6,000</td><td class="r">7,000–9,000</td><td>Always</td></tr>
+    <tr><td>Primer, 1 coat</td><td class="r">3,200</td><td class="r">4,000–6,000</td><td class="r">7,200–9,200</td><td>Always</td></tr>
+    <tr><td>Wall sealer</td><td class="r">4,000–5,000</td><td class="r">2,000–3,000</td><td class="r">6,000–8,000</td><td>Only if the wipe test keeps powdering</td></tr>
+    <tr><td>Lapi, 1 coat</td><td class="r">6,000</td><td class="r">6,000–9,000</td><td class="r">12,000–15,000</td><td>Tape/scratch/water fail on some walls</td></tr>
+    <tr><td>Lapi, 2nd coat</td><td class="r">6,000</td><td class="r">6,000–9,000</td><td class="r">12,000–15,000</td><td>Only if the first coat is still textured</td></tr>
+    <tr><td>Full putty, 2 coats</td><td class="r">15,600</td><td class="r">10,000–12,000</td><td class="r">25,600–27,600</td><td>Bare or patchy plaster</td></tr>
+    <tr><td>Tractor, 2 coats</td><td class="r">9,100–13,500</td><td class="r">12,000–18,000</td><td class="r">21,100–31,500</td><td>Always</td></tr>
+    <tr><td>Apcolite instead</td><td class="r">+12,000–16,000</td><td class="r">same</td><td class="r">+12,000–16,000</td><td>Not needed for a rental</td></tr>
+  </table>
+  <p class="hint">Paths: cheapest viable 37,000–45,000 · 1 lapi 49,000–60,000 · 2 lapi 61,000–73,000 · full re-putty 98,400.</p>
+
+  <h2>The tier scale</h2>
+  <table>
+    <tr><th>Tier</th><th>Definition</th><th>Example</th></tr>
+    <tr><td><strong>Budget</strong></td><td>Cheapest branded, warranted option</td><td>Philips batten ₹175 · Homefab curtains ₹422</td></tr>
+    <tr><td><strong>Value</strong> <span class="tag">default</span></td><td>1.2–2× budget</td><td>atomberg Renesa ₹3,849 · AO Smith Minibot ₹3,500</td></tr>
+    <tr><td><strong>Slightly expensive</strong></td><td>2–4× budget</td><td>Acura bath set ₹9,000 · Instanio Prime ₹4,290</td></tr>
+    <tr><td><strong>Overkill</strong></td><td>Above that, or invisible to a tenant</td><td>Royale paint · Jaquar fittings · built-in wardrobes</td></tr>
+  </table>
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href="https://www.asianpaints.com/paint-products/interior-wall-paints/plain-finishes/tractor-emulsion.html">Asian Paints Tractor</a> · <a href="https://home-run.co/products/asian-paints-tractor-emulsion">online 20 L price</a></li>
+    <li><a href="https://khodiyartraders.com/">Asian Paints / Birla Opus dealer, Ahmedabad</a> · <a href="https://ahmedabad.idbf.in/paint-and-hardware">dealer directory</a></li>
+    <li><a href="https://samtaplywood.in/kitchen-cabinet-cost.html">Plywood rates, Lati Bazar</a> · <a href="https://genuinerate.com/rates/ahmedabad">Ahmedabad rates</a></li>
+    <li><a href="https://hometriangle.com/ahmedabad/house-cleaning">Deep cleaning</a> · <a href="https://www.servicebazzar.com/ahmedabad/pest-control-services">Pest control</a></li>
+    <li><a href="https://www.amazon.in/Homefab-India-Royal-Polyester-Curtain/dp/B00NRQOYZG">Homefab curtains</a></li>
+  </ul>
+
+  <footer>Sources in <code>docs/visual-guide.en.md</code> · numbers in <code>README.md</code> and the docs folder · this page works offline, no external scripts.</footer>
+</div>
+<script>
+  const fmt = n => "₹" + Math.round(n).toLocaleString("en-IN");
+  const paint = document.getElementById("paint");
+  const total = document.getElementById("total");
+  const months = document.getElementById("months");
+  function update(){
+    const base = +document.querySelector('input[name="base"]:checked').value;
+    const sealer = document.getElementById("sealer").checked ? 8000 : 0;
+    const damp = document.getElementById("damp").checked ? 17500 : 0;
+    const p = base + sealer + damp;
+    const t = 143644 + 12700 + p;
+    paint.textContent = fmt(p);
+    total.textContent = fmt(t);
+    months.textContent = (t / 31000).toFixed(1) + " months of rent at ₹31,000";
+  }
+  document.querySelectorAll('input[name="base"]').forEach(r => r.addEventListener("change", update));
+  document.getElementById("sealer").addEventListener("change", update);
+  document.getElementById("damp").addEventListener("change", update);
+  update();
+</script>
+</body>
+</html>

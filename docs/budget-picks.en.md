@@ -19,7 +19,7 @@ Judged **relative to each category**, because a night lamp at ₹135 and a kitch
 | Bought | ₹ | Tier |
 |---|---|---|
 | Kitchen + doors, IS 710 ply, Ebco | 71,000 | **Value** |
-| 5 × atomberg Renesa Prime Remote 1200 | 3,849 ea | **Value** |
+| 6 × atomberg Renesa Prime Remote 1200 | 3,849 ea | **Value** |
 | Kitchen fan, atomberg 900 mm | 3,400 | **Value** |
 | 3 × AO Smith Minibot 3 L geyser | 3,500 ea | **Value** |
 | 15-piece SS 304 bath set | 9,000 | **Slightly expensive** |
