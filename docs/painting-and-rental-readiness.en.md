@@ -525,17 +525,21 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 
 ## 6. What else to do before letting
 
-| Item | Why | Cost |
-|---|---|---|
-| Deep cleaning (1,250 sq ft carpet) | First impression in photos and at the visit | ₹4,000–7,500 |
-| Pest control (general) | Cockroach/ant treatment before a tenant moves in | ₹1,500–3,000 |
-| Water tank cleaning | Tenants ask; it is one of the first complaints | ₹1,000 |
-| Plumbing check, tap washers, flush repairs | A dripping tap is a callout you cannot win | ₹2,500 |
-| Electrical safety: MCB, earthing, loose switches | The one item that can injure | ₹3,000 |
-| New lock cylinder / keys | You do not want the old contractor's keys out there | ₹2,000 |
-| Curtains, 6 windows (rods are already fitted) | A furnished flat without curtains reads as unfinished | ₹9,000 |
-| Balcony pigeon net | Already budgeted in the fixtures doc | ₹3,000 |
-| **Readiness subtotal** | | **≈ ₹25,000–26,000** |
+Budget pick first, researched Ahmedabad price, then the high end only if you want it.
+
+| Item | Why | **Budget pick** | High end |
+|---|---|---|---|
+| Deep cleaning (1,250 sq ft carpet) | First impression in photos and at the visit | **₹5,000** (HomeTriangle 3 BHK empty ₹4,649; post-construction ₹6,199) | ₹7,500 |
+| Pest control (cockroach gel) | Before a tenant moves in | **₹1,200** (3 BHK gel ₹1,299–1,499; general spray ₹1,100–2,150; Ahmedabad 0.9×) | ₹3,000 |
+| Water tank cleaning | Optional. It is the overhead/underground tank scrubbed before a tenant moves in | **₹0** — do it only if it looks dirty (₹1,000) | ₹1,000 |
+| Plumbing check, tap washers, flush repairs | A dripping tap is a callout you cannot win | **₹1,500** (visit + washers) | ₹2,500 |
+| Electrical safety: MCB, earthing, loose switches | The one item that can injure | **₹2,000** (check + a few switches) | ₹3,000 |
+| Lock cylinder | **Not needed** — you are keeping the existing lock | **₹0** | ₹0 |
+| Curtains, 6 windows (rods fitted) | A furnished flat without curtains reads unfinished | **₹3,000** (6 × 2-panel pack at ₹422–499: Homefab 4.2★ 7,403 ratings, HOME UTSAV ₹499) | ₹9,000 |
+| Balcony pigeon net | Already budgeted in the fixtures doc | ₹0 here | ₹3,000 |
+| **Readiness subtotal** | | **≈ ₹12,700** | ₹25,000–26,000 |
+
+The ₹9,000 curtain line was the top end (₹1,500 per window, tailored). Readymade 7 ft × 4 ft polyester panels in packs of two are ₹422–499 with thousands of ratings, so six windows is about ₹3,000. The same logic applies to the rest: these are the mid-range market prices, not the cheapest or the dearest.
 
 ## 7. What NOT to do
 
@@ -552,7 +556,7 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 | Head | ₹ |
 |---|---|
 | Furniture + fixtures + geysers + net (existing fit-out) | 1,62,741 |
-| Rental readiness (§6) | 25,500 |
+| Rental readiness (§6, budget picks) | 12,700 |
 
 **Painting base, pick one:**
 
@@ -578,17 +582,19 @@ A contractor charging ₹1.06 L therefore carries about ₹28–43 k for sanding
 
 | Scenario | Painting + fixes + readiness | + fit-out | **All-in** |
 |---|---|---|---|
-| **Painter's quote as stated, if it holds** | 40,000 + 0 + 25,500 | +1,62,741 | **2,28,241** |
-| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 25,500 | +1,62,741 | **2,34,241** |
-| Painter's quote + material extra (+18 k) | 58,000 + 0 + 25,500 | +1,62,741 | **2,46,241** |
-| Best: all tests pass, cheapest paint | 48,400 + 0 + 25,500 | +1,62,741 | **2,36,641** |
-| Likely: only #1 fails, A+ | 66,000 + 8,000 + 25,500 | +1,62,741 | **2,62,241** |
-| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 25,500 | +1,62,741 | **2,68,241** |
-| Widespread: full re-putty (B) | 1,05,600 + 0 + 25,500 | +1,62,741 | **2,93,841** |
-| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 25,500 | +1,62,741 | **3,11,341** |
-| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 25,500 | +1,62,741 | **3,27,841** |
+| **Painter's 40,000 as stated** | 40,000 + 0 + 12,700 | +1,62,741 | **2,15,441** |
+| Painter's quote + branded putty (the counter in §2b) | 46,000 + 0 + 12,700 | +1,62,741 | **2,21,441** |
+| Painter's quote + material extra (+18 k) | 58,000 + 0 + 12,700 | +1,62,741 | **2,33,441** |
+| Best: all tests pass, cheapest paint | 48,400 + 0 + 12,700 | +1,62,741 | **2,23,841** |
+| Likely: only #1 fails, A+ | 66,000 + 8,000 + 12,700 | +1,62,741 | **2,49,441** |
+| Patchy putty: #2/#3 fail | 66,000 + 14,000 + 12,700 | +1,62,741 | **2,55,441** |
+| Widespread: full re-putty (B) | 1,05,600 + 0 + 12,700 | +1,62,741 | **2,81,041** |
+| Worst: re-putty + damp repair | 1,05,600 + 17,500 + 12,700 | +1,62,741 | **2,98,541** |
+| Absolute worst: re-putty + damp 25 k + tap 6 k + corners 3 k | 1,05,600 + 34,000 + 12,700 | +1,62,741 | **3,15,041** |
 
-At ₹31,000 rent the likely case is about **8.5 months' rent** before the first cheque; the worst case is about **10–10.5**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
+At ₹31,000 rent the likely case is about **8 months' rent** before the first cheque; the worst case is about **10**. It is also why painting should be done **once**, properly — a repaint between tenants is another ₹1 L.
+
+> The fit-out figure still contains the kitchen at its old ₹83,835. It was done for ₹71,000, so these rows are about ₹12,800 higher than reality until the purchase tracker is updated.
 
 **Phasing if cash-flow matters:** paint + clean + locks + electrical now, curtains and pest control before the first visit, and nothing else until the tenant asks.
 
