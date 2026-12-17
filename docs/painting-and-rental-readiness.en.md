@@ -123,6 +123,26 @@ The same page says new masonry should cure **28 days** before painting, which is
 
 Never lapi over a chalky wall without a sealer: the lapi sticks to the powder, not the wall, and comes off in sheets.
 
+### Lapi: the costliest line, and how to test it
+
+| Two lapi coats at 4,100 sq ft | ₹ |
+|---|---|
+| Putty, ~400 kg = 10 bags | 7,500–12,000 |
+| Labour, 2 coats | 12,000–18,000 |
+| Sandpaper and consumables | 1,500 |
+| **Direct cost** | **21,000–31,500** |
+
+One coat is about half: **11,000–16,000**.
+
+**Why it costs the most:** it covers the whole area twice, it uses more material than primer or paint, and it means two applications plus two sandings. It is also the only stage you can never inspect afterwards, because it ends up under the paint.
+
+**How to find out whether you really need it:**
+
+1. **The three tests** (#2 scratch, #3 tape, #5 water). If they pass, no lapi.
+2. **Flatness:** hold a 6 ft straight edge or the edge of a trowel against the wall with a torch behind it. Gap over ~3 mm = wavy, lapi is justified. Under ~2 mm = it is only for looks.
+3. **Patch test:** ask him to lapi one 100 sq ft wall first. Look at it at night with a torch held flat. If you cannot tell it from the rest, stop. Cost about 600–800.
+4. **After he does it:** palm rub, count the bags he used, count the sandpaper sheets. Two coats at 4,100 = 10 bags.
+
 ## 5. The painter quotes you have
 
 | Quote | ₹/sq ft at 4,100 | What it can really be | What to do |
