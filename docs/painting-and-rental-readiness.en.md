@@ -219,3 +219,28 @@ KAAM KI SHART - FLAT PAINTING, ₹__________
 7. 12 mahine peeling / flaking guarantee, likhit me.
 8. Payment: 5,000 shuru me, 10,000 lapi ke baad, 12,000 primer + 1 coat ke baad, 9,000 final ke baad, 4,000 3 mahine baad.
 ```
+
+## 13. Where he can cheat, and how you catch it
+
+**The best predictor is not the price, it is how he behaves about paperwork.** A painter who will not write the brands, the coats and the guarantee will not honour them either.
+
+| When | The cheat | How to catch it |
+|---|---|---|
+| Before starting | Quotes 2,360 built-up as if it were the paintable area | Ask him to write **4,100 sq ft, walls and ceilings** on the quote |
+| Material delivery | Local putty or paint under a branded lid | **Dealer invoice in your name**, sealed buckets, count the bags and buckets on delivery |
+| Lapi | One thin coat called two | Palm-rub three walls **before primer**. At 4,100, two coats use about **10 bags** of putty; one coat about 5 |
+| Primer | Skipped or thinned | It is an opaque white coat. Count **40 L** and watch the first coat go on |
+| Paint | Thinned, or one coat instead of two | Torch held flat against the wall between coats. Roller shadows = thinned. Count **3.5 × 20 L** buckets |
+| Ceilings | Skipped | Mark one ceiling spot with chalk before he starts; it should be wet when he says ceilings are done |
+| Masking | Not done | Fans, switches, rods, fittings covered. Any scratch is your cost, not his |
+| Mid-job extras | "Sir, damp hai, sealer lagega" after the walls are half done | Run the damp test **before** he starts. If he raises it later, ask for the polythene test |
+| Guarantee | Verbal only | Written 12-month guarantee with **signature and mobile number** before the final payment |
+| Payment | Asks for 50% advance | The ladder in §6: never more than 25% before lapi is on the wall |
+
+**The three inspection moments that decide it:**
+
+1. **On delivery:** buckets and bags on the floor, invoice in your hand.
+2. **After lapi, before primer:** palm rub. If it powders like the old wall, the lapi is thin — hold the next payment.
+3. **Between paint coats:** torch at a raking angle. If the first coat shows roller marks, the second will not hide them.
+
+Everything else can be fixed after the fact. These three cannot.
