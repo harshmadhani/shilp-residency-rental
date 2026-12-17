@@ -326,6 +326,55 @@ Wipe pre-check: bedroom ___  bathroom ___  balcony ___
 
 **Cost formula:** all-in = **1,88,241** (fit-out 1,62,741 + readiness 25,500) **+ painting base + fixes**.
 
+### Putty vs lapi vs primer: when you need which
+
+Three different products doing three different jobs. Most "putty" arguments are really one person meaning lapi and the other meaning wall putty.
+
+| Product | What it does | Function | Always needed? |
+|---|---|---|---|
+| **Wall putty** | Fills pores and levels the plaster base | Structural — adhesion and moisture barrier | On bare or damaged plaster |
+| **Lapi** (skim / punning) | A thin full-wall coat of putty over the whole surface | Cosmetic — makes the wall flat and glass-smooth | Only if the wall is wavy |
+| **Primer** | Seals the surface and bonds paint to it | Adhesion | **Always** |
+
+**When putty is needed:**
+
+| Situation | Putty? |
+|---|---|
+| Grey plaster showing anywhere (no builder putty) | **Yes, 2 coats** |
+| Patches after electrical work, cracks, dents | **Yes, spot putty** |
+| Test #2 flakes to plaster, #3 most squares lift, #5 softens | **Yes** — patchy ₹12–16 k, widespread = option B |
+| Corners show grey (#8) | Yes, spot putty ₹1,500–3,000 |
+| Builder putty sound (#0 stops, #3 0–2 squares, #5 hard) | **No** — sand and spot-putty only |
+| Only #1 fails (chalky) | **No** — use a wall sealer primer, ₹6–10 k |
+| Damp present (#6/#7) | **No, not yet** — fix the water first |
+
+**When lapi is worth it:**
+
+| Situation | Lapi? |
+|---|---|
+| Wall visibly wavy with a torch held flat against it | **Yes** |
+| Paying for a premium finish (Royale, own-use) | Yes, it is what makes the finish |
+| Living-room wall that catches side light | Yes, that wall only (+₹16,000 for main rooms) |
+| Large patched areas where texture differs | Yes, to blend |
+| Rental, sound putty, economy paint | **No** — a tenant never sees it, and it costs ₹10–15/sq ft |
+| Budget tight | **No** — a sealer primer buys more life than lapi buys looks |
+
+**The one-line rule: putty is for adhesion, lapi is for looks, primer is never optional.**
+
+And do not lapi over a chalky surface without a sealer first: the lapi adheres to the powder, not the wall, and comes off in sheets with the paint.
+
+**What each level costs at 4,100 sq ft:**
+
+| Level | Scope | ₹ |
+|---|---|---|
+| No lapi | Primer + 2 coats Tractor | 30,000–36,000 |
+| Spot putty + no lapi | Patch, sand, primer, 2 Tractor | 33,000–38,000 |
+| 1 coat lapi | Level, primer, 2 Tractor | 38,000–44,000 |
+| 2 coats lapi | The painter's quote | 40,000 |
+| Full re-putty (2 coats) | Primer + 2 coats Apcolite | 98,400 |
+
+Order of work, always: **fix damp → scrape loose → putty → sand → primer → paint**. Skipping a step is what makes a wall bubble six months later.
+
 ## 4. Where the money actually goes (option B, material only)
 
 | Material | Quantity for 4,400 sq ft | Cost |
