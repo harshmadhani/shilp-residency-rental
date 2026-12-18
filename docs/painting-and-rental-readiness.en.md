@@ -143,6 +143,27 @@ One coat is about half: **11,000–16,000**.
 3. **Patch test:** ask him to lapi one 100 sq ft wall first. Look at it at night with a torch held flat. If you cannot tell it from the rest, stop. Cost about 600–800.
 4. **After he does it:** palm rub, count the bags he used, count the sandpaper sheets. Two coats at 4,100 = 10 bags.
 
+### Test → what to use
+
+| Test | What it shows | What to use | ₹ |
+|---|---|---|---|
+| Wipe pre-check | Powder stops after wiping | Nothing extra. Primer, then paint | 0 |
+| | Powder keeps coming | **Wall sealer**, 1 coat, before primer | **6,000–8,000** |
+| Scratch #2 | Flakes to grey plaster at a few spots | Scrape, **spot putty**, primer | **1,500–3,000** |
+| | Flakes over a whole wall | **1 lapi coat** on that wall | **11,000–16,000** |
+| Tape #3 | 0–2 squares lift | Nothing | 0 |
+| | 3–6 squares lift | **Sealer + spot putty** | **8,000–12,000** |
+| | Most squares lift | **2 lapi coats**, or full re-putty | **21,000–31,500** |
+| Tap #4 | Hollow at a few spots | Cut out, **patch plaster + putty** | **3,000–6,000** |
+| Water #5 | Soft or bubbling | **Sealer + 1 lapi** | **12,000–18,000** |
+| Damp #6 | Droplets or smell inside the polythene | **Waterproofing first**, then putty and paint | **10,000–25,000** |
+| Efflorescence #7 | White salt patches | Treat as #6. Do not paint over it | cost as #6 |
+| Corners #8 | Grey plaster showing | **Spot putty** | **1,500–3,000** |
+| Flatness (straight edge) | Gap over 3 mm | **Lapi, 1–2 coats** | **11,000–31,500** |
+| | Gap under 2 mm | **No lapi** | 0 |
+
+Rule of thumb: **sealer for powder, spot putty for holes, lapi for waviness, waterproofing for damp.** Never two of them on the same wall without the cheaper one being tested first.
+
 ## 5. The painter quotes you have
 
 | Quote | ₹/sq ft at 4,100 | What it can really be | What to do |
