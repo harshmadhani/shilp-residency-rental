@@ -69,6 +69,31 @@ A contractor typically charges **+16,000–18,000** for the same switch (A+ at 6
 
 **So at a 35–40 k rent:** specify **Apcolite on the walls, Tractor on the ceilings** (ceilings are white and never wiped), and negotiate the labour as unchanged. Expect to pay 5,000–8,000 more in material, not 16,000. If the painter insists on 16,000, keep Tractor and spend the 16,000 on prep and a sealer instead.
 
+### Tractor Shyne, and the rest of the family
+
+| Product | Finish | Warranty (Asian Paints) | 20 L street | Verdict for this flat |
+|---|---|---|---|---|
+| **Tractor Emulsion** (base) | Matt | 4 years | 2,300–2,600 | **Yes, if you do not lapi** |
+| **Tractor Shyne** | Sheen | 4 years | 3,200–4,200 | **Yes, if you do lapi** — washes better |
+| Tractor Advanced | Matt | 4 years | ~2,700–3,100 | Marginal. Same as base, more coverage |
+| Tractor Sparc | Matt | 2 years | ~2,000–2,300 | Avoid. Two-year warranty |
+| **Apcolite Premium** | Matt | — | 3,800–4,200 | **Best paint at that price** |
+
+At 4,100 sq ft, 2 coats = **3.15 buckets of 20 L**:
+
+| Paint | Material ₹ |
+|---|---|
+| Tractor base | 7,250–8,200 |
+| Tractor Shyne | 10,000–13,200 |
+| Apcolite | 12,000–13,200 |
+
+**The one thing that decides it:** sheen washes better, but it **shows** every dent, wave and roller mark that matt hides. If your walls are not perfectly lapi-flat, Shyne will look worse, not better.
+
+- If you lapi → Shyne on the walls is fine.
+- If you do not lapi → stay matt.
+- Ceilings always matt, whatever the walls.
+- If Shyne costs as much as Apcolite, buy Apcolite: it is the better paint at the same price.
+
 ## 3. The putty tests
 
 Do them in three places: a bedroom wall, one balcony wall, one kitchen wall above the tiles. You need a coin, a blade, cello tape, a spray bottle, a 30 × 30 cm clear polythene sheet, a dry cloth and a torch.
