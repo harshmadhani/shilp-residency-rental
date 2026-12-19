@@ -104,6 +104,16 @@ At 4,100 sq ft, 2 coats = **3.15 buckets of 20 L**:
 
 Published price lists for the same SKU differ by 2–3× across sites (Tractor 20 L is listed at 2,600 on a wholesale marketplace and 4,240 on an "official" rate page; MRP is 4,700). Dealer accounts get **15–30% off list**, so the only number that matters is the dealer's written quote.
 
+**Apcolite in detail** (the middle family, where the actual value is):
+
+| Sub-brand | Finish | What it adds over Tractor | 20 L |
+|---|---|---|---|
+| **Apcolite Premium Emulsion** | Matt | Stain guard, washable 4–5 times, fungus resistant | 4,000–5,000 |
+| Apcolite Premium Satin | Satin | Best washability in the family | ~5,500 |
+| Apcolite Advanced Shyne | Low sheen | Abrasion and burnish resistance | ~5,480 |
+| Apcolite Advanced Heavy Duty | Matt | Thicker, most durable matt | ~5,500 |
+| Apcolite All Protek | Matt / Shyne | Top of the family: stain guard + fire retardance | dealer quote |
+
 **Does the paint grade change the cost of primer, putty or lapi? No.**
 
 - Primer, putty and lapi are brand-independent. The same acrylic primer and white cement putty work under Tractor, Apcolite or Royale, at the same cost.
