@@ -124,6 +124,8 @@ Dropped as not required. Reference: toilet Budget ₹850 · Value Crompton Brisk
 
 Material inside each: Asian TruCare primer (value), Birla/JK putty (value), Asian Tractor (budget) → Apcolite (+12–16 k) → Royale (overkill).
 
+Within the Tractor family: base matt ₹2,300–2,600 per 20 L · **Shyne (sheen) ₹3,200–4,200** · Advanced ~₹2,700–3,100 · Sparc ~₹2,000–2,300 (2-year warranty only). Shyne washes better but shows wall defects, so use it only over lapi-flat walls.
+
 ## 7. Letting readiness
 
 ### Deep clean
