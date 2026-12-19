@@ -11,6 +11,7 @@
 | Astar | **astar** | The *base coat*. Most painters mean the primer; some also call the first putty coat "astar" |
 | Primer | **primer** | The sealed coat the paint sticks to |
 | Sealer | **sealer** | Stronger primer for chalky walls |
+| Prep | **taiyari / ghisai-safai** | Everything done before paint: clean, scrape, sand, fill, mask |
 | Spot putty | **khol bharvana / khali jagah putty** | Filling only cracks, holes and corners |
 | One coat | **ek kot / ek fera** | One layer |
 | Sanding | **ghisai / ragad** | Rubbing the wall smooth |
