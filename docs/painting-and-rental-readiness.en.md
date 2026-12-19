@@ -94,6 +94,23 @@ At 4,100 sq ft, 2 coats = **3.15 buckets of 20 L**:
 - Ceilings always matt, whatever the walls.
 - If Shyne costs as much as Apcolite, buy Apcolite: it is the better paint at the same price.
 
+### The Asian Paints lines, and what changes with each
+
+| Family | What it is | Interior sub-brands | Published ₹/L | 20 L you should target |
+|---|---|---|---|---|
+| **Tractor** | Affordable | Emulsion, Advanced, Shyne, Sparc, Aqualock, Uno (distemper) | ~175 | 2,300–3,500 |
+| **Apcolite** | Mid / premium | Premium Emulsion, Premium Satin, Advanced Shyne, Advanced Heavy Duty, All Protek | ~315 | 4,000–5,500 |
+| **Royale** | Luxury | Matt, Luxury, Shyne, Lustre, Aspira, Glitz, Atmos | 400–640 | 5,500–9,000 |
+
+Published price lists for the same SKU differ by 2–3× across sites (Tractor 20 L is listed at 2,600 on a wholesale marketplace and 4,240 on an "official" rate page; MRP is 4,700). Dealer accounts get **15–30% off list**, so the only number that matters is the dealer's written quote.
+
+**Does the paint grade change the cost of primer, putty or lapi? No.**
+
+- Primer, putty and lapi are brand-independent. The same acrylic primer and white cement putty work under Tractor, Apcolite or Royale, at the same cost.
+- Only the emulsion line changes. Coverage differs by 5–10% at most, so the litres are nearly the same.
+- The one real coupling is the **warranty**: Asian Paints' performance warranty expects their full system (their primer, putty and paint). Mixing brands is fine for the wall, but weakens a warranty claim.
+- Finish caveat: the higher the sheen, the more it shows putty imperfections. A premium paint on a bad wall looks worse than a cheap one.
+
 ## 3. The putty tests
 
 Do them in three places: a bedroom wall, one balcony wall, one kitchen wall above the tiles. You need a coin, a blade, cello tape, a spray bottle, a 30 × 30 cm clear polythene sheet, a dry cloth and a torch.
