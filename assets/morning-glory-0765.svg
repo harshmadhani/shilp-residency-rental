@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of a living room wall painted Asian Paints Morning Glory 0765, hex F1ECE2">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf2f7"/>
+      <stop offset="1" stop-color="#cfe0ea"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a882"/>
+      <stop offset="1" stop-color="#b08a62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ceiling -->
+  <rect x="0" y="0" width="1200" height="95" fill="#fbfbf9"/>
+  <!-- wall: Morning Glory -->
+  <rect x="0" y="95" width="1200" height="440" fill="#F1ECE2"/>
+  <!-- floor -->
+  <rect x="0" y="535" width="1200" height="140" fill="url(#floor)"/>
+  <rect x="0" y="535" width="1200" height="6" fill="#8f6d4a"/>
+
+  <!-- window -->
+  <rect x="760" y="150" width="330" height="300" rx="6" fill="url(#win)" stroke="#e7e1d6" stroke-width="10"/>
+  <line x1="925" y1="150" x2="925" y2="450" stroke="#e7e1d6" stroke-width="8"/>
+  <line x1="760" y1="300" x2="1090" y2="300" stroke="#e7e1d6" stroke-width="8"/>
+  <!-- light spill -->
+  <polygon points="760,450 1090,450 1200,620 640,620" fill="url(#glow)"/>
+
+  <!-- sofa -->
+  <g>
+    <rect x="250" y="380" width="360" height="120" rx="18" fill="#6d7f74"/>
+    <rect x="270" y="350" width="320" height="60" rx="16" fill="#7c8f83"/>
+    <rect x="230" y="400" width="40" height="100" rx="16" fill="#6d7f74"/>
+    <rect x="590" y="400" width="40" height="100" rx="16" fill="#6d7f74"/>
+    <rect x="300" y="362" width="80" height="52" rx="10" fill="#e6dccb"/>
+    <rect x="392" y="362" width="80" height="52" rx="10" fill="#cfd8cf"/>
+    <rect x="270" y="500" width="12" height="24" fill="#5d4a37"/>
+    <rect x="580" y="500" width="12" height="24" fill="#5d4a37"/>
+  </g>
+
+  <!-- side table + plant -->
+  <rect x="680" y="452" width="60" height="8" rx="3" fill="#7a5c3e"/>
+  <rect x="700" y="460" width="8" height="60" fill="#7a5c3e"/>
+  <rect x="718" y="460" width="8" height="60" fill="#7a5c3e"/>
+  <path d="M700 452 C 690 420 700 400 712 392 C 724 404 730 430 718 452 Z" fill="#5f7d59"/>
+  <path d="M712 452 C 726 428 744 424 754 430 C 748 448 734 456 716 458 Z" fill="#6f8f66"/>
+
+  <!-- rug -->
+  <ellipse cx="560" cy="585" rx="320" ry="42" fill="#e8ddcc" opacity=".85"/>
+
+  <!-- label card -->
+  <g>
+    <rect x="48" y="520" width="360" height="92" rx="12" fill="#ffffff" opacity=".94"/>
+    <rect x="66" y="540" width="52" height="52" rx="8" fill="#F1ECE2" stroke="#d8d2c6"/>
+    <text x="134" y="561" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#2b2b2b">Morning Glory 0765</text>
+    <text x="134" y="586" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#6b6b6b">#F1ECE2 · warm off-white · LRV 84</text>
+  </g>
+
+  <text x="1152" y="654" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" opacity=".85">Illustration, not a photo</text>
+</svg>

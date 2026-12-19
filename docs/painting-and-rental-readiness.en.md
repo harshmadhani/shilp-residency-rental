@@ -69,50 +69,62 @@ A contractor typically charges **+16,000–18,000** for the same switch (A+ at 6
 
 **So at a 35–40 k rent:** specify **Apcolite on the walls, Tractor on the ceilings** (ceilings are white and never wiped), and negotiate the labour as unchanged. Expect to pay 5,000–8,000 more in material, not 16,000. If the painter insists on 16,000, keep Tractor and spend the 16,000 on prep and a sealer instead.
 
-### Tractor Shyne, and the rest of the family
+### Every Asian Paints interior emulsion, in one place
 
-| Product | Finish | Warranty (Asian Paints) | 20 L street | Verdict for this flat |
+Published ₹/L from the 10 L rate. Real 20 L dealer prices run 15–30% below list and vary by shade.
+
+**Tractor (economy)**
+
+| Variant | Finish | ₹/L | Life | Verdict for this flat |
 |---|---|---|---|---|
-| **Tractor Emulsion** (base) | Matt | 4 years | 2,300–2,600 | **Yes, if you do not lapi** |
-| **Tractor Shyne** | Sheen | 4 years | 3,200–4,200 | **Yes, if you do lapi** — washes better |
-| Tractor Advanced | Matt | 4 years | ~2,700–3,100 | Marginal. Same as base, more coverage |
-| Tractor Sparc | Matt | 2 years | ~2,000–2,300 | Avoid. Two-year warranty |
-| **Apcolite Premium** | Matt | — | 3,800–4,200 | **Best paint at that price** |
+| Uno (acrylic distemper) | Matt | ~79 | 1 year | No |
+| Sparc | Matt | ~200 | 2–3 years | No |
+| Sparc Advanced | Matt | ~200 | 2–3 years | No |
+| Aqualock | Matt | ~90 | 2–3 years | No |
+| **Emulsion** | Matt | 175–220 | 3–4 years | **Yes, if you do not lapi** |
+| Advanced | Matt | 230 | 3–4 years | Marginal |
+| **Shyne** | Soft sheen | 315 | 3–4 years | **Only over lapi-flat walls** |
 
-At 4,100 sq ft, 2 coats = **3.15 buckets of 20 L**:
+**Apcolite (mid range)**
 
-| Paint | Material ₹ |
-|---|---|
-| Tractor base | 7,250–8,200 |
-| Tractor Shyne | 10,000–13,200 |
-| Apcolite | 12,000–13,200 |
-
-**The one thing that decides it:** sheen washes better, but it **shows** every dent, wave and roller mark that matt hides. If your walls are not perfectly lapi-flat, Shyne will look worse, not better.
-
-- If you lapi → Shyne on the walls is fine.
-- If you do not lapi → stay matt.
-- Ceilings always matt, whatever the walls.
-- If Shyne costs as much as Apcolite, buy Apcolite: it is the better paint at the same price.
-
-### The Asian Paints lines, and what changes with each
-
-| Family | What it is | Interior sub-brands | Published ₹/L | 20 L you should target |
+| Variant | Finish | ₹/L | Life | Verdict |
 |---|---|---|---|---|
-| **Tractor** | Affordable | Emulsion, Advanced, Shyne, Sparc, Aqualock, Uno (distemper) | ~175 | 2,300–3,500 |
-| **Apcolite** | Mid / premium | Premium Emulsion, Premium Satin, Advanced Shyne, Advanced Heavy Duty, All Protek | ~315 | 4,000–5,500 |
-| **Royale** | Luxury | Matt, Luxury, Shyne, Lustre, Aspira, Glitz, Atmos | 400–640 | 5,500–9,000 |
+| **Premium Emulsion** | Matt | 280–340 | 4 years | **Best paint for this flat** |
+| Premium Satin | Satin | 315 | 4 years | Shows wall defects |
+| Advanced Shyne | Low sheen | 328 | 4 years | Fine over lapi |
+| Advanced Heavy Duty | Matt | 330 | 4 years | Durable matt |
+| Advanced Matt | Matt | ~330 | 4 years | Same class |
+| All Protek | Matt / low sheen | 390 | 4 years | Top of the mid range |
+| Suprema | Professional | dealer | | Not sold retail |
 
-Published price lists for the same SKU differ by 2–3× across sites (Tractor 20 L is listed at 2,600 on a wholesale marketplace and 4,240 on an "official" rate page; MRP is 4,700). Dealer accounts get **15–30% off list**, so the only number that matters is the dealer's written quote.
+**Royale (luxury)**
 
-**Apcolite in detail** (the middle family, where the actual value is):
+| Variant | Finish | ₹/L | Life | Verdict |
+|---|---|---|---|---|
+| Matt | Matt | 430 | 5 years | Overkill |
+| Luxury Emulsion | Low sheen | 460–580 | 5 years | Overkill |
+| Lustre | High sheen | 500–580 | 5–6 years | Overkill |
+| Shyne | High sheen | 560–590 | 5–6 years | Overkill |
+| Advanced | Sheen | ~600 | 5–6 years | Overkill |
+| Glitz | Ultra sheen | ~600 | 5–6 years | Overkill |
+| Glitz Ultra Matt | Ultra matt | ~600 | 5–6 years | Overkill |
+| Atmos | Sheen | ~490 | 5–6 years | Overkill |
+| Aspira | High sheen | 640–700 | 5–6 years | Overkill |
+| Health Shield | Matt | quote | | Overkill |
 
-| Sub-brand | Finish | What it adds over Tractor | 20 L |
-|---|---|---|---|
-| **Apcolite Premium Emulsion** | Matt | Stain guard, washable 4–5 times, fungus resistant | 4,000–5,000 |
-| Apcolite Premium Satin | Satin | Best washability in the family | ~5,500 |
-| Apcolite Advanced Shyne | Low sheen | Abrasion and burnish resistance | ~5,480 |
-| Apcolite Advanced Heavy Duty | Matt | Thicker, most durable matt | ~5,500 |
-| Apcolite All Protek | Matt / Shyne | Top of the family: stain guard + fire retardance | dealer quote |
+Nilaya sits above Royale (super-luxury). Royale Play is texture, not a plain paint.
+
+**Morning Glory (0765)** is an off-white: hex **#F1ECE2**, a warm cream, LRV 84. It is not the blue flower. As a whole-flat shade it is a good neutral, slightly warmer than white and more forgiving of dust. Good for a rental and good for living in.
+
+**What I would buy:**
+
+| Use | Paint | ₹ |
+|---|---|---|
+| Rental now | Apcolite Premium Emulsion walls + Tractor matt ceilings | 40,000–50,000 with 1 lapi |
+| Tight budget | Tractor matt everywhere | 37,000–45,000 |
+| Moving in later | Royale Aspira / Glitz on 1–2 feature walls, keep the rest neutral | 1 extra bucket each |
+
+**If you will live in it in 2–3 years:** do not buy Royale now. Paint life is 3–4 years for Tractor and 5 for Royale, so a repaint is due anyway. What is worth keeping now is the **putty**, because that is the expensive part later. Paint one neutral base (Morning Glory or ivory), and when you move in, repaint the walls, keep the ceilings, and add accents then.
 
 **Does the paint grade change the cost of primer, putty or lapi? No.**
 
