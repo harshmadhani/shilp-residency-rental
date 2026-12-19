@@ -24,7 +24,7 @@ Judged **relative to each category**, because a night lamp at ₹135 and a kitch
 | 3 × AO Smith Minibot 3 L geyser | 3,500 ea | **Value** |
 | 15-piece SS 304 bath set | 9,000 | **Slightly expensive** |
 | Pigeon net, all windows + balcony | 5,500 | **Value** |
-| 5 lights + lamps, 12 battens still to buy | 175–550 ea | **Budget** |
+| 5 lights + lamps | 175–550 ea | **Budget** |
 
 No overkill in the flat. The only deliberate splurge is the bath set.
 

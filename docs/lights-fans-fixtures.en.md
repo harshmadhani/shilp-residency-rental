@@ -95,7 +95,7 @@ So the remaining lighting spend is **₹2,505**: 12 battens at ₹175 plus 3 nig
 
 Earlier drafts had fan prices from search summaries and they were wrong — Atomberg by ~₹850 and 600 mm fans by ~₹900. Everything below is now read off the live pages.
 
-Furniture is **₹83,835** against the **₹1,00,000** budget. This file is the second head: lights, fans, geysers, fixtures and netting.
+Furniture was **₹83,835** against the **₹1,00,000** budget; it was finally done for **₹71,000**. This file is the second head: lights, fans, geysers, fixtures and netting.
 
 ## How to read the ratings (important)
 
@@ -134,26 +134,26 @@ That matters for your second point: if you might live in this flat yourself, buy
 |---|---|---|---|---|
 | Ceiling fan — living | **atomberg Renesa Prime Remote 1200 mm, 5-star BLDC, Gloss White** | 2 | 3,849 | 7,698 |
 | Ceiling fan — dining + 3 bedrooms | **atomberg Renesa Prime Remote 1200 mm, 5-star BLDC, Gloss White** | 4 | 3,849 | 15,396 |
-| Kitchen fan | **Bajaj Maxima 600 mm** | 1 | 1,832 | 1,832 |
-| Tube light | **Philips Slimline Ultra 20 W, 4 ft** — BOUGHT as 2 bulb-and-holder lamps for foyer + balcony; **12 battens still to buy** | 12 | 175 | 2,100 |
+| Kitchen fan | **atomberg 900 mm** ✅ BOUGHT | 1 | 3,400 | 3,400 |
+| Tube light | **Not required** | 0 | — | 0 |
 | Foyer + balcony lamp | **16 W LED bulb + big-cup holder** ✅ BOUGHT | 2 | 175 | 350 |
 | Bathroom light | **Crompton 9 W** ✅ BOUGHT (budget line was Philips 12 W IP44 at ₹550) | 3 | 550 | 1,650 |
-| Night lamp | **Philips SereneShine 0.5 W** | 3 | 135 | 405 |
-| Exhaust — toilets | **Crompton Brisk Air Plus 150 mm** (auto shutters) | 3 | 1,350 | 4,050 |
-| Exhaust — kitchen | **Havells Ventil Air DX 200 mm** | 1 | 1,450 | 1,450 |
+| Night lamp | **Not required** | 0 | — | 0 |
+| Exhaust — toilets | **Not required** | 0 | — | 0 |
+| Exhaust — kitchen | **Not required** | 0 | — | 0 |
 | Curtain rods | **Local SS 1" pipe**, cut and fitted | 6 | 1,000 | 6,000 |
-| Bath accessories | **Acura 708 / 704 / 706 + Hector Met hooks** (15 pieces, §11) | 1 lot | — | 10,755 |
+| Bath accessories | **Acura 708 / 704 / 706 + Hector Met hooks** (15 pieces, §11) ✅ BOUGHT | 1 lot | — | 9,000 |
 | Mirrors | **Local 18" × 24", 5 mm** | 3 | 800 | 2,400 |
-| | **Material** | | | **54,086** |
-| | Installation | | | 8,650 |
-| | **Fixtures subtotal** | | | **62,736** |
-| Geyser | **Havells Instanio 3 L instant, 3 kW** | 3 | 3,690 | 11,070 |
-| | Geyser fitting (plug top, pipes, tap, 15 A point) | 3 | 700 | 2,100 |
-| | **Geyser subtotal** | | | **13,170** |
-| Pigeon net | **Balcony, 1.5 mm UV nylon, installed** | ~80 sq ft | — | 3,000 |
-| | **ALL THREE HEADS** | | | **1,62,741** |
+| | **Material** | | | **45,894** |
+| | Installation ✅ done | | | 8,650 |
+| | **Fixtures subtotal** | | | **54,544** |
+| Geyser | **AO Smith Minibot 3 L instant** ✅ BOUGHT | 3 | 3,500 | 10,500 |
+| | Geyser fitting (plug top, pipes, tap, 15 A point) ✅ done | 3 | 700 | 2,100 |
+| | **Geyser subtotal** | | | **12,600** |
+| Pigeon net | **All windows + balcony, extended** ✅ BOUGHT | 1 | — | 5,500 |
+| | **ALL THREE HEADS** | | | **72,644** |
 
-With furniture: **₹1,62,741** all-in (furniture ₹83,835 + fixtures ₹62,736 + geysers ₹13,170 + net ₹3,000). Of that, **₹21,245 is already spent** — 5 fans, 3 bathroom lights and the foyer/balcony lamps. See §0 for the live bought/pending split.
+With furniture: **₹1,43,644** all-in (furniture ₹71,000 + fixtures ₹54,544 + geysers ₹12,600 + net ₹5,500). Of that, **₹1,35,244 is already spent**; only the six curtain rods and three mirrors are pending. See §0 for the live bought/pending split.
 
 **Fan note:** the model bought is the **Renesa Prime Remote** (₹3,849, Gloss White, Flipkart). It is mechanically the same fan as the Enzel — same 35 W BLDC motor, same 3-year warranty, same universal IR remote — so nothing on this page changes on price. Only the shell is different.
 
@@ -289,7 +289,7 @@ It is a genuinely fine fan and ₹11,388 cheaper across six. But it is a 47–53
 
 Two different questions, and they have different answers.
 
-**The budget is not.** ₹1,62,741 is about **five and a quarter months' rent** at ₹31,000. Spread over a 36-month tenancy that is ₹4,521 a month, roughly **15% of the rent** — normal for an Indian rental, not extravagant. The fans are ₹23,094, or 14% of the fit-out and 0.75 months' rent. Furniture, not fans, is 52% of the spend.
+**The budget is not.** ₹1,43,644 is about **four and a half months' rent** at ₹31,000. Spread over a 36-month tenancy that is ₹3,990 a month, roughly **13% of the rent** — normal for an Indian rental, not extravagant. The fans are ₹26,494 (seven, including the kitchen), or 18% of the fit-out and 0.85 months' rent. Furniture, not fans, is half the spend.
 
 **One part of the spec is overkill:** the **Best tier**. Its fans are now identical to the Recommended tier — that is the honest conclusion — so what is left is Jaquar/Cera bath fittings, premium rods, better battens, the ₹4,290 geyser and the ₹4,500 net. All of it buys look, not function. Cutting it saves **₹11,080** and costs nothing a tenant would notice.
 
@@ -374,7 +374,7 @@ One per toilet: **7A (master), 8A, and the common toilet 6**. Ahmedabad winters 
 - **V-Guard Zio** has the volume (19,437 Flipkart ratings) but the warranty paperwork is the weakest of the reputable brands — Amazon states 2 years product, Flipkart's title claims 5 years on the tank. When the two sites disagree about the warranty, believe the warranty card in the box, not the listing.
 - Anything under ₹2,400 (Kenstar, Longway, ZADAP, local brands) — the element is what fails, and the cheap ones use thin coils.
 
-**Effect on your order:** three Instanios on Flipkart is **₹10,128**, which is ₹942 under the ₹11,070 budget line. Three Arno Neos would be ₹8,397, ₹2,673 under. Either way the geyser head now comes in under budget — that is money for the pigeon net and the sixth fan, not for a bigger geyser.
+**Effect on your order:** the geyser head was finally bought as three **AO Smith Minibot 3 L at ₹3,500 each = ₹10,500**, ₹570 under the ₹11,070 budget line. The Instanio-on-Flipkart calculation below stays as the comparison it was: three Instanios would have been ₹10,128, three Arno Neos ₹8,397. None of that changes the conclusion: the geyser head came in under budget, and that money is better spent on the net than on a bigger geyser.
 
 **Installation notes that actually matter for an instant geyser**
 
@@ -487,7 +487,7 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 
 ## 11. Bathroom accessories (3 bathrooms, 15 pieces)
 
-**Quoted 12 Dec 2026 — ₹10,755 for the list below, from a Naranpura/SG Highway dealer.** Not bought yet.
+**Bought 18 Dec 2026 at ₹9,000** for the list below, from a Naranpura/SG Highway dealer (quoted 10,755, settled 1,755 lower).
 
 | Item | Model | Qty | Notes |
 |---|---|---|---|
@@ -505,18 +505,18 @@ Both are 2-pin plug-in, no wiring — **but check each bedroom has a live socket
 | 24" towel rack | Hindware Stelo ₹1,055 · Plantex ₹1,249 · Plantex folding ₹1,699 (4.3, 2.6K) |
 | Robe hook | Plantex ₹399 (4.6) · JQK ₹439 (4.7, 1K) · Kohler ₹669 (4.4, 143) |
 
-The same 15 pieces at Amazon mid-brand prices come to **₹9,513**; at Kohler-tier, **₹14,058**. So ₹10,755 sits in the middle of the band — you are paying retail, not a premium.
+The same 15 pieces at Amazon mid-brand prices come to **₹9,513**; at Kohler-tier, **₹14,058**. The ₹9,000 paid is at the low end of the band, which is a good settlement for 304-grade.
 
 **The three things that decide whether this is a good buy:**
 
 1. **304 or 202 — get it on the bill.** Rajkot factories sell identical-looking pieces in both grades. 202 spots and rusts within two monsoons in an Ahmedabad bathroom; 304 does not. "Rust-free" or "SS steel" on the invoice means 202.
 2. **Acura and Hector are not sold on Amazon or Flipkart.** I could not find either brand, so there is no online price to hold them to and no review base. That is the weakness of the quote — you are buying unverifiable stock at verified-brand prices.
-3. **Negotiate 10–15%, and get fitting included.** Dealer-brand accessories carry 40–60% margin. ₹9,100–9,700 is a fair settlement, and hanging is already inside the ₹8,650 labour line — do not pay twice.
+3. **Negotiate, and get fitting included.** Dealer-brand accessories carry 40–60% margin. You settled at ₹9,000, which is the fair number, and hanging is already inside the ₹8,650 labour line — do not pay twice.
 
 **Where the money can come out if you want it to:**
 
 - **Drop the 3 napkin rings** where a rack already holds the towel — saves ₹850–1,700.
-- **Check the rack length.** If the ₹10,755 was priced on 18" racks, an 18" rack in a 3' wide toilet is fine; but if you are paying 24" money for 18" steel, that is the one place the quote can hide money.
+- **Check the rack length.** An 18" rack in a 3' wide toilet is fine, but paying 24" money for 18" steel is the one place a quote can hide money.
 - **Buy the same 15 pieces online for ~₹9,500** (Plantex/iSTAR, thousands of ratings, provable 304) and have the same fitter hang them. Saves ₹1,200 and buys you a grade guarantee and returns — at the cost of 3–5 days and no single shop to hold responsible.
 
 **Buy SS 304, not SS 202** — that rule is unchanged and matters more here than any brand on the list.
@@ -551,7 +551,9 @@ The ₹3,600 line in the old budget was **three cheap 5-piece sets — no towel 
 
 **Practical play:** buy **fans, battens, exhausts and geysers offline** at Naranpura / SG Highway — same day, local warranty, easy replacement — with these Amazon prices on your phone. Order online only the small items: night lamps, IP44 bath lights, Essco accessories.
 
-## 14. The buy list — three costed tiers
+## 14. The buy list - three costed tiers
+
+> **Historical.** These tiers predate the purchases. What was actually bought, and at what price, is in §0.
 
 ### Tier 1 — Value
 
@@ -631,7 +633,7 @@ The ₹3,600 line in the old budget was **three cheap 5-piece sets — no towel 
 | Pigeon net | 2,500 | 3,000 | 4,500 |
 | **Total** | **1,40,865** | **1,62,741** | **1,73,821** |
 
-The ₹1,00,000 furniture budget was for the kitchen and doors only. Everything on this page is the second and third heads — expect roughly **₹1.6 lakh all-in** for a flat that is genuinely ready to let.
+The ₹1,00,000 furniture budget was for the kitchen and doors only, and the kitchen finally landed at ₹71,000. Everything on this page is the second and third heads. The tier totals above are the pre-purchase comparison; the actual all-in is **₹1,43,644** (see §0).
 
 ## 15a. Buy best now, or buy cheap and upgrade later?
 
@@ -647,7 +649,7 @@ The test is not "is it nice?" but **"would I rip this out when I move in?"** Any
 | Night lamps | Yes, as-is | Cheap | ₹135 commodity |
 | Exhaust fans | Yes, as-is | Mid | Crompton Brisk Air ₹1,350 already has auto shutters; premium adds nothing but ₹250 |
 | Curtain rods | Yes, as-is | Cheap | Local SS pipe is permanent. Nobody upgrades a curtain rod |
-| Bath accessories | **Yes, as-is** | **Mid** — the ₹10,755 Acura/Hector set, not Jaquar | The pieces are permanent and drilled into tile, so buy once. But the badge is irrelevant: 304 grade in 15 pieces at ₹10,755 is the sensible ceiling, and Jaquar's ₹13,500 version buys a logo |
+| Bath accessories | **Yes, as-is** | **Mid** — the ₹9,000 Acura/Hector set, not Jaquar | The pieces are permanent and drilled into tile, so buy once. But the badge is irrelevant: 304 grade in 15 pieces at ₹9,000 is the sensible ceiling, and Jaquar's ₹13,500 version buys a logo |
 | Mirrors | Yes, as-is | Cheap | 5 mm polished edge is the whole spec |
 | Modular kitchen | Yes | **Already best** | IS 710 ply, 1 mm laminate, 2 mm PVC edge, Ebco — this is the keep-forever spec you already negotiated |
 | Main doors | Yes | **Already best** | Solid core, ₹5,000 laminate |

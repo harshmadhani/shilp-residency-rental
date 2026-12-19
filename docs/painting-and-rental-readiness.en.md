@@ -1,7 +1,7 @@
 # Painting & Rental Readiness
 
 **Property:** Flat No. ____, C Block (3-Series), Shilp Residency, Gota, SG Highway, Ahmedabad
-**Rates:** Ahmedabad market, Dec 2026. **Updated:** 18 Dec 2026.
+**Rates:** Ahmedabad market, Dec 2026. **Updated:** 19 Dec 2026.
 
 This is the only painting document you need to read. `budget-picks.en.md`, `painting-local-words.md` and `visual-guide.en.md` are reference.
 

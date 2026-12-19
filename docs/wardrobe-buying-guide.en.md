@@ -74,7 +74,7 @@ Soft-close is **not** required — standard branded hinges are fine and cheaper.
 | Loft box above each unit (optional, local carpenter) | ₹4,000–8,000 each |
 | Delivery + installation | Usually included — confirm in writing |
 
-Total project cost with the contractor's ₹83,835: roughly **₹1.36–1.72 lakh**.
+With the kitchen at **₹71,000**: roughly **₹1.23–1.59 lakh** for the whole project if you buy both wardrobes. Wardrobes are deferred for now.
 
 ## 5. Where to buy (Ahmedabad)
 

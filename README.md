@@ -18,7 +18,7 @@ Working documents for fitting out the flat for **long-term furnished rental** (t
 | `dashboard/index.html` | Offline dashboard: spend cards, a painting calculator, the stage costs and the tier scale. Open it in a browser |
 | `docs/vendor-confirmation.en.md` | Work confirmation / specification sheet, English reference version |
 | `docs/quotation.hi.md` | Hindi quotation — source of the PDF handed to the contractor |
-| `pdf/quotation.hi.pdf` | **Hindi quotation — the file to give the furniture contractor** |
+| `pdf/quotation.hi.pdf` | **Hindi quotation — the file to give the furniture contractor.** It is the pre-negotiation version (₹83,835); the final agreed price was ₹71,000 |
 | `docs/fitting-list.hi.md` | Hindi fitting list — source of the PDF handed to the electrician |
 | `pdf/fitting-list.hi.pdf` | **Hindi fitting list — the file to give the electrician** |
 | `assets/floor-plan-3bhk.webp` | Shilp 3 BHK unit plan (room dimensions used in the guides) |

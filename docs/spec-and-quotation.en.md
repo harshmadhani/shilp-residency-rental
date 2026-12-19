@@ -74,6 +74,8 @@ Starting from the contractor's verbal quotation dated 16 Oct 2026 (furniture onl
 | 3 | Door laminate — 1 mm, both faces | 6 | 5,000 | 30,000 |
 |   | **TOTAL (contractor)** |   |   | **83,835** |
 
+**Final agreed and paid: ₹71,000** (Dec 2026). The quotation above is the starting document; §10 explains how the 71,000 relates to it.
+
 ## 6. Value alternative (if trimming budget)
 
 | # | Item | Qty | Rate (₹) | Amount (₹) |
@@ -157,7 +159,7 @@ Samta Plywood, Lati Bazar — retail board and laminate only, before hardware, e
 | **Floor at retail** | **1,02,800** | **1,70,400** |
 | **At a 20% trade discount** | **82,200** | **1,36,300** |
 
-So ₹83,835 is consistent with a kitchen of **about 18 running feet bought at trade prices** — and not with 30.5 RFT at the written spec. Measure the run (base length + wall-unit length, along the walls) before agreeing anything.
+So ₹83,835 is consistent with a kitchen of **about 18 running feet bought at trade prices** — and not with 30.5 RFT at the written spec. Measure the run (base length + wall-unit length, along the walls) before agreeing anything. The job was finally agreed at **₹71,000**.
 
 ### If you must choose two of three
 
