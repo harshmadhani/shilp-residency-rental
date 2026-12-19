@@ -11,9 +11,9 @@ This is the only painting document you need to read. `budget-picks.en.md`, `pain
 |---|---|
 | How much wall to paint | **4,100 sq ft** (walls + ceilings, dry areas). Toilets are tiled and excluded |
 | Paint spec | **Spot putty where needed + primer + 2 coats Tractor emulsion**, one ivory shade. At a 35–40 k rent, **Apcolite on walls** instead (material delta only ~5,000) |
+| Lapi | **1 coat is standard over sound putty; 2 if the tape/water tests fail widely.** Likely needed in this flat |
 | Sealer | Only if the palm test still powders after wiping: **+6,000–8,000** |
-| Lapi | **Only if the tape, scratch or water test fails.** Not a default |
-| Budget for painting | **37,000–45,000** (no lapi) · **49,000–60,000** (1 lapi) · **61,000–73,000** (2 lapi) |
+| Budget for painting | **49,000–60,000** with 1 lapi · **61,000–73,000** with 2 · 37,000–45,000 only if the tests pass |
 | Readiness | **12,700** |
 | Fit-out already done | **1,43,644** |
 | All-in, likely | **2,30,344** |
@@ -205,6 +205,20 @@ One coat is about half: **11,000–16,000**.
 
 Rule of thumb: **sealer for powder, spot putty for holes, lapi for waviness, waterproofing for damp.** Never two of them on the same wall without the cheaper one being tested first.
 
+### Lapi: one coat or two?
+
+| Finding | Coats |
+|---|---|
+| Wall flat, putty sound, only powder | **1**, with a sealer |
+| Tape 0–2 squares, a few hairline cracks | **1** |
+| Tape 3–6 squares, flakes to plaster in patches | **1**, then inspect. Second only if still textured |
+| Most squares lift, bare plaster, waves over 3 mm | **2** |
+| Full re-putty (option B) | That is putty, not lapi: 2 coats of levelling |
+
+**How to decide after the first coat:** palm rub and torch. If it is flat and does not powder, stop. The second coat costs another **12,000–15,000** and buys smoothness, not adhesion.
+
+**Paint grade once lapi is happening:** Shyne on the walls (the sheen now sits on a flat surface) and matt on the ceilings. If Shyne and Apcolite are within 1,000 of each other, take Apcolite.
+
 ## 5. The painter quotes you have
 
 | Quote | ₹/sq ft at 4,100 | What it can really be | What to do |
@@ -214,7 +228,7 @@ Rule of thumb: **sealer for powder, spot putty for holes, lapi for waviness, wat
 | **40,000** "2 lapi + primer + 2–3 Tractor" | 9.76 | Priced like a Tractor-only job with the lapi thrown in | Counter at **46,000** with branded putty and a dealer invoice in your name |
 | **50,000** | 12.20 | The honest price for the full job: 2 lapi, primer, 2–3 coats, normal margin | Ask what the 10 k over the 40 k buys. If it is only a 3rd coat, decline |
 
-**Choose by the test result, not the price:** powder stops → **32,000**; powder keeps coming or tape fails → **50,000**. Skip the 40,000 unless he writes "2 full lapi coats, walls and ceilings, branded putty".
+**With lapi almost certain, pick by coat count, not price:** if the tests say **1 coat**, the **32,000** is the play (confirm the lapi is full-area and primer is in). If they say **2 coats**, the **50,000** is the play. The **40,000** is only trustworthy if he writes "2 full lapi coats, walls and ceilings, branded putty" and shows the bags.
 
 ## 6. Can ₹40,000 be real?
 
