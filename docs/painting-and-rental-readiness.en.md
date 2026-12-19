@@ -10,7 +10,7 @@ This is the only painting document you need to read. `budget-picks.en.md`, `pain
 | Question | Answer |
 |---|---|
 | How much wall to paint | **4,100 sq ft** (walls + ceilings, dry areas). Toilets are tiled and excluded |
-| Paint spec | **Spot putty where needed + primer + 2 coats Tractor emulsion**, one ivory shade |
+| Paint spec | **Spot putty where needed + primer + 2 coats Tractor emulsion**, one ivory shade. At a 35–40 k rent, **Apcolite on walls** instead (material delta only ~5,000) |
 | Sealer | Only if the palm test still powders after wiping: **+6,000–8,000** |
 | Lapi | **Only if the tape, scratch or water test fails.** Not a default |
 | Budget for painting | **37,000–45,000** (no lapi) · **49,000–60,000** (1 lapi) · **61,000–73,000** (2 lapi) |
@@ -52,6 +52,22 @@ All at 4,100 sq ft, material and labour, Ahmedabad:
 | Full re-putty + Apcolite | **98,400** | 98,400 | Bare or patchy plaster |
 
 Add **6,000–8,000** for a wall sealer if the powder does not stop after wiping.
+
+### Tractor or Apcolite at a 35–40 k rent?
+
+Tractor is the **economy** grade: matte, moderate washability, and it marks when a tenant wipes a stain. At ₹35–40 k rent the tenant is a professional family, and a marked wall is a complaint you will hear.
+
+The upgrade is cheaper than it looks **as material**:
+
+| | Tractor 20 L | Apcolite 20 L | Delta |
+|---|---|---|---|
+| Street price | 2,300–2,600 | 3,800–4,200 | ~1,500 per bucket |
+| Buckets for 4,100 sq ft, 2 coats | 3.15 | 3.15 | |
+| **Material delta for the flat** | | | **≈ 5,000** |
+
+A contractor typically charges **+16,000–18,000** for the same switch (A+ at 66,000 vs the Tractor path at 48,400). The difference is margin, not paint.
+
+**So at a 35–40 k rent:** specify **Apcolite on the walls, Tractor on the ceilings** (ceilings are white and never wiped), and negotiate the labour as unchanged. Expect to pay 5,000–8,000 more in material, not 16,000. If the painter insists on 16,000, keep Tractor and spend the 16,000 on prep and a sealer instead.
 
 ## 3. The putty tests
 
