@@ -139,7 +139,7 @@ So a fair labour gap is **under 3,000**. When the gap is 10,000–16,000, he is 
 
 | | Tractor Emulsion | Tractor Shyne | **Apcolite Premium Emulsion** |
 |---|---|---|---|
-| What it is | Economy emulsion, 60% plastic / 40% distemper blend | Same base, soft sheen | **100% acrylic plastic paint** |
+| What it is | Economy acrylic emulsion | Same base, soft sheen | **100% acrylic plastic paint** |
 | Finish | Matt | Soft sheen | Matt |
 | 2-coat coverage | 130–150 sq ft/L | 130–150 | 130–150 |
 | **Washability** | Medium: wash once, then the paint comes with the stain | Medium | **High: 4–5 washes** |
@@ -150,7 +150,22 @@ So a fair labour gap is **under 3,000**. When the gap is 10,000–16,000, he is 
 
 **Verdict for a rental where tenants will dirty the walls: Apcolite Premium Emulsion on the walls, Tractor matt on the ceilings.**
 
-The reason is not the price, it is the chemistry. Tractor is a distemper blend, so a tenant scrubbing a stain takes the paint off with it. Apcolite is 100% plastic paint and survives 4–5 washes. Shyne gives you Tractor durability with a sheen you cannot wash, at Apcolite money.
+The reason is the acrylic content, not the price. Asian Paints only claims Tractor has "superior washability than distemper" — i.e. medium. Apcolite Premium is described as highly washable. Shyne gives you Tractor washability with a sheen, at Apcolite money.
+
+### Washability, stain by stain
+
+What "washable" actually means: matt economy paint is micro-rough, so a stain soaks into the film and wiping takes the pigment with it. More acrylic and more sheen keep the stain on the surface.
+
+| Stain | Tractor Emulsion | Apcolite Premium | Apcolite Premium Satin |
+|---|---|---|---|
+| Dust, handprints, scuffs | Wipes | Wipes | Wipes |
+| Water-based paint, mud | Wipes | Wipes | Wipes |
+| Pencil, crayon | Leaves a shadow | Mostly wipes | Wipes |
+| Turmeric, tea, ketchup | Soaks in, shadow left | Wipes with soap | Wipes |
+| Oil, grease | Absorbs | Wipes with soap | Wipes |
+| Ballpen, marker | Soaks in | Faint mark may stay | Better |
+
+**The only test worth trusting is your own:** buy a 200 ml tester of each (about 100–150), paint two boards, smear turmeric, marker and oil on both, wait 24 hours, and wipe with a damp cloth and mild soap. Ten minutes, and it tells you more than any spec sheet. Dealers often have pre-painted sample boards you can do this on for free.
 
 **If you want a longer repaint interval:** Apcolite (4 years) over Tractor (3–4), with the primer and sealer actually done. The putty and primer decide that more than the topcoat does. Keep a 1 L touch-up can of the same shade for the first year.
 
