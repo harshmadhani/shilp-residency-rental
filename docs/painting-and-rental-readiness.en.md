@@ -135,19 +135,24 @@ Nilaya sits above Royale (super-luxury). Royale Play is texture, not a plain pai
 
 So a fair labour gap is **under 3,000**. When the gap is 10,000–16,000, he is charging you for the paint and calling it labour. Ask for two labour-only quotes, Tractor and Apcolite, with the material separate. If the labour is the same, the only real difference is the paint bill, which is about 5,000.
 
-### Tractor Shyne vs Tractor Emulsion
+### Tractor Emulsion vs Tractor Shyne vs Apcolite Premium
 
-| | Tractor Emulsion | Tractor Shyne |
-|---|---|---|
-| Finish | Matt, sheen 2–5 | Soft sheen, 5–8 |
-| 2-coat coverage | 130–150 sq ft/L | Same |
-| Warranty | 4 years | 4 years |
-| Washability | Medium | Medium, but wipes cleaner |
-| Hides wall defects | **Best** | Shows them |
-| 20 L street | 2,300–2,600 | 3,200–4,200 |
-| Rental verdict | **Best in the Tractor range** | Only over lapi-flat walls |
+| | Tractor Emulsion | Tractor Shyne | **Apcolite Premium Emulsion** |
+|---|---|---|---|
+| What it is | Economy emulsion, 60% plastic / 40% distemper blend | Same base, soft sheen | **100% acrylic plastic paint** |
+| Finish | Matt | Soft sheen | Matt |
+| 2-coat coverage | 130–150 sq ft/L | 130–150 | 130–150 |
+| **Washability** | Medium: wash once, then the paint comes with the stain | Medium | **High: 4–5 washes** |
+| Life | 3–4 years | 3–4 years | **4 years** |
+| Hides wall defects | Best | Shows them | Best |
+| 20 L street | 2,300–2,600 | 3,200–4,200 | **3,800–4,200** |
+| For 4,100 sq ft, 2 coats | 7,250–8,200 | 10,000–13,200 | **12,000–13,200** |
 
-**Best Tractor for a rental: Tractor Emulsion**, or **Advanced** if it is within a couple of hundred rupees, because it adds an anti-fungal shield that matters in Ahmedabad's monsoon. Avoid **Sparc** (2-year warranty) and **Uno / Aqualock** (distemper-class) on walls.
+**Verdict for a rental where tenants will dirty the walls: Apcolite Premium Emulsion on the walls, Tractor matt on the ceilings.**
+
+The reason is not the price, it is the chemistry. Tractor is a distemper blend, so a tenant scrubbing a stain takes the paint off with it. Apcolite is 100% plastic paint and survives 4–5 washes. Shyne gives you Tractor durability with a sheen you cannot wash, at Apcolite money.
+
+**If you want a longer repaint interval:** Apcolite (4 years) over Tractor (3–4), with the primer and sealer actually done. The putty and primer decide that more than the topcoat does. Keep a 1 L touch-up can of the same shade for the first year.
 
 **If you will live in it in 2–3 years:** do not buy Royale now. Paint life is 3–4 years for Tractor and 5 for Royale, so a repaint is due anyway. What is worth keeping now is the **putty**, because that is the expensive part later. Paint one neutral base (Morning Glory or ivory), and when you move in, repaint the walls, keep the ceilings, and add accents then.
 
