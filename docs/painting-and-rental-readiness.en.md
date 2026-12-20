@@ -135,6 +135,35 @@ Nilaya sits above Royale (super-luxury). Royale Play is texture, not a plain pai
 
 So a fair labour gap is **under 3,000**. When the gap is 10,000–16,000, he is charging you for the paint and calling it labour. Ask for two labour-only quotes, Tractor and Apcolite, with the material separate. If the labour is the same, the only real difference is the paint bill, which is about 5,000.
 
+### Why painters suggest Tractor or Royale, never Apcolite
+
+No technical reason. The two extremes are the easiest sells:
+
+- **Tractor** is the cheapest headline. "Ek dum sasta, bhai."
+- **Royale** is the premium one, with the highest margin per litre and the strongest brand pull. "Best quality, sir."
+- **Apcolite** needs a sentence of explanation, so it gets skipped. It is the middle of a market where nobody asks for the middle.
+- **Stock:** dealers keep fast movers. Apcolite shades are often not on the shelf, so a painter would have to order it.
+- **Forgiveness:** Tractor is matt and hides defects. Royale has the premium halo. Apcolite shows defects without the halo.
+- **Habit:** it is a legacy name that many painters treat as "old paint", though it is the same company and a more washable film than Tractor.
+
+If a painter says "Apcolite kaun leta hai", the answer is: the person who wants the only 100% acrylic paint at Tractor-plus-a-little money.
+
+### Where to see the difference: Gota and Bopal
+
+| Dealer | Where | Contact |
+|---|---|---|
+| **Asian Paints Fresco Solutions** | C-17, Shukan Apartments, Vandematram Arcade, nr Vandematram Cross Rd, below Satyam Hospital, Janta Nagar, Gota 382481 | 76001 08396 |
+| **Prashant Paints** | Gota | walk-in |
+| **Aayushi Hardware & Paint Mart** (Colour World) | 12 Paradise Plaza, opp Basant Bahar-1, Bopal 380058 | 98796 58703 |
+| **Asian Paints Colourideas, Jain Enterprise** | D10, Abhishek Society, India Colony, South Bopal, opp Baleshwar Gold Bungalow 380058 | 82913 14523 |
+
+**What to ask for at the counter:**
+
+1. The shade card, and a **pre-painted sample board** of Tractor vs Apcolite vs Royale. Most Colourideas stores have these; do the stain test on them for free.
+2. If there is no board, buy the **1 L pack** (Tractor ~280, Apcolite ~340, Royale ~460) and paint a piece of ply or plaster board yourself.
+3. Smear turmeric, ballpen and oil on each, wait 24 hours, wipe with a damp cloth and mild soap. The one that wipes clean is the one you should buy for a rental.
+4. Ask the dealer for his **contractor price** on Apcolite. It is usually 15–30% off the card, which closes the gap with Shyne.
+
 ### Tractor Emulsion vs Tractor Shyne vs Apcolite Premium
 
 | | Tractor Emulsion | Tractor Shyne | **Apcolite Premium Emulsion** |
