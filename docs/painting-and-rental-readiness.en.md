@@ -124,6 +124,31 @@ Nilaya sits above Royale (super-luxury). Royale Play is texture, not a plain pai
 | Tight budget | Tractor matt everywhere | 37,000–45,000 |
 | Moving in later | Royale Aspira / Glitz on 1–2 feature walls, keep the rest neutral | 1 extra bucket each |
 
+### Why would a painter charge more labour for Apcolite?
+
+| His claim | Justified? |
+|---|---|
+| Same prep, same coats, same area | **No difference.** This is most of the job |
+| Thicker paint, slower rolling | **5–10% at most** = 1,000–2,500 |
+| Finer sanding, because a better finish shows defects | **Yes, a little**, and more so with Satin / Shyne |
+| Warranty or comeback risk | Maybe 1,000–2,000 |
+
+So a fair labour gap is **under 3,000**. When the gap is 10,000–16,000, he is charging you for the paint and calling it labour. Ask for two labour-only quotes, Tractor and Apcolite, with the material separate. If the labour is the same, the only real difference is the paint bill, which is about 5,000.
+
+### Tractor Shyne vs Tractor Emulsion
+
+| | Tractor Emulsion | Tractor Shyne |
+|---|---|---|
+| Finish | Matt, sheen 2–5 | Soft sheen, 5–8 |
+| 2-coat coverage | 130–150 sq ft/L | Same |
+| Warranty | 4 years | 4 years |
+| Washability | Medium | Medium, but wipes cleaner |
+| Hides wall defects | **Best** | Shows them |
+| 20 L street | 2,300–2,600 | 3,200–4,200 |
+| Rental verdict | **Best in the Tractor range** | Only over lapi-flat walls |
+
+**Best Tractor for a rental: Tractor Emulsion**, or **Advanced** if it is within a couple of hundred rupees, because it adds an anti-fungal shield that matters in Ahmedabad's monsoon. Avoid **Sparc** (2-year warranty) and **Uno / Aqualock** (distemper-class) on walls.
+
 **If you will live in it in 2–3 years:** do not buy Royale now. Paint life is 3–4 years for Tractor and 5 for Royale, so a repaint is due anyway. What is worth keeping now is the **putty**, because that is the expensive part later. Paint one neutral base (Morning Glory or ivory), and when you move in, repaint the walls, keep the ceilings, and add accents then.
 
 **Does the paint grade change the cost of primer, putty or lapi? No.**
