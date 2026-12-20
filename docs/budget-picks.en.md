@@ -126,6 +126,10 @@ Material inside each: Asian TruCare primer (value), Birla/JK putty (value), Asia
 
 Within the Tractor family: base matt ₹2,300–2,600 per 20 L · **Shyne (sheen) ₹3,200–4,200** · Advanced ~₹2,700–3,100 · Sparc ~₹2,000–2,300 (2-year warranty only). Shyne washes better but shows wall defects, so use it only over lapi-flat walls.
 
+**Read shop prices carefully.** Asian Paints MRP is printed on the tin and includes GST: Tractor Emulsion 20 L is **₹4,700**, Royale Luxury is about ₹9,200 and Royale Shyne about ₹11,000. A Gota shop quoted Tractor at 5,600–6,000 and Royale at 11,000–12,000 in Dec 2026, which is at or above MRP. Authorised dealers should sell at **15–30% below MRP** (Tractor 3,300–4,000), and online listings go to 2,600–3,200. Check the SKU on the label (Tractor Emulsion = **0057**) before comparing.
+
+**Primer and putty do not need to match the paint brand.** For 4,100 sq ft: primer 40 L = 2 × 20 L (TruCare Economy 1,591 each), putty 400 kg for 2 coats = 10 × 40 kg bags (Birla / JK, 1,200 each). Acrylic putty is 3× the price and only worth it on a premium finish.
+
 ## 7. Letting readiness
 
 ### Deep clean

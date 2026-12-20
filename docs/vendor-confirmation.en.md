@@ -20,6 +20,8 @@ This sheet confirms the exact scope, materials, hardware and specifications agre
 > Rates reflect the upgraded, tenant-durable specification (IS 710 ply, 1 mm laminate both faces, 2 mm sealed edge banding). Door-laminate rate revised from ₹6,000 to ₹5,000.
 > **Wardrobes are excluded from this scope** — they will be bought readymade.
 > Please confirm whether the above rates are **inclusive or exclusive of GST**.
+>
+> **Final agreed and paid: ₹71,000** (Dec 2026). The table above is the starting quotation.
 
 ## 2. Material Specification (non-negotiable)
 

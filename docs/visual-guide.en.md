@@ -17,11 +17,28 @@ flowchart LR
 ```mermaid
 pie showData
     title Fit-out 1,43,644
-    "Spent" : 124494
-    "Still to spend" : 19150
+    "Spent" : 135244
+    "Still to spend" : 8400
 ```
 
 Remaining is curtain rods 6,000 + mirrors 2,400 + installation 8,650 + geyser fitting 2,100.
+
+## 2a. Every bought item, with its price
+
+| Item | Brand / spec | ₹ |
+|---|---|---|
+| Kitchen + doors | IS 710 ply, 1 mm laminate, Ebco | 71,000 |
+| 6 ceiling fans | atomberg Renesa Prime Remote 1200 | 23,094 |
+| Kitchen fan | atomberg 900 mm | 3,400 |
+| 3 bath lights + foyer/balcony lamps | Crompton 9 W, 16 W bulbs | 2,000 |
+| Bath accessories, 15 pcs | Acura 708 / 704 / 706 + Hector | 9,000 |
+| 3 geysers | AO Smith Minibot 3 L | 10,500 |
+| Pigeon net | Plastic mesh, all windows + balcony | 5,500 |
+| Electrician installation | | 8,650 |
+| Geyser fitting | | 2,100 |
+| Mirrors (pending) | Local 18 × 24 | 2,400 |
+| Curtain rods (pending) | Local SS 1" | 6,000 |
+| **Fit-out** | | **1,43,644** |
 
 ## 3. How I tier a purchase
 
