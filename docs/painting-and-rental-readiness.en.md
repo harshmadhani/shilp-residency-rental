@@ -71,7 +71,18 @@ A contractor typically charges **+16,000–18,000** for the same switch (A+ at 6
 
 ### Every Asian Paints interior emulsion, in one place
 
-Published ₹/L from the 10 L rate. Real 20 L dealer prices run 15–30% below list and vary by shade.
+Published ₹/L from the 10 L rate. Treat them as the *bottom* of the range: the tin's MRP is the top, and shops often quote at or above it. Check the code on the label before believing any price.
+
+### Price reality: MRP, shop quote, online listing
+
+| Source | Tractor 20 L | Royale 20 L |
+|---|---|---|
+| Asian Paints MRP (printed on the tin, GST included) | **4,700** | ~9,200 Luxury · ~11,000 Shyne |
+| A Gota shop quote, Dec 2026 | 5,600–6,000 | 11,000–12,000 |
+| What to pay at an authorised dealer (MRP − 15–30%) | 3,300–4,000 | 6,400–8,400 |
+| Cheapest online listings seen | 2,600–3,200 | 5,400–7,750 |
+
+A quote **above MRP** means one of three things: a different SKU (Tractor Emulsion is code **0057**), a tinted base shade, or padding. Ask to see the tin's MRP label, and if it does not match, walk to the next dealer — there are four within 5 km (below).
 
 **Tractor (economy)**
 
@@ -113,6 +124,22 @@ Published ₹/L from the 10 L rate. Real 20 L dealer prices run 15–30% below l
 | Health Shield | Matt | quote | | Overkill |
 
 Nilaya sits above Royale (super-luxury). Royale Play is texture, not a plain paint.
+
+### Primer and putty for each paint
+
+| Paint | Primer | Putty | Realistic material ₹ |
+|---|---|---|---|
+| Tractor Emulsion | TruCare Economy, 2 × 20 L (1,591 ea) | Birla or JK, 5 bags per coat | 3,200 + 6,000 |
+| Tractor Shyne | TruCare Economy or Sparc | Birla / JK, finer sanding | 3,200–4,800 + 6,000 |
+| Apcolite Premium | TruCare Sparc | Birla / JK; Decoprime sealer if chalky | 4,800 + 6,000 (+4,000–5,000) |
+| Apcolite All Protek | TruCare Advanced | Birla / JK | 5,600 + 6,000 |
+| Royale (any) | TruCare Advanced | Birla / JK is enough | 5,600 + 6,000 |
+
+**Quantities for 4,100 sq ft:** primer 40 L = 2 × 20 L. Putty 400 kg for 2 coats = 10 bags of 40 kg.
+
+**The brand does not need to match the paint.** Any acrylic interior primer and any white-cement putty work under Tractor, Apcolite or Royale. What changes with the paint is the sanding quality, not the putty. Do not let a dealer sell you a "Royale primer".
+
+**Honest note on acrylic putty:** it is sold in 20 kg packs, so the same 400 kg is 20 packs at ~1,650 = 33,000, three times white cement putty. It is smoother and worth it on a premium finish, not on a rental.
 
 **Morning Glory (0765)** is an off-white: hex **#F1ECE2**, a warm cream, LRV 84. It is not the blue flower. As a whole-flat shade it is a good neutral, slightly warmer than white and more forgiving of dust. Good for a rental and good for living in.
 
