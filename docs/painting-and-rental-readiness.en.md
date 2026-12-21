@@ -404,6 +404,49 @@ The handwritten note from the second painter breaks the job down as:
 
 **Tie it to the putty tests.** If the tests say **1 lapi coat**, 65,000 is 10–15 k high — counter at **52–55 k**. If they say **2**, 65,000 is the number to beat; ask 62 k with branded putty and settle at 65 k if he writes the scope. Do not pay for the second coat before the torch test shows you need it.
 
+### The 1 lakh+ quote: is there a catch?
+
+The same flat cannot cost 65 k and 1 lakh+ for "the same" job. Something in the scope differs. The catches, most to least common:
+
+| Catch | What changes | ₹ |
+|---|---|---|
+| **Full re-putty** instead of 2 lapi coats | Scraping, 2 primer coats, 2 levelling coats | +25,000–40,000 |
+| **Acrylic putty** instead of white cement | 20 kg packs at ~1,650 × 20 | +20,000–25,000 |
+| **Sealer + 2 primer coats** | The official sequence for bare plaster | +9,000–12,000 |
+| **3–4 coats**, not 2 | Extra paint and labour | +6,000–8,000 |
+| **Doors, windows, grills in enamel** | Not emulsion work at all | +8,000–15,000 |
+| **GST 18% added**, not included | 65,000 → **76,700** | +11,700 |
+| **Bigger area**: 4,400 + balcony, or built-up 2,360 | Real at 4,400; padded at built-up | +5–40% |
+| Scaffolding, furniture moving, transport | Real, but small | +2,000–5,000 |
+
+What would make 1 lakh+ fair: **full re-putty + 2 primer + sealer + Royale + doors enamel + GST**. What would make it padding: it describes the same job as the 65 k quote and the extra 35 k has no line.
+
+### Which one is true? None as spoken. Fill this page with each painter.
+
+| Line | Painter A (65 k) | Painter B (75 k) | Painter C (1 lakh+) |
+|---|---|---|---|
+| Sq ft and which surfaces | | | |
+| Lapi coats | | | |
+| Putty: brand, bags | | | |
+| Primer coats, brand | | | |
+| Paint: range, litres, coats | | | |
+| Doors / windows enamel? | | | |
+| GST included? | | | |
+| Material or labour only | | | |
+
+On today's evidence:
+
+| Quote | Cheap? | Cheat? | Verdict |
+|---|---|---|---|
+| 65,000 Tractor | Yes | Only if the putty is spot or local | **Best value if the scope is written** |
+| 70,000 Apcolite | Fair | No | **The one to buy for a rental** |
+| 75,000 Royale | No | No | Honest, but 5–8 k for sheen a tenant will not notice |
+| 1,00,000+ Royale | No | Yes, unless it is re-putty | Ask for the break-up before believing it |
+
+**One detail in the 65 k arithmetic:** 11,000 material is almost exactly primer (2,600) + Tractor paint (7,250) + consumables (1,500). That means the putty is probably inside the 19,000 "lapi + astar" line. Ask: **"are 10 bags of Birla in the 19,000, or not?"** If yes, the 65 k is real. If no, it is spot putty and the price is 52–58 k.
+
+**The move that ends the guessing:** buy the material yourself on a dealer invoice (21,000–24,000 for 2-coat putty, primer and Tractor) and ask each for **labour only**. Labour for 2-lapi + primer + 2 coats at 4,100 sq ft is **30,000–40,000**. Total 51–64 k, your brands, no padding possible.
+
 ## 6. Can ₹40,000 be real?
 
 Yes, but only at a thin margin and only with local putty. His cost at 4,100 with trade-rate material and a low-wage crew is about **37,550** (local putty 9,750 + paint 10,300 + consumables 1,500 + labour 16,000). That leaves **2,450, a 6% margin**.
