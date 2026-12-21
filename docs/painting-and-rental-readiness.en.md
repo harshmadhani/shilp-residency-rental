@@ -710,13 +710,83 @@ KAAM KI SHART - FLAT PAINTING, ₹__________
 
 1. Area: 4,100 sq ft (dival + chhat). Toilet tiled hai, usme kuch nahi.
 2. Lapi: sirf jahan zarurat hai. Putty: Birla / JK / Asian.
-3. Primer: 1 coat Asian TruCare ya Berger. Paint: Asian Tractor, 2 coat dival par, 2 coat chhat par.
+3. Primer: 2 coat Asian TruCare (ek putty se pehle, ek baad me). Paint: Asian Apcolite Premium (ya Tractor), 2 coat dival par, 2 coat chhat par.
 4. Paint ka dealer bill mere naam par. Khaali bucket site par rakhe rahenge.
 5. Sanding, masking, furniture cover aur safai included. Fans, lights, switches, fittings, floor - sab dhakna hai.
 6. Damp / sealer / exterior alag likhit quote.
 7. 12 mahine peeling / flaking guarantee, likhit me.
 8. Payment: 5,000 shuru me, 10,000 lapi ke baad, 12,000 primer + 1 coat ke baad, 9,000 final ke baad, 4,000 3 mahine baad.
 ```
+
+## 12A. Comparing a 30k quote with a 1.10 lakh quote
+
+**First, the words.** "Lapi" is not a material; it is the act of applying putty. **One lapi = one coat of putty.** "Putty" is the bag — Birla, JK, Asian or local; white cement or acrylic. So when one painter says "1 lapi" and another says "2 putty", ask both: **how many coats, full-area or spot, which brand, how many bags?**
+
+**Why the range is not a range.** These are different jobs, not different prices for the same job:
+
+| Quote | What it usually is | ₹/sq ft |
+|---|---|---|
+| 30,000 | Spot putty, 1 primer, 1–2 coats Tractor, local material, maybe no ceilings | 7.3 |
+| 45,000 | 1 lapi, 1 primer, 2 coats Tractor | 11.0 |
+| 55,000 | 1 lapi, 2 primer, 2 coats Tractor/Apcolite | 13.4 |
+| 65,000 | 2 lapi, 1 primer, 2 coats Tractor | 15.9 |
+| 75,000 | 2 lapi, 2 primer, 2 coats Apcolite/Royale | 18.3 |
+| 85,000 | 2 lapi, 2 primer, 2 coats Royale, white cement | 20.7 |
+| 1,10,000 | Full re-putty, acrylic, sealer, 2 primer, Royale, service | 26.8 |
+| 1,39,000 | Asian Paints Royale Luxury, full service | 33.9 |
+
+**The only fair comparison is a common scope.** Send this to every painter, word for word:
+
+> **English:** Quote for **4,100 sq ft walls + ceilings** (toilets tiled, excluded). **2 coats Birla/JK white cement putty, full area. 2 coats Asian TruCare primer. 2 coats Apcolite Premium Emulsion, one shade.** Material + labour, sanding, masking, cleaning included. Doors/windows enamel, damp and sealer quoted separately. GST included? Dealer invoice in my name. 12-month written guarantee. Send **three prices for the same scope: Tractor, Apcolite, Royale.**
+
+> **Hindi:** Namaste. Flat painting ka quote chahiye. **Area 4,100 sq ft (dival + chhat), toilet tiled hai.** Scope: **2 coat putty (Birla/JK white cement, poora area), 2 coat primer (Asian TruCare), 2 coat Apcolite Premium Emulsion, ek shade.** Material + labour, sanding, masking, safai included. Doors/windows enamel, damp, sealer alag likhna. GST included hai ya nahi. Dealer bill mere naam par. 12 mahine guarantee. **Teen rate bhejna: Tractor, Apcolite, Royale — same scope.**
+
+### The 20 questions, and what a good answer looks like
+
+| # | Ask | Why | Good answer |
+|---|---|---|---|
+| 1 | Kitna sq ft, dival + chhat? | Built-up 2,360 is a low-rate trick | **4,100**, walls + ceilings |
+| 2 | Toilet, balcony, wash included? | Tiled toilets should be zero | Toilets excluded, balcony stated |
+| 3 | Lapi kitne coat? | 1 vs 2 is 10–15 k | **1 or 2**, stated |
+| 4 | Full area or only where needed? | Spot putty is not lapi | **Full area** if lapi |
+| 5 | Putty kaunsi, white cement or acrylic? | Acrylic is 3× the price | **Birla/JK white cement** for rental |
+| 6 | Kitne bags / kg? | 10 × 40 kg is 2 coats | **10 bags** (400 kg) |
+| 7 | Putty material included? | The 65 k catch | **Yes, with invoice** |
+| 8 | Primer kitne coat? | Official sequence has 2 | **2** (before and after putty) |
+| 9 | Primer kaunsi, kitne litre? | Local primer fails early | **TruCare, 40–60 L** |
+| 10 | Paint kaunsi line? | Tractor vs Royale is 10 k | **Exact name** |
+| 11 | Kitne litre / bucket? | 4 L packs cost more per litre | **3 × 20 L** for 60 L |
+| 12 | Kitne coat dival/chhat? | "2–3" is vague | **2 each**, 3rd only if needed |
+| 13 | Ek shade? Tinting included? | Multiple shades add cost | **One shade**, tinting free |
+| 14 | Paint material included? | Material vs labour-only | **Included**, at trade rate |
+| 15 | Sanding, masking, cover, safai? | Often extra | **Included** |
+| 16 | Furniture moving, scaffolding? | Ceilings need height | **Included** |
+| 17 | Doors/windows enamel? | Different work | **Separate written price** |
+| 18 | Damp/sealer? | Cannot quote before test | **Separate, after test** |
+| 19 | GST included? | 18% is 11–20 k | **Written: included or extra** |
+| 20 | Invoice, guarantee, payment? | The real test | **My name, 12 months, ≤25% advance** |
+
+### Score each quote out of 100
+
+| Criterion | Points | How to score |
+|---|---|---|
+| Scope exact (4,100, walls + ceilings, coats) | 20 | 20 exact, 10 vague, 0 built-up |
+| Putty brand + type + bags + coats | 20 | 20 all four, 10 partial, 0 "local" |
+| Primer + paint line + litres + coats | 20 | 20 all, 10 partial, 0 vague |
+| Price vs the fair band for that scope | 20 | 20 within 10%, 10 within 20%, 0 beyond |
+| Warranty + payment + invoice + behaviour | 20 | 20 all four, 10 three, 0 refuses |
+
+**80–100:** take it. **60–79:** negotiate the missing lines. **Below 60:** walk, whatever the price.
+
+### How to know which one is best for this flat
+
+1. **Run the tests first** (§3): tape, scratch, water, torch, damp. They set the scope, not the painter.
+2. **Match the scope:** under 25% tape failure → **1 lapi**; 25–50% → **2 lapi**; over 50% or bare/patchy plaster → **full re-putty**.
+3. **Pick the lowest quote that matches that scope** with branded material, a dealer invoice and a written guarantee.
+4. **Use the 20% rule:** a quote more than 20% below the fair band is missing a coat or using local material; more than 20% above is a bigger scope (acrylic, sealer, Royale, service) or padding.
+5. **Never compare a 30 k spot-putty quote with a 1.10 lakh full-re-putty quote.** Compare the same scope.
+
+**For this flat:** the likely best is **2 lapi + Apcolite at 70,000–78,000**. The 30 k is too thin for 4,100 sq ft; the 1.10 lakh is Royale + acrylic + sealer, which a rental does not need. If the tests say 1 lapi, **52,000–58,000**; if they say full re-putty, **76,800**.
 
 ## 13. Where he can cheat, and how you catch it
 
