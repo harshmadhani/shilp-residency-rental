@@ -94,6 +94,7 @@ If he answers "bhai badhu included hai", ask for it in writing with the brand an
 | Tractor + primer, no lapi | 37,000–45,000 | 41,000 | Putty sound |
 | 1 lapi coat | 49,000–60,000 | 54,500 | Few walls fail the tape/water test |
 | 2 lapi coats | 61,000–73,000 | 67,000 | Most walls fail, or you want a smooth finish |
-| Full re-putty + Apcolite | 98,400 | 98,400 | Bare or patchy plaster |
+| Full re-putty + Apcolite, white cement | 75,000–78,000 | 76,800 | Bare or patchy plaster |
+| Full re-putty + acrylic + sealer | 96,000–1,00,000 | 98,000 | Premium finish; not for a rental |
 
 Add **6,000–8,000** for a sealer if the powder does not stop after wiping. Add **10,000–25,000** if the damp test fails, and fix the water before anything else.

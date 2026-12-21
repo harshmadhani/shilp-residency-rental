@@ -7,7 +7,7 @@
 ```mermaid
 flowchart LR
     F["Fit-out<br/>1,43,644"] --> R["Ready to let"]
-    P["Painting<br/>40,000 to 1,05,600"] --> R
+    P["Painting<br/>40,000 to 1,39,600"] --> R
     D["Readiness<br/>12,700"] --> R
     R --> A["All-in<br/>1,96,344 to 2,95,944"]
 ```
@@ -62,7 +62,7 @@ flowchart TD
     SE --> TS
     TS -->|Yes| P1["Primer + 2 coats Tractor<br/>37-45k"]
     TS -->|Few walls fail| P2["Spot putty + 1 lapi<br/>49-60k"]
-    TS -->|Most walls fail| P3["Full re-putty, option B<br/>98k"]
+    TS -->|Most walls fail| P3["Full re-putty<br/>76,800 white cement<br/>98,000 acrylic + sealer"]
 ```
 
 ## 5. Order of work

@@ -134,6 +134,8 @@ Within the Tractor family: base matt ₹2,300–2,600 per 20 L · **Shyne (sheen
 
 **Asian Paints' own calculator, 22 Dec, scaled to 4,100 sq ft:** Tractor **1,09,210** · Apcolite Advanced 1,27,637 · Royale Luxury 1,39,379 · Royale Glitz 1,47,406. That is 2 primer coats + 2 coats acrylic putty + 2 top coats, full service with a warranty, at retail prices — the ceiling. A local painter doing the same job is 40–50% less because he has no service overhead and buys at trade price. At the 65 k scope (2 lapi, 1 primer, white cement putty) the company is not expensive: **the scope is bigger**, which is why it lands at 1.09 lakh.
 
+**Full re-putty, if the tests force it:** white cement + Tractor **71,500** · white cement + Apcolite **76,800** · acrylic + sealer + Apcolite **98,000** · acrylic + sealer + Royale Luxury **1,05,500**. Colour adders: **0** for all off-white Morning Glory, **+2,000** for one accent wall, **+5,000** for one colour per room. Do not default to it: it is a finish upgrade, not a rental necessity.
+
 ## 7. Letting readiness
 
 ### Deep clean

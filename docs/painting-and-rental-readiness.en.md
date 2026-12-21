@@ -12,8 +12,9 @@ This is the only painting document you need to read. `budget-picks.en.md`, `pain
 | How much wall to paint | **4,100 sq ft** (walls + ceilings, dry areas). Toilets are tiled and excluded |
 | Paint spec | **Spot putty where needed + primer + 2 coats Tractor emulsion**, one ivory shade. At a 35–40 k rent, **Apcolite on walls** instead (material delta only ~5,000) |
 | Lapi | **1 coat is standard over sound putty; 2 if the tape/water tests fail widely.** Likely needed in this flat |
+| Full re-putty | **Only if over 50% of walls fail the tape test, or plaster is bare/patchy.** Standard package **76,800**; not a rental default. See §5A |
 | Sealer | Only if the palm test still powders after wiping: **+6,000–8,000** |
-| Budget for painting | **49,000–60,000** with 1 lapi · **61,000–73,000** with 2 · 37,000–45,000 only if the tests pass |
+| Budget for painting | **49,000–60,000** with 1 lapi · **61,000–73,000** with 2 · **75,000–78,000** full re-putty + Apcolite · 37,000–45,000 only if the tests pass |
 | Readiness | **12,700** |
 | Fit-out already done | **1,43,644** |
 | All-in, likely | **2,21,344** (65 k Tractor) · **2,26,344** (70 k Apcolite) |
@@ -51,7 +52,8 @@ All at 4,100 sq ft, material and labour, Ahmedabad:
 | Tractor + primer, no lapi | **37,000–45,000** | 41,000 | Putty is sound |
 | 1 lapi coat | **49,000–60,000** | 54,500 | Tape/scratch/water fail on a few walls |
 | 2 lapi coats | **61,000–73,000** | 67,000 | Most walls fail, or you want a smooth finish |
-| Full re-putty + Apcolite | **98,400** | 98,400 | Bare or patchy plaster |
+| Full re-putty + Apcolite, white cement putty | **75,000–78,000** | 76,800 | Bare or patchy plaster |
+| Full re-putty + acrylic putty + sealer | **96,000–1,00,000** | 98,000 | Premium finish; not needed for a rental |
 
 Add **6,000–8,000** for a wall sealer if the powder does not stop after wiping.
 
@@ -274,7 +276,7 @@ Wipe pre-check: bedroom ___  balcony ___  kitchen ___
 - Everything passes → primer + 2 coats Tractor. No lapi. **37,000–45,000**
 - Only #1 fails → same + sealer. **+6,000–8,000**
 - #2/#3/#5 fail on a few walls → spot putty + 1 lapi. **49,000–60,000**
-- They fail on most walls → full re-putty. **98,400**
+- They fail on most walls → full re-putty. **75,000–78,000** with white cement + Apcolite
 - #6/#7 fails → fix the water first. Nothing else matters.
 
 ## 4. Putty, lapi, astar, primer
@@ -298,7 +300,7 @@ Putty is the masala, lapi is the cooking. You buy putty to do lapi.
 | **Sound existing putty** (your case) | fix damp → sand + spot putty → primer → 2 coats paint |
 | **Bare plaster, or scraped back** (option B) | **primer 1 coat → putty/lapi 2 coats → sand → primer 1 coat → 2 coats paint** |
 
-That second row is Asian Paints' own sequence on the Tractor page: 1 coat primer, 2 coats putty, 1 coat primer, 2 coats Tractor. The first primer seals the bare plaster so the putty is not sucked dry, and it is the one stage people skip when they re-putty. Budget **+7,000–9,000** for it if you go the full-putty route (the 98,400 range assumes one primer).
+That second row is Asian Paints' own sequence on the Tractor page: 1 coat primer, 2 coats putty, 1 coat primer, 2 coats Tractor. The first primer seals the bare plaster so the putty is not sucked dry, and it is the one stage people skip when they re-putty. Budget **+7,000–9,000** for it if you go the full-putty route; the **76,800 Standard package already includes both primer coats**.
 
 **Lapi always sits in the putty slot** — after the first primer if there is one, and before the final primer. Never over the primer that goes under the paint.
 
@@ -477,7 +479,7 @@ Two quirks: Tractor needs **48.1 L** of top coat against **38.5 L** for the prem
 
 So the gap is three things, not one: **putty type and coats (~28,000), service (~9,000), retail pricing (~7,000)**. Asian Paints is not cheating. It is a full-service, warranted job at retail prices.
 
-**Cross-check against this doc's own numbers:** full re-putty is 98,400 (white cement, Tractor). Asian Paints is that same job with acrylic putty (+9,000) and a second primer (+2,000) = 1,09,400. The company is not expensive for the scope. **The scope is just bigger than lapi.**
+**Cross-check against this doc's own numbers:** local full re-putty + Tractor is **71,500** (white cement, 2 primers). Asian Paints' Tractor at 1,09,210 is **+37,710**: acrylic putty (+9,000), retail vs trade (+7,000), company service and warranty (+9,000), higher labour and overhead (+12,700). The company is not cheating; the scope and the service are bigger. **The scope is just bigger than lapi.**
 
 #### Which one is true?
 
@@ -500,6 +502,103 @@ So the gap is three things, not one: **putty type and coats (~28,000), service (
 | Full re-putty + 2 primers + 2 coats + doors/windows enamel | 50,000–62,000 |
 
 If his labour-only number is 70,000+ for the same surfaces, the difference is margin, not work. Also ask whether his putty is acrylic (about 192 kg) or white cement (about 400 kg): that alone is 10 k.
+
+## 5A. Full re-putty on the whole flat: should you, and every cost
+
+### The decision
+
+**No, not by default.** Full re-putty is a finish upgrade, not a rental necessity. At ₹35–40 k rent the tenant pays for clean and neutral, not for a mirror-flat wall. Let the tape and water tests decide.
+
+| Test result | Scope | Why |
+|---|---|---|
+| Tape lifts on **under 25%** of walls, putty sound | **1 lapi coat** | Cheapest, hides minor texture |
+| Tape lifts on **25–50%**, a few hairline cracks | **2 lapi coats** | Smooth enough |
+| Tape lifts on **over 50%**, bare or patchy plaster, waves over 3 mm | **Full re-putty** | Lapi cannot bridge it |
+| Damp, peeling, hollow plaster in patches | **Fix damp, re-putty those walls only** + lapi elsewhere | Painting over damp fails |
+| You plan to move in, or keep the flat 10+ years | **Full re-putty** | You will see the walls every day |
+
+**The money case:** full re-putty with white cement + Apcolite is **75,000–78,000**, only **8,000–10,000 more** than 2 lapi. The expensive jump is **acrylic putty + sealer** (96,000–1,00,000), not the re-putty itself. So if the tests say re-putty, do it with white cement. Do not let anyone upgrade you to acrylic for a rental.
+
+### The four packages, 4,100 sq ft
+
+| Package | Putty | Primer | Paint | Sealer | All-in |
+|---|---|---|---|---|---|
+| **Economy** | White cement 400 kg | 2 coats | Tractor Emulsion | No | **70,000–73,000** |
+| **Standard** | White cement 400 kg | 2 coats | Apcolite Premium | No | **75,000–78,000** |
+| **Premium** | Acrylic 192 kg | 2 coats | Apcolite Premium | Yes | **96,000–1,00,000** |
+| **Luxury** | Acrylic 192 kg | 2 coats | Royale Luxury | Yes | **1,03,000–1,08,000** |
+| **Asian Paints** | Acrylic | 2 coats | Tractor to Glitz | Included | **1,09,210–1,47,406** |
+
+All include labour, sanding, masking, consumables and a 5% site contingency. GST extra if the painter is not registered.
+
+**What is inside the 76,800 Standard package:**
+
+| Line | ₹ |
+|---|---|
+| Labour: 2 putty + 2 primer + 2 paint + sanding | 45,000 |
+| White cement putty, 10 × 40 kg | 10,000 |
+| Primer, 60 L | 3,600 |
+| Apcolite Premium, 60 L | 12,000 |
+| Consumables, masking, cleaning | 2,500 |
+| Contingency 5% | 3,700 |
+| **Total** | **76,800** |
+
+### Colour combinations: what each adds
+
+| Scheme | Extra | Best for |
+|---|---|---|
+| **All walls + ceilings Morning Glory 0765** | **0** | The rental default. One shade, one leftover can, easy touch-up |
+| Walls Morning Glory, ceilings pure white | 0–500 | Slightly brighter rooms, same money |
+| **One accent wall** (living room) | +1,500–2,500 | A little character without dating the flat |
+| Two accent walls (living + master) | +2,500–4,000 | More personality, more leftover paint |
+| One colour per room (6 colours) | +4,000–7,000 | Only if you move in; harder to touch up |
+| Deep or dark shades | +4,000–8,000 | Needs a third coat; shows dust and patches |
+| Texture / Royale Play feature wall | +6,000–12,000 | Not for a rental |
+
+**The rental colour rule:** one off-white everywhere, pure white ceilings, at most **one** accent wall in a warm neutral. Morning Glory 0765 is warm, LRV 84, and does not look yellow under Ahmedabad light. Use an accent from the same family (Safari Beige, Cappuccino, Powder Blue) so a future repaint covers it in one coat.
+
+### Full matrix: package × colour scheme
+
+| Package | All off-white | White ceiling | 1 accent | 2 accents | Per-room | Deep |
+|---|---|---|---|---|---|---|
+| **Economy (Tractor)** | 71,500 | 71,750 | 73,500 | 75,000 | 76,500 | 77,500 |
+| **Standard (Apcolite)** | 76,500 | 76,750 | 78,500 | 80,000 | 81,500 | 82,500 |
+| **Premium (Acrylic + sealer + Apcolite)** | 98,000 | 98,250 | 1,00,000 | 1,01,500 | 1,03,000 | 1,04,000 |
+| **Luxury (Acrylic + sealer + Royale Luxury)** | 1,05,500 | 1,05,750 | 1,07,500 | 1,09,000 | 1,10,500 | 1,11,500 |
+| **Asian Paints Tractor** | 1,09,210 | 1,09,460 | 1,11,210 | 1,12,710 | 1,14,210 | 1,15,210 |
+| **Asian Paints Royale Luxury** | 1,39,379 | 1,39,629 | 1,41,379 | 1,42,879 | 1,44,379 | 1,45,379 |
+
+### Every circumstance that changes the number
+
+| Circumstance | ₹ |
+|---|---|
+| Acrylic putty instead of white cement | +6,500–9,000 |
+| Sealer, if the wall still powders | +6,000–8,000 |
+| Second primer coat, if the quote has only one | +1,800–2,000 |
+| Doors + windows in enamel | +8,000–15,000 |
+| GST 18%, if not included | +18% |
+| Damp repair | +10,000–25,000 |
+| Furniture moving / scaffolding | +2,000–5,000 |
+| Asian Paints full service | 1.09–1.47 lakh |
+
+### Full re-putty vs lapi: the honest comparison
+
+| Scope | All-in | Extra over 1 lapi | Days |
+|---|---|---|---|
+| 1 lapi + Tractor | 52,000–58,000 | — | 4–5 |
+| 2 lapi + Tractor | 62,000–68,000 | +10,000 | 6–7 |
+| Full re-putty + Tractor | 70,000–73,000 | +15,000 | 8–10 |
+| **Full re-putty + Apcolite** | **75,000–78,000** | **+20,000** | 8–10 |
+| Full re-putty + acrylic + sealer + Apcolite | 96,000–1,00,000 | +42,000 | 10–12 |
+| Asian Paints Tractor | 1,09,210 | +54,000 | 7–10 |
+
+**What the extra 20,000 over 1 lapi buys:** a flatter wall, better adhesion, and a finish that lasts 6–8 years instead of 3–4. **What the extra 42,000 buys:** acrylic putty and sealer — smoother and more water-resistant, but a tenant will not notice. **What the extra 54,000 buys:** a company crew and a warranty, not a better wall.
+
+### Recommendation
+
+**Do not do full re-putty unless the tests force it.** The likely correct scope is **1–2 lapi + Apcolite** at **62,000–78,000** depending on coats. If the tests say re-putty, take **Standard (white cement + Apcolite) at 76,000**: all walls Morning Glory, white ceilings, no accent wall. That is the best wall per rupee for a rental.
+
+**Do full re-putty only if** you are moving in, the flat is vacant and you want it done once, or more than half the walls fail the tape test. Even then, skip acrylic putty and sealer unless the wall still powders after wiping.
 
 ## 6. Can ₹40,000 be real?
 
@@ -567,7 +666,10 @@ Fit-out **1,43,644** + readiness **12,700** + painting:
 | **1,00,000+: 21 Dec Royale quote, if accepted** | 1,00,000 | **2,56,344** |
 | **Asian Paints company, Tractor at 4,100** | 1,09,210 | **2,65,554** |
 | Asian Paints company, Royale Luxury at 4,100 | 1,39,379 | **2,95,723** |
-| Full re-putty | 1,05,600 | **2,61,944** |
+| Full re-putty + Tractor (Economy) | 71,500 | **2,27,844** |
+| **Full re-putty + Apcolite (Standard)** | **76,800** | **2,33,144** |
+| Full re-putty + acrylic + sealer + Apcolite (Premium) | 98,000 | **2,54,344** |
+| Full re-putty + acrylic + sealer + Royale Luxury | 1,05,500 | **2,61,844** |
 | Worst: re-putty + damp + tap + corners | 1,39,600 | **2,95,944** |
 
 At ₹31,000 rent, the **65,000 Tractor** case is about **7.1 months** of rent before the first cheque; **75,000 Royale** is 7.5 months. (All-in ÷ 31,000.)
