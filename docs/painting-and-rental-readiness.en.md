@@ -18,7 +18,7 @@ This is the only painting document you need to read. `budget-picks.en.md`, `pain
 | Fit-out already done | **1,43,644** |
 | All-in, likely | **2,21,344** (65 k Tractor) · **2,26,344** (70 k Apcolite) |
 
-**21 Dec quotes:** a second painter quoted **65,000 for Tractor** (2-coat putty, 1 primer, 2–3 paint) and **75,000 for Royale**. Both sit inside the 2-lapi band — fair for the scope. A third quoted **1 lakh+ for the same Royale scope**; that is full re-putty money or padding, not the same job. See §5.
+**21 Dec quotes:** a second painter quoted **65,000 for Tractor** (2-coat putty, 1 primer, 2–3 paint) and **75,000 for Royale**. Both sit inside the 2-lapi band — fair for the scope. A third quoted **1 lakh+ for the same Royale scope**; that is full re-putty money or padding, not the same job. **22 Dec:** Asian Paints' own calculator, scaled to 4,100, quotes **1,09,210 Tractor to 1,47,406 Glitz**, full service with 2 primer coats and acrylic putty. That is the ceiling, not the market. See §5.
 
 ## 1. The area
 
@@ -447,6 +447,60 @@ On today's evidence:
 
 **The move that ends the guessing:** buy the material yourself on a dealer invoice (21,000–24,000 for 2-coat putty, primer and Tractor) and ask each for **labour only**. Labour for 2-lapi + primer + 2 coats at 4,100 sq ft is **30,000–40,000**. Total 51–64 k, your brands, no padding possible.
 
+### The Asian Paints official calculator (22 Dec PDF)
+
+The online tool was run at **1,100 sq ft carpet**, so it quoted **3,850 sq ft** (1,100 × 3.5), not your 4,100. It also cannot leave out the tiled toilets. Scale every line by **4,100 ÷ 3,850 = 1.065**:
+
+| Product | At 3,850 | ₹/sq ft | **At 4,100** |
+|---|---|---|---|
+| Tractor Emulsion | 1,02,551 | 26.64 | **1,09,210** |
+| Apcolite Advanced Premium | 1,19,854 | 31.13 | **1,27,637** |
+| Royale Luxury | 1,30,880 | 33.99 | **1,39,379** |
+| Royale Glitz | 1,38,417 | 35.95 | **1,47,406** |
+
+Every line is **2 coats primer + 2 coats acrylic putty (192.5 kg) + 2 coats top coat**, full service: supervision, masking, mechanised sanding, post-paint cleaning, 1-year service warranty on the Platinum plan. It is an online estimate with test contact details and a "final price may vary" footer, not a site quotation.
+
+Two quirks: Tractor needs **48.1 L** of top coat against **38.5 L** for the premium lines, so the cheap paint saves less than you would expect; and the Apcolite line was given **77 L of Damp Sheath** (a damp-wall primer) where Royale got **44 L of Royale Wall Base Coat**. That is the calculator's default, not an assessment of your walls.
+
+**Why 3,850 and not 4,100:** the tool uses carpet × 3.5. It under-counted the carpet (1,100 vs 1,250) but also painted the toilets. The errors nearly cancel: 3,850 + 525 − 290 ≈ 4,085.
+
+#### Where the gap between 65,000 and 1,09,210 comes from
+
+| Line | ₹ |
+|---|---|
+| Painter, Tractor, 2 lapi, 1 primer, white cement putty | 65,000 |
+| Full 2-coat putty in acrylic instead of spot/local: 10 × 20 kg at 1,650 = 16,500 + 8–10 k labour | +25,000 |
+| Second primer coat (51.3 L in total) | +3,000 |
+| Retail MRP instead of contractor trade price | +7,000 |
+| Company service: supervisor, masking, mechanised sanding, cleaning, warranty | +9,000 |
+| **Asian Paints Tractor at 4,100** | **1,09,210** |
+
+So the gap is three things, not one: **putty type and coats (~28,000), service (~9,000), retail pricing (~7,000)**. Asian Paints is not cheating. It is a full-service, warranted job at retail prices.
+
+**Cross-check against this doc's own numbers:** full re-putty is 98,400 (white cement, Tractor). Asian Paints is that same job with acrylic putty (+9,000) and a second primer (+2,000) = 1,09,400. The company is not expensive for the scope. **The scope is just bigger than lapi.**
+
+#### Which one is true?
+
+| Quote | True when | Verdict |
+|---|---|---|
+| **65,000 Tractor** | Walls need lapi only | **Best value**, if branded putty is written |
+| **75,000 Royale** | Same, with Royale | 10 k for sheen. Honest, not needed |
+| **1,10,000 Royale** | Full re-putty, acrylic putty, 2 primers | **Fair only if he confirms that scope** |
+| **1,09,210–1,47,406 Asian Paints** | You want a company, warranty and no supervision | The ceiling, not the market |
+| **1 lakh+ at the 75 k scope** | — | Padding |
+
+**The putty test decides it.** If the walls only need lapi, 65,000 is the true number and everything above it is 10–80 k of over-spend. If they need full re-putty, 1,10,000 with acrylic putty is the true number, and 65–75 k becomes under-priced and risky.
+
+#### Labour-only yardsticks, for the 1.10 lakh breakdown
+
+| Scope | Fair labour at 4,100 |
+|---|---|
+| 2 lapi + primer + 2 coats | 30,000–40,000 |
+| Full re-putty + 2 primers + 2 coats | 40,000–50,000 |
+| Full re-putty + 2 primers + 2 coats + doors/windows enamel | 50,000–62,000 |
+
+If his labour-only number is 70,000+ for the same surfaces, the difference is margin, not work. Also ask whether his putty is acrylic (about 192 kg) or white cement (about 400 kg): that alone is 10 k.
+
 ## 6. Can ₹40,000 be real?
 
 Yes, but only at a thin margin and only with local putty. His cost at 4,100 with trade-rate material and a low-wage crew is about **37,550** (local putty 9,750 + paint 10,300 + consumables 1,500 + labour 16,000). That leaves **2,450, a 6% margin**.
@@ -511,6 +565,8 @@ Fit-out **1,43,644** + readiness **12,700** + painting:
 | **70,000: Apcolite Premium** | 70,000 | **2,26,344** |
 | **75,000: 21 Dec Royale quote** | 75,000 | **2,31,344** |
 | **1,00,000+: 21 Dec Royale quote, if accepted** | 1,00,000 | **2,56,344** |
+| **Asian Paints company, Tractor at 4,100** | 1,09,210 | **2,65,554** |
+| Asian Paints company, Royale Luxury at 4,100 | 1,39,379 | **2,95,723** |
 | Full re-putty | 1,05,600 | **2,61,944** |
 | Worst: re-putty + damp + tap + corners | 1,39,600 | **2,95,944** |
 

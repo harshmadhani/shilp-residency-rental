@@ -132,6 +132,8 @@ Within the Tractor family: base matt ₹2,300–2,600 per 20 L · **Shyne (sheen
 
 **Real quotes, 21 Dec 2026:** painter 2 quoted **65,000 Tractor** (2-coat putty, 1 primer, 2–3 paint) and **75,000 Royale** — labour 54,000 vs 58,000, material 11,000 vs 17,000, so fair for the scope. Painter 3 quoted **1 lakh+ for the same Royale scope** — full re-putty money or 25 k padding. Ask painter 2 for **Apcolite Premium at 70,000**; it is the rental pick.
 
+**Asian Paints' own calculator, 22 Dec, scaled to 4,100 sq ft:** Tractor **1,09,210** · Apcolite Advanced 1,27,637 · Royale Luxury 1,39,379 · Royale Glitz 1,47,406. That is 2 primer coats + 2 coats acrylic putty + 2 top coats, full service with a warranty, at retail prices — the ceiling. A local painter doing the same job is 40–50% less because he has no service overhead and buys at trade price. At the 65 k scope (2 lapi, 1 primer, white cement putty) the company is not expensive: **the scope is bigger**, which is why it lands at 1.09 lakh.
+
 ## 7. Letting readiness
 
 ### Deep clean
