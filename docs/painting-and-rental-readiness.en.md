@@ -1,7 +1,7 @@
 # Painting & Rental Readiness
 
 **Property:** Flat No. ____, C Block (3-Series), Shilp Residency, Gota, SG Highway, Ahmedabad
-**Rates:** Ahmedabad market, Dec 2026. **Updated:** 19 Dec 2026.
+**Rates:** Ahmedabad market, Dec 2026. **Updated:** 21 Dec 2026.
 
 This is the only painting document you need to read. `budget-picks.en.md`, `painting-local-words.md` and `visual-guide.en.md` are reference.
 
@@ -16,7 +16,9 @@ This is the only painting document you need to read. `budget-picks.en.md`, `pain
 | Budget for painting | **49,000–60,000** with 1 lapi · **61,000–73,000** with 2 · 37,000–45,000 only if the tests pass |
 | Readiness | **12,700** |
 | Fit-out already done | **1,43,644** |
-| All-in, likely | **2,30,344** |
+| All-in, likely | **2,21,344** (65 k Tractor) · **2,26,344** (70 k Apcolite) |
+
+**21 Dec quotes:** a second painter quoted **65,000 for Tractor** (2-coat putty, 1 primer, 2–3 paint) and **75,000 for Royale**. Both sit inside the 2-lapi band — fair for the scope. A third quoted **1 lakh+ for the same Royale scope**; that is full re-putty money or padding, not the same job. See §5.
 
 ## 1. The area
 
@@ -370,11 +372,52 @@ Rule of thumb: **sealer for powder, spot putty for holes, lapi for waviness, wat
 
 **With lapi almost certain, pick by coat count, not price:** if the tests say **1 coat**, the **32,000** is the play (confirm the lapi is full-area and primer is in). If they say **2 coats**, the **50,000** is the play. The **40,000** is only trustworthy if he writes "2 full lapi coats, walls and ceilings, branded putty" and shows the bags.
 
+### The 21 Dec quotes: 65,000 Tractor vs 75,000 Royale vs 1 lakh+ Royale
+
+The handwritten note from the second painter breaks the job down as:
+
+| Line | ₹ | What it is |
+|---|---|---|
+| Lapi + astar | 19,000 | labour for prep and primer |
+| Shyne colour labour | 35,000 | 19,000 + 35,000 = **54,000** for the Shyne option |
+| Premium colour labour | 39,000 | 19,000 + 39,000 = **58,000** for the Royale option |
+| Material on top | 11,000 / 17,000 | the 65,000 and 75,000 totals |
+
+| Quote | ₹/sq ft | Labour | Material | Verdict |
+|---|---|---|---|---|
+| **65,000 Tractor** (2-coat putty, 1 primer, 2–3 paint) | 15.85 | 54,000 | 11,000 | **Fair for the scope** — inside the 2-lapi band (61–73 k) |
+| **75,000 Royale** | 18.29 | 58,000 | 17,000 | **Fair price, wrong paint** for a rental |
+| **1,00,000+ Royale, same scope** | 24.39+ | 58,000 | 42,000+ | Only justifiable as **full re-putty**; otherwise 25 k padding |
+
+**Read the gap, not the total.** The labour gap Tractor → Royale is only **4,000** (35,000 → 39,000). The other **6,000** of the 10,000 total gap is Royale's material. That is the correct shape of a quote: the painter is not padding labour for the premium paint. The 1 lakh+ man is the one you test line by line.
+
+**The catch is material, not labour.** 11,000 material will not buy 2 full coats of branded putty (6,000–12,000), primer (3,200) and Tractor paint (7,250–8,200). So at 65,000 either the putty is local/spot, or it sits inside the 19,000 lump. Ask for the brand and the bag count, and a dealer invoice in your name.
+
+**One primer coat is one short of the official sequence** (primer → putty 2 coats → primer → paint 2). If walls are bare or scraped, add a primer coat under the putty for **3,000–4,000**. If the existing primer is sound, one coat over the putty is fine.
+
+**What to ask this painter:**
+1. Write **"2 full coats branded putty, walls + ceilings, Birla/JK"**, not "putty where required". If it is spot putty, the price is 52–58 k, not 65 k.
+2. **Paint: Apcolite Premium at 70,000** instead of Royale at 75,000. Same 100% acrylic washability you want, 5 k less, 4-year life. If he will not do Apcolite, Royale at 75 k is not a bad price — it is just more paint than a rental needs.
+3. **2 coats, third only if the first two do not cover**, at no extra. Get "2–3 coats" out of the quote.
+4. Confirm **sanding, masking, plastic cover and final cleaning** are inside.
+5. **Payment ladder:** 5,000 start · 10,000 after lapi inspected · 12,000 after primer + 1st coat · 9,000 after final + snag list · 4,000 after 3 months. Never more than 25% before lapi is on the wall.
+
+**Tie it to the putty tests.** If the tests say **1 lapi coat**, 65,000 is 10–15 k high — counter at **52–55 k**. If they say **2**, 65,000 is the number to beat; ask 62 k with branded putty and settle at 65 k if he writes the scope. Do not pay for the second coat before the torch test shows you need it.
+
 ## 6. Can ₹40,000 be real?
 
-Yes, but only at a thin margin. His cost at 4,100 with trade-rate material and a low-wage crew is about **37,550** (local putty 9,750 + paint 10,300 + consumables 1,500 + labour 16,000). That leaves **2,450, a 6% margin**.
+Yes, but only at a thin margin and only with local putty. His cost at 4,100 with trade-rate material and a low-wage crew is about **37,550** (local putty 9,750 + paint 10,300 + consumables 1,500 + labour 16,000). That leaves **2,450, a 6% margin**.
 
-Branded putty instead of local adds **5,850**, which he cannot carry at 40,000. That is why the counter is 46,000, not 40,000.
+Branded putty instead of local adds **5,850**, which he cannot carry at 40,000. That is why the 46,000 counter was made — and why the 21 Dec painter, quoting **65,000 with 2-coat putty**, is the more honest number for that scope. The 40 k quote is not a scam; it is a different, thinner job.
+
+| Option | Realistic all-in | What you get |
+|---|---|---|
+| 40,000 | 40,000 | 2 lapi, local putty, thin labour margin — only if he writes it and shows the bags |
+| **46,000** | 46,000 | 2 lapi with branded putty at a tight margin — rare, ask and see |
+| **52,000–58,000** | 52–58 k | **1 lapi coat**, branded putty, primer, 2 coats Tractor |
+| **62,000–68,000** | 62–68 k | **2 lapi coats**, branded putty, primer, 2 coats Tractor — the 21 Dec 65 k quote is here |
+| **68,000–72,000** | 68–72 k | Same with Apcolite Premium on walls — the rental pick |
+| 75,000 | 75,000 | Same with Royale — overkill, but a fair price |
 
 Three real risks, not a scam:
 
@@ -421,11 +464,14 @@ Fit-out **1,43,644** + readiness **12,700** + painting:
 | 32,000 if it holds | 32,000 | **1,88,344** |
 | 40,000 as stated | 40,000 | **1,96,344** |
 | 50,000 | 50,000 | **2,06,344** |
-| Likely: A+ + sealer | 74,000 | **2,30,344** |
+| **65,000: 21 Dec Tractor quote, 2-coat putty** | 65,000 | **2,21,344** |
+| **70,000: Apcolite Premium** | 70,000 | **2,26,344** |
+| **75,000: 21 Dec Royale quote** | 75,000 | **2,31,344** |
+| **1,00,000+: 21 Dec Royale quote, if accepted** | 1,00,000 | **2,56,344** |
 | Full re-putty | 1,05,600 | **2,61,944** |
 | Worst: re-putty + damp + tap + corners | 1,39,600 | **2,95,944** |
 
-At ₹31,000 rent, the likely case is about **7.4 months** of rent before the first cheque.
+At ₹31,000 rent, the **65,000 Tractor** case is about **7.1 months** of rent before the first cheque; **75,000 Royale** is 7.5 months. (All-in ÷ 31,000.)
 
 ## 10. Do and don't
 

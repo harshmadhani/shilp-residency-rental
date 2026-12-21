@@ -130,6 +130,8 @@ Within the Tractor family: base matt ₹2,300–2,600 per 20 L · **Shyne (sheen
 
 **Primer and putty do not need to match the paint brand.** For 4,100 sq ft: primer 40 L = 2 × 20 L (TruCare Economy 1,591 each), putty 400 kg for 2 coats = 10 × 40 kg bags (Birla / JK, 1,200 each). Acrylic putty is 3× the price and only worth it on a premium finish.
 
+**Real quotes, 21 Dec 2026:** painter 2 quoted **65,000 Tractor** (2-coat putty, 1 primer, 2–3 paint) and **75,000 Royale** — labour 54,000 vs 58,000, material 11,000 vs 17,000, so fair for the scope. Painter 3 quoted **1 lakh+ for the same Royale scope** — full re-putty money or 25 k padding. Ask painter 2 for **Apcolite Premium at 70,000**; it is the rental pick.
+
 ## 7. Letting readiness
 
 ### Deep clean
