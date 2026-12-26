@@ -525,7 +525,7 @@ If his labour-only number is 70,000+ for the same surfaces, the difference is ma
 - Big undulations (over 3-5 mm) or uneven masonry
 - Electrical cut-outs and switch boxes (that is the electrician)
 
-The video of the flat shows mostly sound walls with a few local defects: a **vertical hairline at the wall-column junction**, a **chipped plaster hole near the beam** (needs plaster first, not putty), **two open switch boxes with wires**, and scuff marks. Those are patchable, but a junction crack often reopens if only filled; it needs tape or a proper crack repair, and a recurring or widening crack needs a civil check. **Get the excluded plaster/electrical items listed separately with a mason/electrician price.** Do not let the painter bury them under putty and then charge again when they return. The **ceilings are visibly wavy** in three rooms (§ Video check) — cosmetic, accepted, not a levelling extra.
+The video of the flat shows mostly sound walls with a few local items: **two open switch boxes with wires** (electrician's — plates go on after paint), grey scuffs, and **two short vertical hairlines on the wall behind the wooden chair**. Near the beam is a **chipped opening that the owner has confirmed is the AC pipe chase** (route from another room through the hall to outside) — a provision, not a defect; it gets filled like plaster before putty. The **ceilings are visibly wavy** in three rooms (§ Video check) — cosmetic, accepted, not a levelling extra. **Dry-palm rubbing gives white powder on the walls**, so the old coat is chalky: full sanding and a primer under the putty are now mandatory (§ Dry-palm white powder).
 
 **What to tell him:** "I accept that plaster problems are separate. List each one you will not fix, with the repair needed and who does it. Then quote the painting scope on 4,100 sq ft, with 2 putty coats, 2 primer coats, 2 paint coats, and send me the same scope in Apcolite and Royale."
 
@@ -591,7 +591,15 @@ If he says "plastic paint" and cannot name the bucket, treat it as **not quoted*
 | Bedroom ceiling: 2–3 long parallel trowel ridges near the window | 64.5 s | Old putty/plaster ridges — sanding softens, putty will not level |
 | Living/dining ceiling around the fan: shallow hollows in daylight | 91.5–93.5 s | Same — shows under grazing window light |
 | Walls: flat and sound, no damp patches, no all-over waviness | most frames | **Fine** |
-| Corner near beam: chipped plaster hole, two open switch boxes, grey scuffs, vertical hairline at wall-column junction | 28.5–31.5 s | Patchable: the deep hole needs plaster first, **not putty**; boxes are electrician's; crack tape per above |
+| Corner near beam: **AC pipe chase** (owner-confirmed: route from another room through hall to outside), two open switch boxes, grey scuffs | 28.5–31.5 s | Chase is a **provision, not a defect**: fill with cement/POP before putty, ~₹1,000–2,500 spot work; boxes are electrician's |
+| Wall behind the wooden chair with the leaning white strip: two short vertical hairlines (~10 cm), one crossing a horizontal scuff | 25.5 s | **The only tape candidates** — tape if they are cracks on site |
+| Column edge beside the open switch box, below the AC chase | 29.4–30.5 s | The line runs along the chase/column edge — **not a tape candidate** unless a separate crack is visible on site |
+
+**Which hairline needs tape:** only the **wall behind the wooden chair with the leaning white strip (25.5 s)**. There are two short vertical hairlines about 10 cm long: one at mid-wall crossing a horizontal scuff line, one lower near the chair-back level. If they are real cracks on site (not pen marks), fill and tape them — ₹100–300 of fiberglass mesh tape, part of ordinary putty work. The line at the **column beside the open switch box (30.5 s)** is the chase/column edge under the AC opening, not a separate crack; once the chase is filled it disappears. Tape nothing else unless you see a crack on the flat wall.
+
+![Two hairline candidates behind the wooden chair, 25.5 s](../assets/inspection-25s-hairlines.jpg)
+
+**The AC chase is not plaster damage.** It is an open groove/opening left for future AC piping. If no AC is being installed now: fill it with cement mortar/POP (a mason or the painter's patch work, ~₹1,000–2,500), level it with putty and paint. A future AC installer re-cuts the groove or runs surface trunking. If pipes/conduit are already inside, fill over them but keep the pipe ends accessible and photograph the route before filling. Mention it in the handover so no one mistakes it for a crack later.
 
 **What the waves are:** slab/plaster unevenness or old builder putty trowel marks. Putty is a 1–2 mm skim: it follows a wave, it does not remove it. Matt ceiling under a fan hides most; daylight from the big windows shows it. His 2 putty coats + sanding may soften the fine ridges only.
 
@@ -620,11 +628,26 @@ Compare with the official sequence (Asian Paints Tractor page): **primer → 2 p
 | Primer after putty | Yes | Exact product and litres: ~32 L per coat |
 | Paint | "coats of paint" | Confirm **2 coats**, 55–63 L, exact bucket and SKU |
 
-**Is the missing first primer fatal?** Only if the old paint is chalky distemper or the walls are bare/scraped — putty over that peels. **Wet-palm test:** rub a wet palm on the wall; white powder on the hand = chalky → sand/remove and prime before putty. Sound old emulsion sanded matte → putty usually holds with one primer after, but then the 12-month guarantee must say "no peeling" and the price should reflect one less coat (₹3–4 k). The 75 k was scored fair with 2 primers, so ask him to include the first one.
+**Is the missing first primer fatal? Yes, now that the dry-palm test shows white powder.** A dry palm rubbing off white powder means the old coat is chalky (distemper or failed emulsion). Putty over a chalky coat is unreliable, and one primer after putty will not save it. The first primer is mandatory, and the old powder coat must be sanded off first (§ Dry-palm white powder). A primer before putty costs ~₹3,000–4,000 (≈32 L) and the 75 k was scored fair with 2 primers, so it is part of the scope, not an extra.
+
+### Dry-palm white powder: the old paint is chalky
+
+A **dry palm** rub leaving white powder (no water needed) means the existing top coat is chalky — typically **distemper** or a cheap builder coat that has failed. It is not washable paint and it is not a sound base: putty and emulsion stick poorly and can peel or blister in 6–18 months, worst after a monsoon.
+
+| Question | Answer |
+|---|---|
+| Is it distemper or failed emulsion? | Either way it must come off; wipe with a wet cloth — chalky mud on the cloth confirms |
+| What must be done | Sand/scrape **until no powder comes off on the palm** (not a light rub), then primer → 2 putty → primer → 2 coats |
+| Primer before putty | **Mandatory now** — ₹3,000–4,000 (≈32 L) |
+| Extra sanding labour | ₹2,000–5,000 for 4,100 sq ft if the whole flat is chalky (mechanical sanding) |
+| Fair all-in | **₹80,000–83,000** for Apcolite (75 k + ₹5–8 k prep); hold 75 k if his 15 days / 3–4 workers already includes it |
+| Test patch before full job | After his ghisai and first primer, putty a 1 × 1 m patch; dry 48 h; scratch with a nail and pull with tape. If it lifts, the base is not clean enough |
+
+**What to tell him:** "A dry palm gives white powder on the walls, so the old paint is chalky. Sand it fully till no powder remains, and add the primer under the putty. If your 75 k assumed a sound base, the extra prep is about ₹5–8 k — itemise the sanding and the primer; if it is already inside your 15 days, keep 75 k."
 
 ### The revised ask
 
-> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. Write the exact bucket name, SKU and litres. Your sequence has one primer; the agreed scope is primer → 2 putty (sanded between) → primer → 2 coats paint. Add the first primer (₹3,000–4,000), or confirm in writing no peeling if the old paint is sound. The ceiling waves and the ceiling gap are accepted as they are and are not a levelling extra; if you will not paint the ceilings, deduct 1,250 sq ft (~30%) from your price. Confirm whether you will tape hairline cracks and cover them under the 12-month guarantee."
+> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. Write the exact bucket name, SKU and litres. A dry palm gives white powder on the walls, so the old paint is chalky: sand fully till no powder remains, and add the primer under the putty (₹3,000–4,000); if your 15 days already include this, keep 75 k. The AC chase near the beam is a provision and will be filled before you start. The ceiling waves are accepted and are not a levelling extra; if you will not paint the ceilings, deduct 1,250 sq ft (~30%) from your price. Confirm 2 primer coats, sanding between the putty coats, and tape on the hairlines behind the wooden chair, covered under the 12-month guarantee."
 
 ## 5A. Full re-putty on the whole flat: should you, and every cost
 
