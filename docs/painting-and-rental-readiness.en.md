@@ -513,11 +513,10 @@ If his labour-only number is 70,000+ for the same surfaces, the difference is ma
 
 **The 23,000 gap is not explained by paint.** Royale material for 4,100 sq ft is about **6,000–8,000** more than Apcolite. If both quotes are the same scope, the other **15,000–17,000** is labour padding. If the 98 k includes **full re-putty, 2 primer coats and a sealer**, it is a bigger job and the gap can be real. Ask for both quotes line by line with putty bags, primer coats, paint litres, coats and GST.
 
-**15 days with 3-4 workers is plausible, not a red flag.** That is **45–60 labour-days**; at ₹600–800/day, labour alone is **27,000–48,000**, which fits a 75–98 k job with material and margin. What matters:
-- Are all 3-4 on **this site full days**, or is he running two sites?
+**15 days with 3-4 workers full day is plausible, not a red flag.** That is **45–60 full labour-days**; at ₹600–800/day, labour alone is **27,000–48,000**, which fits a 75–98 k job with material and margin. But ask:
 - Is 15 **working days** or calendar days? Which days are drying, which are labour?
-- Ask for a 3-line schedule: putty days, primer/paint days, clean-up day.
-- A crew that finishes 4,100 sq ft of full re-putty in 4 days is skipping drying or coats; 15 days is the opposite, so check he is not stretching one worker over 15 days.
+- Ask for a day-wise plan: putty days, primer/paint days, clean-up day.
+- If 3-4 workers are really on this site full day for 15 days, 45-60 labour-days at ₹800 = 36-48 k. With branded material 24-30 k, a 75 k quote has little margin — so either the material is thinner or the labour is not all 15 days. Get both in writing.
 
 **"Not all plaster problems can be solved by a painter" — valid, and a good sign.** A painter can fix hairline cracks, pinholes, socket holes, minor undulations and patchwork. He cannot fix:
 - Structural or recurring cracks (diagonal, wide, at beam-column or wall-ceiling junctions)
@@ -529,6 +528,64 @@ If his labour-only number is 70,000+ for the same surfaces, the difference is ma
 The video of the flat shows mostly sound walls with a few local defects: a **hairline crack at a wall/ceiling junction near a beam**, **chipped paint/plaster near a socket**, and an **open switch box**. Those are patchable, but a crack at a beam junction often reopens if only filled; it needs tape or a proper crack repair, and a structural crack needs a civil check. **Get the excluded plaster/electrical items listed separately with a mason/electrician price.** Do not let the painter bury them under putty and then charge again when they return.
 
 **What to tell him:** "I accept that plaster problems are separate. List each one you will not fix, with the repair needed and who does it. Then quote the painting scope on 4,100 sq ft, with 2 putty coats, 2 primer coats, 2 paint coats, and send me the same scope in Apcolite and Royale."
+
+### The 40-litre red flag
+
+**40 L is not enough for 2 coats on walls + ceilings.** At 140 sq ft/L:
+
+| Surface | Area | 2 coats need |
+|---|---|---|
+| Walls | 2,850 sq ft | **40.7 L** |
+| Ceilings | 1,250 sq ft | **17.9 L** |
+| **Walls + ceilings** | **4,100 sq ft** | **58.6 L** (55–63 L) |
+
+- **40 L = walls only, 2 coats** (or 1 coat everywhere).
+- **40 L for 2 coats on 4,100 sq ft = 205 sq ft/L**, against the paint's 130–150 sq ft/L. That is 27–37% short — it means **one coat, thinner paint, or no ceilings**.
+- 40 L is **2 × 20 L buckets**, not 3. Ask: "40 L for which surfaces, how many coats? Show litres per surface."
+
+**If 40 L is walls only:** the ceiling is excluded. 75,000 ÷ 2,850 sq ft = **26.3/sq ft**, which is high for Apcolite; and the ceiling needs 18 L + labour on top. **If 40 L is full flat:** it is a 1-coat job, not 2 coats. Either answer changes the quote.
+
+### The ceiling gap: his refusal is valid, but the gap still needs a mason
+
+He is right on the two things he refused:
+- **Putty is a skim coat, not a gap filler.** It will not bridge a large gap or stick to loose plaster.
+- **POP over loose or damp plaster can delaminate and drop.** Do not let anyone trowel POP over a wide ceiling gap just to paint it.
+
+But that means the ceiling is **not paintable as-is**. Options:
+1. **Civil repair (right fix):** remove loose plaster to sound base, bonding coat, cement plaster, cure 7–28 days, then primer/putty/paint. A localized patch is roughly **5,000–15,000** (allowance; get a mason's quote). A large area costs more.
+2. **Gypsum board / false ceiling over the bad area:** ~**70–120/sq ft**. Only worth it if the whole ceiling (1,250 sq ft = 87,500–1,50,000) is bad — not for a rental.
+3. **Do not paint over it.** Paint will crack, dust will fall, and a tenant will complain.
+
+**Ask the mason to tap the ceiling and tell you which it is:** a hollow plaster patch (remove and re-plaster), a beam-slab joint gap (monitor; structural check if widening), or damp (fix the source first).
+
+**If he will not fix and will not paint the ceiling, then the ceiling is out of his scope.** Deduct the ceiling area (1,250 sq ft, ~30% of the flat) from the quotation, or have the mason repair it first and the painter quote only after. Do not pay for ceilings he is not painting.
+
+### What "hairline or stable" means
+
+These were the last questions, in plain words:
+- **Hairline** = a pencil-thin crack, less than 1–2 mm.
+- **Stable** = not growing. Mark both ends with a pencil and check after 2–3 weeks. If the crack has moved past the marks, it is live.
+
+**Ask him:** "Is this crack pencil-thin, or a wide gap? Is it old and stable, or new and growing? If it is hairline, will you fill it and put fiberglass tape over it before paint? If it reopens within 3 months, will you fix it under the 12-month guarantee?"
+
+- A **hairline wall crack** can be filled and taped; a **wide ceiling gap** cannot — that is civil work.
+- Get his answer in writing: **"Cracks: tape and fill included / not included / not guaranteed."** If he will not guarantee cracks, you know not to pay for crack repair.
+
+### Get the exact sub-brand on the bucket
+
+"Plastic paint" is a category, not a product. Ask for the **full name printed on the bucket, the 20 L MRP and the SKU code**:
+
+| Family | Exact names to look for |
+|---|---|
+| Apcolite (what he calls plastic paint) | **Apcolite Premium Emulsion**, Apcolite Advanced Premium, Apcolite All Protek |
+| Royale | **Royale Luxury Emulsion**, Royale Shyne, Royale Aspira, Royale Glitz |
+| Tractor (he denied it) | Tractor Emulsion (0057), Tractor Shyne, Tractor Advanced |
+
+If he says "plastic paint" and cannot name the bucket, treat it as **not quoted**. If he says **Apcolite Premium** with 60 L, 2 coats and 2 primer, the 75k is fair. If it is **Apcolite Premium with 40 L**, it is a 1-coat or walls-only quote and the price must come down or the ceiling must be added.
+
+### The revised ask
+
+> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. If your 75k is walls only, price the ceilings separately and deduct them. Write the exact bucket name, SKU and litres. The ceiling gap is excluded and will be fixed by a mason before painting; deduct that ceiling area or give a separate price. Confirm whether you will tape hairline cracks and cover them under the 12-month guarantee."
 
 ## 5A. Full re-putty on the whole flat: should you, and every cost
 
