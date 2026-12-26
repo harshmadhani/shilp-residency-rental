@@ -503,6 +503,33 @@ So the gap is three things, not one: **putty type and coats (~28,000), service (
 
 If his labour-only number is 70,000+ for the same surfaces, the difference is margin, not work. Also ask whether his putty is acrylic (about 192 kg) or white cement (about 400 kg): that alone is 10 k.
 
+### The 26 Dec quote: 98,000 Royale vs 75,000 plastic paint, 15 days, 3-4 workers
+
+| Quote | ₹/sq ft | Likely scope | Verdict |
+|---|---|---|---|
+| **75,000 "plastic paint"** (Apcolite Premium) | 18.29 | 2 lapi, 2 primer, 2 coats, white cement | **Fair** — the rental pick (our band 70–78 k) |
+| **98,000 Royale** | 23.90 | Same 2 lapi? Then only the paint grade differs | **23 k more for a ~6 k material jump** — ask what else is included |
+| **98,000 Royale, full re-putty** | 23.90 | 2 full putty coats + 2 primer + Royale, white cement or acrylic | **Fair** only if written as full re-putty + acrylic/sealer |
+
+**The 23,000 gap is not explained by paint.** Royale material for 4,100 sq ft is about **6,000–8,000** more than Apcolite. If both quotes are the same scope, the other **15,000–17,000** is labour padding. If the 98 k includes **full re-putty, 2 primer coats and a sealer**, it is a bigger job and the gap can be real. Ask for both quotes line by line with putty bags, primer coats, paint litres, coats and GST.
+
+**15 days with 3-4 workers is plausible, not a red flag.** That is **45–60 labour-days**; at ₹600–800/day, labour alone is **27,000–48,000**, which fits a 75–98 k job with material and margin. What matters:
+- Are all 3-4 on **this site full days**, or is he running two sites?
+- Is 15 **working days** or calendar days? Which days are drying, which are labour?
+- Ask for a 3-line schedule: putty days, primer/paint days, clean-up day.
+- A crew that finishes 4,100 sq ft of full re-putty in 4 days is skipping drying or coats; 15 days is the opposite, so check he is not stretching one worker over 15 days.
+
+**"Not all plaster problems can be solved by a painter" — valid, and a good sign.** A painter can fix hairline cracks, pinholes, socket holes, minor undulations and patchwork. He cannot fix:
+- Structural or recurring cracks (diagonal, wide, at beam-column or wall-ceiling junctions)
+- Hollow or delaminated plaster, missing plaster, concrete spalling
+- Seepage, damp, salt efflorescence
+- Big undulations (over 3-5 mm) or uneven masonry
+- Electrical cut-outs and switch boxes (that is the electrician)
+
+The video of the flat shows mostly sound walls with a few local defects: a **hairline crack at a wall/ceiling junction near a beam**, **chipped paint/plaster near a socket**, and an **open switch box**. Those are patchable, but a crack at a beam junction often reopens if only filled; it needs tape or a proper crack repair, and a structural crack needs a civil check. **Get the excluded plaster/electrical items listed separately with a mason/electrician price.** Do not let the painter bury them under putty and then charge again when they return.
+
+**What to tell him:** "I accept that plaster problems are separate. List each one you will not fix, with the repair needed and who does it. Then quote the painting scope on 4,100 sq ft, with 2 putty coats, 2 primer coats, 2 paint coats, and send me the same scope in Apcolite and Royale."
+
 ## 5A. Full re-putty on the whole flat: should you, and every cost
 
 ### The decision

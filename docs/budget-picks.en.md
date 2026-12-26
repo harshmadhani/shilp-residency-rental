@@ -136,6 +136,8 @@ Within the Tractor family: base matt ₹2,300–2,600 per 20 L · **Shyne (sheen
 
 **Full re-putty, if the tests force it:** white cement + Tractor **71,500** · white cement + Apcolite **76,800** · acrylic + sealer + Apcolite **98,000** · acrylic + sealer + Royale Luxury **1,05,500**. Colour adders: **0** for all off-white Morning Glory, **+2,000** for one accent wall, **+5,000** for one colour per room. Do not default to it: it is a finish upgrade, not a rental necessity.
 
+**26 Dec quote:** **75,000 plastic paint** (18.29/sq ft) is fair for 2 lapi + 2 primer + Apcolite. **98,000 Royale** (23.90/sq ft) is fair only if it includes full re-putty + acrylic/sealer; at the same scope the 23 k gap vs a 6–8 k paint difference is padding. **15 days with 3-4 workers** is plausible (45–60 labour-days = 27–48 k labour). The plaster caveat is valid: cracks at beam junctions, hollow plaster, damp and socket holes are civil/electrician work, not putty.
+
 ## 7. Letting readiness
 
 ### Deep clean
