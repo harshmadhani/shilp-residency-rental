@@ -525,7 +525,7 @@ If his labour-only number is 70,000+ for the same surfaces, the difference is ma
 - Big undulations (over 3-5 mm) or uneven masonry
 - Electrical cut-outs and switch boxes (that is the electrician)
 
-The video of the flat shows mostly sound walls with a few local defects: a **hairline crack at a wall/ceiling junction near a beam**, **chipped paint/plaster near a socket**, and an **open switch box**. Those are patchable, but a crack at a beam junction often reopens if only filled; it needs tape or a proper crack repair, and a structural crack needs a civil check. **Get the excluded plaster/electrical items listed separately with a mason/electrician price.** Do not let the painter bury them under putty and then charge again when they return.
+The video of the flat shows mostly sound walls with a few local defects: a **vertical hairline at the wall-column junction**, a **chipped plaster hole near the beam** (needs plaster first, not putty), **two open switch boxes with wires**, and scuff marks. Those are patchable, but a junction crack often reopens if only filled; it needs tape or a proper crack repair, and a recurring or widening crack needs a civil check. **Get the excluded plaster/electrical items listed separately with a mason/electrician price.** Do not let the painter bury them under putty and then charge again when they return. The **ceilings are visibly wavy** in three rooms (§ Video check) — cosmetic, accepted, not a levelling extra.
 
 **What to tell him:** "I accept that plaster problems are separate. List each one you will not fix, with the repair needed and who does it. Then quote the painting scope on 4,100 sq ft, with 2 putty coats, 2 primer coats, 2 paint coats, and send me the same scope in Apcolite and Royale."
 
@@ -583,9 +583,48 @@ These were the last questions, in plain words:
 
 If he says "plastic paint" and cannot name the bucket, treat it as **not quoted**. If he says **Apcolite Premium** with 60 L, 2 coats and 2 primer, the 75k is fair. If it is **Apcolite Premium with 40 L**, it is a 1-coat or walls-only quote and the price must come down or the ceiling must be added.
 
+### Video check (24 Dec clip): wavy ceiling, sound walls, a few wall defects
+
+| What | Seen at | Verdict |
+|---|---|---|
+| Bedroom ceiling: broad shallow waves, a wide ridge through the fan point | 61.5 s | Cosmetic flatness — not damp, not a crack |
+| Bedroom ceiling: 2–3 long parallel trowel ridges near the window | 64.5 s | Old putty/plaster ridges — sanding softens, putty will not level |
+| Living/dining ceiling around the fan: shallow hollows in daylight | 91.5–93.5 s | Same — shows under grazing window light |
+| Walls: flat and sound, no damp patches, no all-over waviness | most frames | **Fine** |
+| Corner near beam: chipped plaster hole, two open switch boxes, grey scuffs, vertical hairline at wall-column junction | 28.5–31.5 s | Patchable: the deep hole needs plaster first, **not putty**; boxes are electrician's; crack tape per above |
+
+**What the waves are:** slab/plaster unevenness or old builder putty trowel marks. Putty is a 1–2 mm skim: it follows a wave, it does not remove it. Matt ceiling under a fan hides most; daylight from the big windows shows it. His 2 putty coats + sanding may soften the fine ridges only.
+
+**Measure before paying anything:** 2 m straightedge on the ceiling at 3–5 spots, torch at night.
+
+| Gap under straightedge | What it is | Cost |
+|---|---|---|
+| Up to 5 mm | Within plaster tolerance | Paint as-is, ₹0 |
+| 5–10 mm, sound when tapped | Uneven plaster | Accept, or mason levelling |
+| Any size, hollow when tapped | Loose plaster patch | Mason: remove and re-plaster before paint |
+| Full ceiling levelling, gypsum/POP punning | 1,250 sq ft | ₹31,000–60,000 (₹25–50/sq ft) — **not for a rental** |
+| Gypsum board false ceiling | 1,250 sq ft | ₹87,500–1,50,000 (₹70–120/sq ft) — **not for a rental** |
+
+**Tell the painter:** the ceiling waviness is accepted and is **not** a levelling extra. Ordinary 2 putty coats + sanding are already in the 75 k. If he refuses to paint the ceilings, deduct 1,250 sq ft (~30%) = **₹22,900 of 75,000** or **₹29,900 of 98,000**.
+
+### His sequence: ghisai → 2 putty → ghisai → primer → paint
+
+Compare with the official sequence (Asian Paints Tractor page): **primer → 2 putty (sand between) → sand → primer → 2 paint**.
+
+| Step | In his sequence | Missing / to confirm |
+|---|---|---|
+| Sand old paint (ghisai) | Yes | Must remove all chalky/loose paint, not a light rub |
+| Primer before putty | **No** | **One primer coat short** — ~₹3,000–4,000 (≈32 L) |
+| Putty, 2 coats, full area | Yes | Confirm walls + ceilings = the 2 lapi; white cement, 10 × 40 kg |
+| Sanding between putty coats | Only after both | Must sand after coat 1 (light) and coat 2 (full) — this is what softens ceiling ridges |
+| Primer after putty | Yes | Exact product and litres: ~32 L per coat |
+| Paint | "coats of paint" | Confirm **2 coats**, 55–63 L, exact bucket and SKU |
+
+**Is the missing first primer fatal?** Only if the old paint is chalky distemper or the walls are bare/scraped — putty over that peels. **Wet-palm test:** rub a wet palm on the wall; white powder on the hand = chalky → sand/remove and prime before putty. Sound old emulsion sanded matte → putty usually holds with one primer after, but then the 12-month guarantee must say "no peeling" and the price should reflect one less coat (₹3–4 k). The 75 k was scored fair with 2 primers, so ask him to include the first one.
+
 ### The revised ask
 
-> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. If your 75k is walls only, price the ceilings separately and deduct them. Write the exact bucket name, SKU and litres. The ceiling gap is excluded and will be fixed by a mason before painting; deduct that ceiling area or give a separate price. Confirm whether you will tape hairline cracks and cover them under the 12-month guarantee."
+> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. Write the exact bucket name, SKU and litres. Your sequence has one primer; the agreed scope is primer → 2 putty (sanded between) → primer → 2 coats paint. Add the first primer (₹3,000–4,000), or confirm in writing no peeling if the old paint is sound. The ceiling waves and the ceiling gap are accepted as they are and are not a levelling extra; if you will not paint the ceilings, deduct 1,250 sq ft (~30%) from your price. Confirm whether you will tape hairline cracks and cover them under the 12-month guarantee."
 
 ## 5A. Full re-putty on the whole flat: should you, and every cost
 
