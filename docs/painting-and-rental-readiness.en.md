@@ -525,7 +525,7 @@ If his labour-only number is 70,000+ for the same surfaces, the difference is ma
 - Big undulations (over 3-5 mm) or uneven masonry
 - Electrical cut-outs and switch boxes (that is the electrician)
 
-The video of the flat shows mostly sound walls with a few local items: **two open switch boxes with wires** (electrician's — plates go on after paint), grey scuffs, and **two short vertical hairlines on the wall behind the wooden chair**. Near the beam is a **chipped opening that the owner has confirmed is the AC pipe chase** (route from another room through the hall to outside) — a provision, not a defect; it gets filled like plaster before putty. The **ceilings are visibly wavy** in three rooms (§ Video check) — cosmetic, accepted, not a levelling extra. **Dry-palm rubbing gives white powder on the walls**, so the old coat is chalky: full sanding and a primer under the putty are now mandatory (§ Dry-palm white powder).
+The video of the flat shows mostly sound walls with a few local items: **two open switch boxes with wires** (electrician's — plates go on after paint), grey scuffs, and **two lines behind the wooden chair that are the stone-fixing area, not cracks**. Near the beam is a **chipped opening that the owner has confirmed is the AC pipe chase** (route from another room through the hall to outside) — a provision, not a defect, and it **stays open until the AC piping is done** (painter paints around it, never fills it). **There is no hairline crack in the video that needs tape.** The **ceilings are visibly wavy** in three rooms (§ Video check) — cosmetic, accepted, not a levelling extra. **Dry-palm rubbing gives white powder on the walls**, so the old coat is chalky: full ghisai/kharchi and a primer under the putty are now mandatory (§ Dry-palm white powder).
 
 **What to tell him:** "I accept that plaster problems are separate. List each one you will not fix, with the repair needed and who does it. Then quote the painting scope on 4,100 sq ft, with 2 putty coats, 2 primer coats, 2 paint coats, and send me the same scope in Apcolite and Royale."
 
@@ -591,15 +591,15 @@ If he says "plastic paint" and cannot name the bucket, treat it as **not quoted*
 | Bedroom ceiling: 2–3 long parallel trowel ridges near the window | 64.5 s | Old putty/plaster ridges — sanding softens, putty will not level |
 | Living/dining ceiling around the fan: shallow hollows in daylight | 91.5–93.5 s | Same — shows under grazing window light |
 | Walls: flat and sound, no damp patches, no all-over waviness | most frames | **Fine** |
-| Corner near beam: **AC pipe chase** (owner-confirmed: route from another room through hall to outside), two open switch boxes, grey scuffs | 28.5–31.5 s | Chase is a **provision, not a defect**: fill with cement/POP before putty, ~₹1,000–2,500 spot work; boxes are electrician's |
-| Wall behind the wooden chair with the leaning white strip: two short vertical hairlines (~10 cm), one crossing a horizontal scuff | 25.5 s | **The only tape candidates** — tape if they are cracks on site |
-| Column edge beside the open switch box, below the AC chase | 29.4–30.5 s | The line runs along the chase/column edge — **not a tape candidate** unless a separate crack is visible on site |
+| Corner near beam: **AC pipe chase** (owner-confirmed: AC piping route from another room through hall to outside), two open switch boxes, grey scuffs | 28.5–31.5 s | Chase **stays open until AC piping is done** (owner's call): painter paints around it and does not fill it. Boxes are electrician's |
+| Behind the wooden chair, the leaning white strip: **stone-fixing area** | 25.5 s | **Not cracks** — the lines mark where stone goes. No tape; painter leaves that area for the stone fitter |
+| Column edge beside the open switch box, below the AC chase | 29.4–30.5 s | Chase/column edge — **not a crack** |
 
-**Which hairline needs tape:** only the **wall behind the wooden chair with the leaning white strip (25.5 s)**. There are two short vertical hairlines about 10 cm long: one at mid-wall crossing a horizontal scuff line, one lower near the chair-back level. If they are real cracks on site (not pen marks), fill and tape them — ₹100–300 of fiberglass mesh tape, part of ordinary putty work. The line at the **column beside the open switch box (30.5 s)** is the chase/column edge under the AC opening, not a separate crack; once the chase is filled it disappears. Tape nothing else unless you see a crack on the flat wall.
+**No tape anywhere in the video.** The two short vertical lines behind the wooden chair and the column line by the switch box are both occupied by other work (stone fixing and the AC chase), not cracks. **Crack tape = ₹0 in this quote.** Tape only a real crack found on the flat wall when you visit.
 
-![Two hairline candidates behind the wooden chair, 25.5 s](../assets/inspection-25s-hairlines.jpg)
+**AC chase — leave open.** The painter paints around the opening and does not fill, putty or paint over the chase. The excluded strip is tiny (~₹300–500 of paint), not worth arguing over. When the AC piping is eventually done: mason fills and levels it (~₹1,000–2,500), then a spot primer + 2 coats with the leftover paint (~₹1,000–2,000 for a painter visit). **Ask the painter now to include one labour-only return touch-up visit** for the AC chase and stone edges after those works are done, using your leftover paint. Photograph the route and cover the open chase loosely with cardboard/tape so dust and insects stay out until then.
 
-**The AC chase is not plaster damage.** It is an open groove/opening left for future AC piping. If no AC is being installed now: fill it with cement mortar/POP (a mason or the painter's patch work, ~₹1,000–2,500), level it with putty and paint. A future AC installer re-cuts the groove or runs surface trunking. If pipes/conduit are already inside, fill over them but keep the pipe ends accessible and photograph the route before filling. Mention it in the handover so no one mistakes it for a crack later.
+**Stone fixing — should happen before paint.** Stone adhesive and cutting spoil fresh paint. If the stone goes in after the painter: leave the stone area bare (no putty — putty under stone adhesive is a weak bond) and let the same return visit touch it up. If the stone is fixed before he starts, no issue. **Ask the painter which strips he is leaving for the stone fitter and mark them on the wall.**
 
 **What the waves are:** slab/plaster unevenness or old builder putty trowel marks. Putty is a 1–2 mm skim: it follows a wave, it does not remove it. Matt ceiling under a fan hides most; daylight from the big windows shows it. His 2 putty coats + sanding may soften the fine ridges only.
 
@@ -621,7 +621,7 @@ Compare with the official sequence (Asian Paints Tractor page): **primer → 2 p
 
 | Step | In his sequence | Missing / to confirm |
 |---|---|---|
-| Sand old paint (ghisai) | Yes | Must remove all chalky/loose paint, not a light rub |
+| Full ghisai/kharchi of old paint | "Ghisai" | Must be **full**: scrape/sand until a dry palm comes off clean, not a light rub |
 | Primer before putty | **No** | **One primer coat short** — ~₹3,000–4,000 (≈32 L) |
 | Putty, 2 coats, full area | Yes | Confirm walls + ceilings = the 2 lapi; white cement, 10 × 40 kg |
 | Sanding between putty coats | Only after both | Must sand after coat 1 (light) and coat 2 (full) — this is what softens ceiling ridges |
@@ -637,7 +637,7 @@ A **dry palm** rub leaving white powder (no water needed) means the existing top
 | Question | Answer |
 |---|---|
 | Is it distemper or failed emulsion? | Either way it must come off; wipe with a wet cloth — chalky mud on the cloth confirms |
-| What must be done | Sand/scrape **until no powder comes off on the palm** (not a light rub), then primer → 2 putty → primer → 2 coats |
+| What must be done | **Full ghisai/kharchi** — sand or scrape **until no powder comes off on a dry palm** (not a light rub), then primer → 2 putty → primer → 2 coats |
 | Primer before putty | **Mandatory now** — ₹3,000–4,000 (≈32 L) |
 | Extra sanding labour | ₹2,000–5,000 for 4,100 sq ft if the whole flat is chalky (mechanical sanding) |
 | Fair all-in | **₹80,000–83,000** for Apcolite (75 k + ₹5–8 k prep); hold 75 k if his 15 days / 3–4 workers already includes it |
@@ -645,9 +645,19 @@ A **dry palm** rub leaving white powder (no water needed) means the existing top
 
 **What to tell him:** "A dry palm gives white powder on the walls, so the old paint is chalky. Sand it fully till no powder remains, and add the primer under the putty. If your 75 k assumed a sound base, the extra prep is about ₹5–8 k — itemise the sanding and the primer; if it is already inside your 15 days, keep 75 k."
 
+**"Scrape" = ghisai, yes — but full ghisai, not a light rub.** Painters use the words loosely; this is the difference:
+
+| Word | What it is | For your walls |
+|---|---|---|
+| **Ghisai** | Rubbing/sanding the wall with sandpaper, a sanding block or a machine | A light ghisai only dulls the old paint and removes nibs — **not enough** |
+| **Kharchi / khurach** | Scraping the old paint film off with a scraper | This is what takes off chalky distemper |
+| **"Scrape" in this doc** | Full ghisai/kharchi of the chalky coat | **Acceptance test:** after his ghisai, a dry palm on 5 spots (walls + ceilings) comes off clean — no white powder. If powder still comes, he is not done |
+
+Then the sequence stands: full ghisai/kharchi → primer → 2 putty (sand between) → primer → 2 paint. Mask the finished kitchen and floors with plastic sheets before machine sanding, and ask him to remove the dust before primer.
+
 ### The revised ask
 
-> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. Write the exact bucket name, SKU and litres. A dry palm gives white powder on the walls, so the old paint is chalky: sand fully till no powder remains, and add the primer under the putty (₹3,000–4,000); if your 15 days already include this, keep 75 k. The AC chase near the beam is a provision and will be filled before you start. The ceiling waves are accepted and are not a levelling extra; if you will not paint the ceilings, deduct 1,250 sq ft (~30%) from your price. Confirm 2 primer coats, sanding between the putty coats, and tape on the hairlines behind the wooden chair, covered under the 12-month guarantee."
+> "40 L is not enough for 2 coats on walls + ceilings at 4,100 sq ft; that needs 55–63 L (3 × 20 L). Tell me which surfaces your 40 L covers and how many coats. Write the exact bucket name, SKU and litres. A dry palm gives white powder on the walls, so the old paint is chalky: full ghisai/kharchi till a dry palm comes off clean, then primer under the putty (₹3,000–4,000); if your 15 days already include this, keep 75 k. The AC chase and the stone-fixing strip are done later by others, so leave those two areas unpainted and unputtied, and include one labour-only touch-up visit after they are done using my leftover paint. The ceiling waves are accepted and are not a levelling extra; if you will not paint the ceilings, deduct 1,250 sq ft (~30%) from your price. Confirm 2 primer coats, sanding between the putty coats, 2 paint coats and the dry-palm test as the acceptance test for ghisai."
 
 ## 5A. Full re-putty on the whole flat: should you, and every cost
 
